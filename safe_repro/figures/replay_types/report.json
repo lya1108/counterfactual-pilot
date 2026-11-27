@@ -1,0 +1,86 @@
+[
+ {
+  "file": "F_못잡음_libero_goal_t2_i3.mp4",
+  "task": "libero_goal/t2",
+  "init": 3,
+  "type": "못잡음",
+  "same_outcome": true,
+  "first_diverge_step": null,
+  "steps": 300,
+  "first_hold": null,
+  "lost": null,
+  "severe": 100.0
+ },
+ {
+  "file": "S_성공_libero_goal_t2_i0.mp4",
+  "task": "libero_goal/t2",
+  "init": 0,
+  "type": "성공",
+  "same_outcome": true,
+  "first_diverge_step": null,
+  "steps": 82,
+  "first_hold": 41.0,
+  "lost": null,
+  "severe": null
+ },
+ {
+  "file": "F_잡았다가놓침_libero_spatial_t9_i2.mp4",
+  "task": "libero_spatial/t9",
+  "init": 2,
+  "type": "잡았다가놓침",
+  "same_outcome": true,
+  "first_diverge_step": null,
+  "steps": 280,
+  "first_hold": 79.0,
+  "lost": 94.0,
+  "severe": 210.0
+ },
+ {
+  "file": "F_못잡음_libero_spatial_t9_i6.mp4",
+  "task": "libero_spatial/t9",
+  "init": 6,
+  "type": "못잡음",
+  "same_outcome": true,
+  "first_diverge_step": null,
+  "steps": 280,
+  "first_hold": null,
+  "lost": null,
+  "severe": 128.0
+ },
+ {
+  "file": "S_성공_libero_spatial_t9_i17.mp4",
+  "task": "libero_spatial/t9",
+  "init": 17,
+  "type": "성공",
+  "same_outcome": true,
+  "first_diverge_step": null,
+  "steps": 113,
+  "first_hold": 54.0,
+  "lost": null,
+  "severe": null
+ },
+ {
+  "file": "F_잡은채미완료_libero_object_t0_i9.mp4",
+  "task": "libero_object/t0",
+  "init": 9,
+  "type": "잡은채미완료",
+  "same_outcome": true,
+  "first_diverge_step": null,
+  "steps": 280,
+  "first_hold": 248.0,
+  "lost": null,
+  "severe": null
+ },
+ {
+  "file": "S_성공_libero_object_t0_i1.mp4",
+  "task": "libero_object/t0",
+  "init": 1,
+  "type": "성공",
+  "same_outcome": true,
+  "first_diverge_step": null,
+  "steps": 194,
+  "first_hold": 130.0,
+  "lost": null,
+  "severe": null
+ }
+]

@@ -1,0 +1,2 @@
+fold,head_key,n_test_states,n_train_states,test_target10_vs_stored_max,test_target20_vs_stored_max,test_target30_vs_stored_max,test_ours_vs_stored_score_now_max,train_target_changed_mean
+libero_10/t0,libero_10/t0,35,212,2.384185791015625e-07,2.980232238769531e-07,4.768371579810804e-07,1.7881393432617188e-07,0.37807667355063357

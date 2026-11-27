@@ -1,0 +1,490 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+WARNING:robosuite_logs:No private macro file found!
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+WARNING:robosuite_logs:It is recommended to use a private macro file
+[robosuite WARNING] To setup, run: python /home/nuri/miniconda3/envs/fasi/lib/python3.12/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+WARNING:robosuite_logs:To setup, run: python /home/nuri/miniconda3/envs/fasi/lib/python3.12/site-packages/robosuite/scripts/setup_macros.py
+WARNING:root:Vision embedding key might need handling: model.paligemma_with_expert.paligemma.model.vision_tower.vision_model.embeddings.patch_embedding.bias
+WARNING:root:Vision embedding key might need handling: model.paligemma_with_expert.paligemma.model.vision_tower.vision_model.embeddings.patch_embedding.weight
+The PI05 model is a direct port of the OpenPI implementation. 
+This implementation follows the original OpenPI structure for compatibility. 
+Original implementation: https://github.com/Physical-Intelligence/openpi
+Loading model from: /home/nuri/yuna/ckpt/pi05_libero_finetuned
+✓ Loaded state dict from model.safetensors
+All keys loaded successfully!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Local assets not found. Downloading from HuggingFace Hub...
+Assets already downloaded at /home/nuri/.cache/libero/assets
+[o0] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 14.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o1] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 13.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o2] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 12.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o3] 시도 1 후보일치 True | 첫 파지 성공 8/8  | 13.6s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o4] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 13.5s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o5] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 13.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o6] 시도 1 후보일치 True | 첫 파지 성공 8/8  | 12.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o7] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 13.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o9] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 14.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o10] 시도 1 후보일치 True | 첫 파지 성공 8/8  | 10.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o11] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 14.2s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o12] 시도 1 후보일치 True | 첫 파지 성공 6/8 혼합 | 15.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o14] 시도 1 후보일치 True | 첫 파지 성공 1/8 혼합 | 14.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o15] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 13.3s
+[o16] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 12.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o17] 시도 1 후보일치 True | 첫 파지 성공 8/8  | 12.6s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o19] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 14.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o20] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 12.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o21] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 14.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o23] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 14.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o24] 시도 7 후보일치 True | 첫 파지 성공 0/8  | 19.6s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o25] 시도 1 후보일치 True | 첫 파지 성공 8/8  | 13.6s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o26] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 12.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o27] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 14.6s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o28] 시도 1 후보일치 True | 첫 파지 성공 1/8 혼합 | 14.2s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o29] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 13.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o30] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 13.1s
+[o31] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 12.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o32] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 12.2s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o33] 시도 1 후보일치 True | 첫 파지 성공 1/8 혼합 | 13.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o34] 시도 1 후보일치 True | 첫 파지 성공 8/8  | 10.6s
+[o35] 시도 1 후보일치 True | 첫 파지 성공 8/8  | 9.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o36] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 13.6s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o39] 시도 1 후보일치 True | 첫 파지 성공 5/8 혼합 | 13.2s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o40] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 14.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o41] 시도 1 후보일치 True | 첫 파지 성공 8/8  | 11.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o43] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 13.2s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o44] 시도 1 후보일치 True | 첫 파지 성공 8/8  | 9.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o45] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 13.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o46] 시도 1 후보일치 True | 첫 파지 성공 2/8 혼합 | 14.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o48] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 13.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o50] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 13.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o51] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 14.2s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o52] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 12.2s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o53] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 13.2s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o56] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 12.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o57] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 14.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o58] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 13.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o59] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 13.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o60] 시도 1 후보일치 True | 첫 파지 성공 8/8  | 13.5s
+[o62] 시도 1 후보일치 True | 첫 파지 성공 8/8  | 13.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o63] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 13.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o65] 시도 1 후보일치 True | 첫 파지 성공 4/8 혼합 | 11.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o66] 시도 1 후보일치 True | 첫 파지 성공 2/8 혼합 | 18.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o67] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 15.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o68] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 14.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o69] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 13.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o70] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 13.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o71] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 15.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o72] 시도 1 후보일치 True | 첫 파지 성공 6/8 혼합 | 13.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o73] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 13.5s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o75] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 13.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o76] 시도 1 후보일치 True | 첫 파지 성공 6/8 혼합 | 16.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o77] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 13.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o79] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 13.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o80] 시도 1 후보일치 True | 첫 파지 성공 6/8 혼합 | 10.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o82] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 13.6s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o83] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 13.3s
+[o84] 시도 1 후보일치 True | 첫 파지 성공 8/8  | 12.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o86] 시도 1 후보일치 True | 첫 파지 성공 8/8  | 13.2s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o87] 시도 1 후보일치 True | 첫 파지 성공 6/8 혼합 | 13.2s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o89] 시도 1 후보일치 True | 첫 파지 성공 1/8 혼합 | 13.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o90] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 13.2s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o91] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 15.6s
+[o92] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 12.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o93] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 12.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o94] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 16.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o95] 시도 1 후보일치 True | 첫 파지 성공 8/8  | 14.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o96] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 13.5s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o97] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 12.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o98] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 13.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o99] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 12.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o101] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 13.6s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o102] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 13.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o103] 시도 1 후보일치 True | 첫 파지 성공 7/8 혼합 | 15.6s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o104] 시도 1 후보일치 True | 첫 파지 성공 1/8 혼합 | 14.2s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o105] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 13.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o106] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 15.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o108] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 14.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o110] 시도 1 후보일치 True | 첫 파지 성공 3/8 혼합 | 12.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o112] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 13.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o114] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 13.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o115] 시도 1 후보일치 True | 첫 파지 성공 8/8  | 15.3s
+[o117] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 13.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o118] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 13.6s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o119] 시도 1 후보일치 True | 첫 파지 성공 1/8 혼합 | 13.6s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o120] 시도 1 후보일치 True | 첫 파지 성공 8/8  | 13.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o121] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 13.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o122] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 12.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o123] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 13.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o124] 시도 1 후보일치 True | 첫 파지 성공 6/8 혼합 | 11.0s
+[o125] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 12.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o126] 시도 1 후보일치 True | 첫 파지 성공 8/8  | 13.6s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o127] 시도 1 후보일치 True | 첫 파지 성공 8/8  | 11.6s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o128] 시도 1 후보일치 True | 첫 파지 성공 1/8 혼합 | 13.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o129] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 13.5s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o130] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 14.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o131] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 13.4s
+[o132] 시도 1 후보일치 True | 첫 파지 성공 2/8 혼합 | 11.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o133] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 13.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o134] 시도 1 후보일치 True | 첫 파지 성공 2/8 혼합 | 20.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o137] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 14.3s
+[o138] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 12.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o139] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 13.5s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o141] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 16.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o142] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 14.5s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o143] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 13.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o144] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 13.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o145] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 15.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o146] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 12.9s
+[o147] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 11.7s
+[o148] 시도 1 후보일치 True | 첫 파지 성공 7/8 혼합 | 12.5s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o149] 시도 1 후보일치 True | 첫 파지 성공 8/8  | 12.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o150] 시도 6 후보일치 True | 첫 파지 성공 3/8 혼합 | 18.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o153] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 13.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o154] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 15.2s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o156] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 13.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o157] 시도 1 후보일치 True | 첫 파지 성공 8/8  | 13.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o158] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 15.0s
+[o159] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 13.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o160] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 13.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o161] 시도 1 후보일치 True | 첫 파지 성공 6/8 혼합 | 13.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o162] 시도 1 후보일치 True | 첫 파지 성공 3/8 혼합 | 13.6s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o164] 시도 1 후보일치 True | 첫 파지 성공 8/8  | 11.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o165] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 13.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o166] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 13.6s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o167] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 14.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o168] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 15.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o169] 시도 1 후보일치 True | 첫 파지 성공 8/8  | 10.5s
+[o170] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 12.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o171] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 13.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o174] 시도 1 후보일치 True | 첫 파지 성공 8/8  | 10.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o175] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 14.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o176] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 12.2s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o177] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 12.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o178] 시도 1 후보일치 True | 첫 파지 성공 8/8  | 15.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o179] 시도 1 후보일치 True | 첫 파지 성공 1/8 혼합 | 14.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o180] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 15.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o181] 시도 1 후보일치 True | 첫 파지 성공 7/8 혼합 | 14.8s
+[o182] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 13.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o183] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 13.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o184] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 15.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o186] 시도 1 후보일치 True | 첫 파지 성공 8/8  | 11.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o187] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 14.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o188] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 13.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o190] 시도 1 후보일치 True | 첫 파지 성공 8/8  | 14.6s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o192] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 13.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o194] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 14.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o196] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 12.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o197] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 13.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o198] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 13.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o199] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 14.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o200] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 12.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o202] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 13.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o203] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 13.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o204] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 15.2s
+[o205] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 14.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o206] 시도 1 후보일치 True | 첫 파지 성공 8/8  | 14.5s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o207] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 13.5s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o210] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 12.2s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o211] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 13.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o212] 시도 1 후보일치 True | 첫 파지 성공 8/8  | 13.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o214] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 13.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o216] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 13.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o217] 시도 1 후보일치 True | 첫 파지 성공 5/8 혼합 | 14.3s
+[o218] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 12.5s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o219] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 13.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o220] 시도 1 후보일치 True | 첫 파지 성공 8/8  | 14.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o221] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 15.0s
+[o222] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 12.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o223] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 12.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o224] 시도 1 후보일치 True | 첫 파지 성공 7/8 혼합 | 13.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o225] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 12.2s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o226] 시도 1 후보일치 True | 첫 파지 성공 8/8  | 12.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o227] 시도 1 후보일치 True | 첫 파지 성공 6/8 혼합 | 22.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o228] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 13.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o229] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 17.2s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o230] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 14.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o231] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 13.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o232] 시도 1 후보일치 True | 첫 파지 성공 7/8 혼합 | 13.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o233] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 13.3s
+[o235] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 12.2s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o236] 시도 1 후보일치 True | 첫 파지 성공 8/8  | 12.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o237] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 14.5s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o238] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 13.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o239] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 12.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o240] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 13.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o242] 시도 1 후보일치 True | 첫 파지 성공 8/8  | 14.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o243] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 12.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o244] 시도 1 후보일치 True | 첫 파지 성공 8/8  | 14.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o245] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 13.2s
+[o246] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 11.6s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o248] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 12.2s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o249] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 14.6s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o250] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 13.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o251] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 13.2s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o253] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 13.2s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o254] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 13.5s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o255] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 19.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o256] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 14.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o257] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 13.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o258] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 13.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o259] 시도 1 후보일치 True | 첫 파지 성공 8/8  | 10.5s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o260] 시도 1 후보일치 True | 첫 파지 성공 8/8  | 13.6s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o261] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 12.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o262] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 15.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o263] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 14.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o264] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 13.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o265] 시도 1 후보일치 True | 첫 파지 성공 8/8  | 12.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o266] 시도 1 후보일치 True | 첫 파지 성공 8/8  | 10.5s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o267] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 14.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o268] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 13.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o269] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 13.2s
+[o270] 시도 1 후보일치 True | 첫 파지 성공 8/8  | 7.6s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o271] 시도 1 후보일치 True | 첫 파지 성공 3/8 혼합 | 13.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o273] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 13.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o274] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 12.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o275] 시도 1 후보일치 True | 첫 파지 성공 4/8 혼합 | 15.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o276] 시도 1 후보일치 True | 첫 파지 성공 6/8 혼합 | 14.5s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o277] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 13.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o278] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 14.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o280] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 13.6s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o281] 시도 1 후보일치 True | 첫 파지 성공 2/8 혼합 | 14.6s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o282] 시도 1 후보일치 True | 첫 파지 성공 8/8  | 13.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o283] 시도 1 후보일치 True | 첫 파지 성공 1/8 혼합 | 15.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o284] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 13.2s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o285] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 14.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o286] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 15.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o287] 시도 1 후보일치 True | 첫 파지 성공 8/8  | 10.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o288] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 14.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o289] 시도 1 후보일치 True | 첫 파지 성공 8/8  | 15.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o290] 시도 1 후보일치 True | 첫 파지 성공 2/8 혼합 | 15.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o291] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 13.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o293] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 14.2s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o294] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 13.5s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o298] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 14.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o299] 시도 1 후보일치 True | 첫 파지 성공 0/8  | 13.3s
+총 3355s

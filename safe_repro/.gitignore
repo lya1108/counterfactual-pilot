@@ -1,0 +1,13 @@
+# safe_repro: 코드·문서·결과표(csv/json/jsonl/log)·그림(png)만 추적한다.
+# 제외: 원본 롤아웃(data/, 29GB), 배열·모델·캐시(npz/npy/pt/pkl, 약 1.7GB), 영상(mp4, 재생성 가능), 실행 잔여물.
+/data/
+*.npz
+*.npy
+*.pt
+*.pth
+*.pkl
+*.mp4
+*.pid
+/results_cf_full/pid
+__pycache__/
+*.py[cod]

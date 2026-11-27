@@ -1,0 +1,301 @@
+order,task,init,k,trigger,status,reason
+0,libero_goal/t2,20,3,False,사용 가능(수집 완료),결정적 점검 전부 통과
+1,libero_goal/t9,43,5,True,사용 가능(수집 완료),결정적 점검 전부 통과
+2,libero_10/t2,11,4,True,사용 가능(수집 완료),결정적 점검 전부 통과
+3,libero_spatial/t2,29,2,False,사용 가능(수집 완료),결정적 점검 전부 통과
+4,libero_object/t4,28,3,False,사용 가능(수집 완료),결정적 점검 전부 통과
+5,libero_goal/t9,29,7,True,사용 가능(수집 완료),결정적 점검 전부 통과
+6,libero_spatial/t6,44,3,False,사용 가능(수집 완료),결정적 점검 전부 통과
+7,libero_object/t2,46,3,False,사용 가능(수집 완료),결정적 점검 전부 통과
+8,libero_10/t9,23,9,True,재수집(고정물 위치 무작위: 저장 상태 재현 불가),"reset 마다 microwave_1_main 위치가 약 ±1cm 무작위, 저장 데이터에 기록 없음; 수집됨(재생 불일치) -> 기존 수집분 사용하지 않음"
+9,libero_goal/t2,40,7,True,사용 가능(수집 완료),결정적 점검 전부 통과
+10,libero_goal/t4,13,1,False,사용 가능(수집 완료),결정적 점검 전부 통과
+11,libero_object/t0,4,5,True,사용 가능(수집 완료),결정적 점검 전부 통과
+12,libero_10/t0,38,8,True,사용 가능(수집 완료),결정적 점검 전부 통과
+13,libero_10/t9,46,19,True,재수집(고정물 위치 무작위: 저장 상태 재현 불가),"reset 마다 microwave_1_main 위치가 약 ±1cm 무작위, 저장 데이터에 기록 없음; 수집됨(재생 불일치) -> 기존 수집분 사용하지 않음"
+14,libero_spatial/t0,29,2,False,사용 가능(수집 완료),결정적 점검 전부 통과
+15,libero_goal/t2,15,3,True,사용 가능(수집 완료),결정적 점검 전부 통과
+16,libero_goal/t2,43,2,True,사용 가능(수집 완료),결정적 점검 전부 통과
+17,libero_goal/t6,40,3,False,사용 가능(수집 완료),결정적 점검 전부 통과
+18,libero_10/t9,0,8,True,재수집(고정물 위치 무작위: 저장 상태 재현 불가),"reset 마다 microwave_1_main 위치가 약 ±1cm 무작위, 저장 데이터에 기록 없음; 수집됨(재생 일치) -> 기존 수집분 사용하지 않음"
+19,libero_object/t0,33,3,False,사용 가능(수집 완료),결정적 점검 전부 통과
+20,libero_10/t2,7,4,False,사용 가능(수집 완료),결정적 점검 전부 통과
+21,libero_10/t4,27,2,True,사용 가능(수집 완료),결정적 점검 전부 통과
+22,libero_10/t9,33,9,False,재수집(고정물 위치 무작위: 저장 상태 재현 불가),"reset 마다 microwave_1_main 위치가 약 ±1cm 무작위, 저장 데이터에 기록 없음; 수집됨(재생 불일치) -> 기존 수집분 사용하지 않음"
+23,libero_10/t0,10,5,True,사용 가능(수집 완료),결정적 점검 전부 통과
+24,libero_goal/t9,24,6,True,재수집(분기 시점 렌더 잡음),"재생 일치, 후보0 행동 차 0.013"
+25,libero_object/t2,11,4,False,미수집,
+26,libero_object/t9,17,5,True,미수집,
+27,libero_10/t0,32,4,True,미수집,
+28,libero_10/t4,48,2,True,미수집,
+29,libero_goal/t2,10,2,True,미수집,
+30,libero_goal/t9,5,5,True,미수집,
+31,libero_goal/t9,35,10,True,미수집,
+32,libero_10/t2,24,4,True,미수집,
+33,libero_10/t6,34,2,False,미수집,
+34,libero_goal/t4,24,1,False,미수집,
+35,libero_goal/t4,41,1,False,미수집,
+36,libero_object/t2,18,4,False,미수집,
+37,libero_10/t9,12,8,True,재수집(고정물 위치 무작위: 저장 상태 재현 불가),"reset 마다 microwave_1_main 위치가 약 ±1cm 무작위, 저장 데이터에 기록 없음"
+38,libero_10/t9,47,10,False,재수집(고정물 위치 무작위: 저장 상태 재현 불가),"reset 마다 microwave_1_main 위치가 약 ±1cm 무작위, 저장 데이터에 기록 없음"
+39,libero_spatial/t2,28,2,False,미수집,
+40,libero_object/t0,16,4,True,미수집,
+41,libero_goal/t2,24,2,False,미수집,
+42,libero_spatial/t4,30,4,False,재수집(고정물 위치 무작위: 저장 상태 재현 불가),"reset 마다 flat_stove_1_main, wooden_cabinet_1_main 위치가 약 ±1cm 무작위, 저장 데이터에 기록 없음"
+43,libero_object/t4,2,4,True,미수집,
+44,libero_goal/t4,40,2,False,미수집,
+45,libero_object/t2,12,4,False,미수집,
+46,libero_spatial/t9,4,2,False,미수집,
+47,libero_spatial/t4,26,5,True,재수집(고정물 위치 무작위: 저장 상태 재현 불가),"reset 마다 flat_stove_1_main, wooden_cabinet_1_main 위치가 약 ±1cm 무작위, 저장 데이터에 기록 없음"
+48,libero_10/t6,44,4,True,미수집,
+49,libero_10/t9,14,9,False,재수집(고정물 위치 무작위: 저장 상태 재현 불가),"reset 마다 microwave_1_main 위치가 약 ±1cm 무작위, 저장 데이터에 기록 없음"
+50,libero_object/t2,48,3,False,미수집,
+51,libero_10/t4,43,3,False,미수집,
+52,libero_10/t2,32,4,True,미수집,
+53,libero_object/t4,18,4,True,미수집,
+54,libero_spatial/t4,32,6,True,재수집(고정물 위치 무작위: 저장 상태 재현 불가),"reset 마다 flat_stove_1_main, wooden_cabinet_1_main 위치가 약 ±1cm 무작위, 저장 데이터에 기록 없음"
+55,libero_spatial/t4,3,5,False,재수집(고정물 위치 무작위: 저장 상태 재현 불가),"reset 마다 flat_stove_1_main, wooden_cabinet_1_main 위치가 약 ±1cm 무작위, 저장 데이터에 기록 없음"
+56,libero_10/t2,10,3,False,미수집,
+57,libero_10/t0,19,5,True,미수집,
+58,libero_goal/t2,12,4,True,미수집,
+59,libero_object/t4,20,4,True,미수집,
+60,libero_spatial/t0,38,2,False,미수집,
+61,libero_spatial/t4,34,4,True,재수집(고정물 위치 무작위: 저장 상태 재현 불가),"reset 마다 flat_stove_1_main, wooden_cabinet_1_main 위치가 약 ±1cm 무작위, 저장 데이터에 기록 없음"
+62,libero_spatial/t0,8,2,False,미수집,
+63,libero_goal/t9,15,13,True,미수집,
+64,libero_10/t9,13,8,True,재수집(고정물 위치 무작위: 저장 상태 재현 불가),"reset 마다 microwave_1_main 위치가 약 ±1cm 무작위, 저장 데이터에 기록 없음"
+65,libero_goal/t2,48,3,True,미수집,
+66,libero_10/t0,30,4,True,미수집,
+67,libero_spatial/t9,29,3,False,미수집,
+68,libero_object/t0,21,4,False,미수집,
+69,libero_object/t6,17,4,False,미수집,
+70,libero_object/t9,13,5,True,미수집,
+71,libero_spatial/t6,39,4,True,미수집,
+72,libero_10/t6,5,3,False,미수집,
+73,libero_object/t4,21,4,True,미수집,
+74,libero_10/t9,48,12,True,재수집(고정물 위치 무작위: 저장 상태 재현 불가),"reset 마다 microwave_1_main 위치가 약 ±1cm 무작위, 저장 데이터에 기록 없음"
+75,libero_object/t0,30,4,True,미수집,
+76,libero_10/t0,1,43,True,미수집,
+77,libero_object/t6,1,4,False,미수집,
+78,libero_10/t9,45,8,True,재수집(고정물 위치 무작위: 저장 상태 재현 불가),"reset 마다 microwave_1_main 위치가 약 ±1cm 무작위, 저장 데이터에 기록 없음"
+79,libero_10/t2,2,4,True,미수집,
+80,libero_goal/t2,23,2,False,미수집,
+81,libero_spatial/t4,9,3,False,재수집(고정물 위치 무작위: 저장 상태 재현 불가),"reset 마다 flat_stove_1_main, wooden_cabinet_1_main 위치가 약 ±1cm 무작위, 저장 데이터에 기록 없음"
+82,libero_object/t2,20,5,True,미수집,
+83,libero_object/t4,45,5,False,미수집,
+84,libero_object/t4,25,3,False,미수집,
+85,libero_10/t9,21,16,False,재수집(고정물 위치 무작위: 저장 상태 재현 불가),"reset 마다 microwave_1_main 위치가 약 ±1cm 무작위, 저장 데이터에 기록 없음"
+86,libero_spatial/t6,11,3,False,미수집,
+87,libero_goal/t6,30,3,False,미수집,
+88,libero_10/t9,22,9,True,재수집(고정물 위치 무작위: 저장 상태 재현 불가),"reset 마다 microwave_1_main 위치가 약 ±1cm 무작위, 저장 데이터에 기록 없음"
+89,libero_object/t4,23,3,False,미수집,
+90,libero_object/t9,12,4,False,미수집,
+91,libero_10/t0,25,9,True,미수집,
+92,libero_10/t0,36,5,True,미수집,
+93,libero_10/t2,31,3,False,미수집,
+94,libero_10/t0,12,12,True,미수집,
+95,libero_10/t4,17,3,False,미수집,
+96,libero_goal/t2,4,3,True,미수집,
+97,libero_10/t2,49,4,False,미수집,
+98,libero_goal/t2,49,3,True,미수집,
+99,libero_10/t2,29,4,True,미수집,
+100,libero_10/t9,27,10,True,재수집(고정물 위치 무작위: 저장 상태 재현 불가),"reset 마다 microwave_1_main 위치가 약 ±1cm 무작위, 저장 데이터에 기록 없음"
+101,libero_object/t4,40,5,True,미수집,
+102,libero_goal/t2,13,2,True,미수집,
+103,libero_10/t0,3,17,False,미수집,
+104,libero_10/t4,19,2,False,미수집,
+105,libero_object/t0,40,3,False,미수집,
+106,libero_10/t0,13,5,True,미수집,
+107,libero_10/t9,43,11,False,재수집(고정물 위치 무작위: 저장 상태 재현 불가),"reset 마다 microwave_1_main 위치가 약 ±1cm 무작위, 저장 데이터에 기록 없음"
+108,libero_goal/t9,3,13,True,미수집,
+109,libero_spatial/t4,13,5,True,재수집(고정물 위치 무작위: 저장 상태 재현 불가),"reset 마다 flat_stove_1_main, wooden_cabinet_1_main 위치가 약 ±1cm 무작위, 저장 데이터에 기록 없음"
+110,libero_goal/t0,21,24,True,미수집,
+111,libero_spatial/t4,28,4,False,재수집(고정물 위치 무작위: 저장 상태 재현 불가),"reset 마다 flat_stove_1_main, wooden_cabinet_1_main 위치가 약 ±1cm 무작위, 저장 데이터에 기록 없음"
+112,libero_object/t4,24,5,True,미수집,
+113,libero_10/t9,41,13,True,재수집(고정물 위치 무작위: 저장 상태 재현 불가),"reset 마다 microwave_1_main 위치가 약 ±1cm 무작위, 저장 데이터에 기록 없음"
+114,libero_object/t2,26,3,False,미수집,
+115,libero_spatial/t2,9,2,False,미수집,
+116,libero_10/t9,10,31,True,재수집(고정물 위치 무작위: 저장 상태 재현 불가),"reset 마다 microwave_1_main 위치가 약 ±1cm 무작위, 저장 데이터에 기록 없음"
+117,libero_spatial/t2,25,2,False,미수집,
+118,libero_object/t4,11,4,True,미수집,
+119,libero_goal/t6,27,3,False,미수집,
+120,libero_spatial/t2,43,2,False,미수집,
+121,libero_object/t6,2,4,False,미수집,
+122,libero_10/t2,43,4,False,미수집,
+123,libero_object/t4,19,4,False,미수집,
+124,libero_goal/t2,37,2,True,미수집,
+125,libero_goal/t2,33,3,True,미수집,
+126,libero_object/t9,0,3,False,미수집,
+127,libero_goal/t4,14,2,False,미수집,
+128,libero_10/t6,17,3,False,미수집,
+129,libero_goal/t2,3,4,True,미수집,
+130,libero_spatial/t0,13,2,False,미수집,
+131,libero_goal/t2,19,4,True,미수집,
+132,libero_goal/t2,30,2,False,미수집,
+133,libero_object/t4,26,4,True,미수집,
+134,libero_10/t0,28,8,True,미수집,
+135,libero_spatial/t4,33,4,True,재수집(고정물 위치 무작위: 저장 상태 재현 불가),"reset 마다 flat_stove_1_main, wooden_cabinet_1_main 위치가 약 ±1cm 무작위, 저장 데이터에 기록 없음"
+136,libero_10/t9,29,9,True,재수집(고정물 위치 무작위: 저장 상태 재현 불가),"reset 마다 microwave_1_main 위치가 약 ±1cm 무작위, 저장 데이터에 기록 없음"
+137,libero_object/t0,46,3,False,미수집,
+138,libero_object/t0,0,3,False,미수집,
+139,libero_10/t6,2,3,False,미수집,
+140,libero_10/t9,44,12,True,재수집(고정물 위치 무작위: 저장 상태 재현 불가),"reset 마다 microwave_1_main 위치가 약 ±1cm 무작위, 저장 데이터에 기록 없음"
+141,libero_10/t0,29,5,True,미수집,
+142,libero_10/t4,41,3,False,미수집,
+143,libero_object/t9,21,3,False,미수집,
+144,libero_object/t2,0,3,False,미수집,
+145,libero_10/t0,21,9,False,미수집,
+146,libero_object/t4,32,6,True,미수집,
+147,libero_object/t4,29,4,True,미수집,
+148,libero_object/t4,35,11,True,미수집,
+149,libero_goal/t6,26,3,False,미수집,
+150,libero_goal/t9,7,6,True,미수집,
+151,libero_10/t9,17,9,True,재수집(고정물 위치 무작위: 저장 상태 재현 불가),"reset 마다 microwave_1_main 위치가 약 ±1cm 무작위, 저장 데이터에 기록 없음"
+152,libero_10/t9,25,8,True,재수집(고정물 위치 무작위: 저장 상태 재현 불가),"reset 마다 microwave_1_main 위치가 약 ±1cm 무작위, 저장 데이터에 기록 없음"
+153,libero_goal/t2,22,3,True,미수집,
+154,libero_spatial/t9,0,3,False,미수집,
+155,libero_10/t9,7,11,False,재수집(고정물 위치 무작위: 저장 상태 재현 불가),"reset 마다 microwave_1_main 위치가 약 ±1cm 무작위, 저장 데이터에 기록 없음"
+156,libero_object/t9,48,4,True,미수집,
+157,libero_10/t6,14,3,False,미수집,
+158,libero_10/t0,8,8,False,미수집,
+159,libero_10/t0,5,9,False,미수집,
+160,libero_object/t9,4,4,True,미수집,
+161,libero_spatial/t2,1,2,False,미수집,
+162,libero_object/t4,43,3,False,미수집,
+163,libero_10/t9,26,9,True,재수집(고정물 위치 무작위: 저장 상태 재현 불가),"reset 마다 microwave_1_main 위치가 약 ±1cm 무작위, 저장 데이터에 기록 없음"
+164,libero_goal/t6,9,3,False,미수집,
+165,libero_object/t4,47,4,False,미수집,
+166,libero_goal/t9,18,14,True,미수집,
+167,libero_goal/t2,42,4,True,미수집,
+168,libero_spatial/t6,23,3,False,미수집,
+169,libero_goal/t2,0,2,False,미수집,
+170,libero_goal/t2,26,3,True,미수집,
+171,libero_object/t6,5,4,False,미수집,
+172,libero_spatial/t4,8,5,True,재수집(고정물 위치 무작위: 저장 상태 재현 불가),"reset 마다 flat_stove_1_main, wooden_cabinet_1_main 위치가 약 ±1cm 무작위, 저장 데이터에 기록 없음"
+173,libero_spatial/t4,6,4,True,재수집(고정물 위치 무작위: 저장 상태 재현 불가),"reset 마다 flat_stove_1_main, wooden_cabinet_1_main 위치가 약 ±1cm 무작위, 저장 데이터에 기록 없음"
+174,libero_goal/t2,28,2,True,미수집,
+175,libero_10/t0,9,6,True,미수집,
+176,libero_10/t2,36,4,False,미수집,
+177,libero_goal/t2,7,3,True,미수집,
+178,libero_10/t0,37,10,True,미수집,
+179,libero_spatial/t0,49,2,False,미수집,
+180,libero_spatial/t9,34,2,False,미수집,
+181,libero_10/t0,22,4,False,미수집,
+182,libero_10/t0,11,9,False,미수집,
+183,libero_goal/t2,16,3,True,미수집,
+184,libero_10/t0,49,5,True,미수집,
+185,libero_spatial/t4,12,4,True,재수집(고정물 위치 무작위: 저장 상태 재현 불가),"reset 마다 flat_stove_1_main, wooden_cabinet_1_main 위치가 약 ±1cm 무작위, 저장 데이터에 기록 없음"
+186,libero_goal/t4,45,1,False,미수집,
+187,libero_spatial/t6,20,4,True,미수집,
+188,libero_goal/t2,36,2,True,미수집,
+189,libero_10/t9,9,49,True,재수집(고정물 위치 무작위: 저장 상태 재현 불가),"reset 마다 microwave_1_main 위치가 약 ±1cm 무작위, 저장 데이터에 기록 없음"
+190,libero_spatial/t6,2,3,False,미수집,
+191,libero_10/t9,40,7,False,재수집(고정물 위치 무작위: 저장 상태 재현 불가),"reset 마다 microwave_1_main 위치가 약 ±1cm 무작위, 저장 데이터에 기록 없음"
+192,libero_object/t9,1,3,False,미수집,
+193,libero_spatial/t4,46,5,True,재수집(고정물 위치 무작위: 저장 상태 재현 불가),"reset 마다 flat_stove_1_main, wooden_cabinet_1_main 위치가 약 ±1cm 무작위, 저장 데이터에 기록 없음"
+194,libero_10/t0,2,4,True,미수집,
+195,libero_spatial/t4,42,3,False,재수집(고정물 위치 무작위: 저장 상태 재현 불가),"reset 마다 flat_stove_1_main, wooden_cabinet_1_main 위치가 약 ±1cm 무작위, 저장 데이터에 기록 없음"
+196,libero_10/t2,5,4,True,미수집,
+197,libero_object/t4,46,4,True,미수집,
+198,libero_goal/t9,1,6,False,미수집,
+199,libero_10/t0,17,7,True,미수집,
+200,libero_10/t2,9,4,False,미수집,
+201,libero_10/t9,4,10,True,재수집(고정물 위치 무작위: 저장 상태 재현 불가),"reset 마다 microwave_1_main 위치가 약 ±1cm 무작위, 저장 데이터에 기록 없음"
+202,libero_10/t6,22,3,False,미수집,
+203,libero_object/t6,48,4,False,미수집,
+204,libero_10/t0,23,10,True,미수집,
+205,libero_10/t0,20,9,True,미수집,
+206,libero_10/t4,5,3,False,미수집,
+207,libero_goal/t9,44,12,True,미수집,
+208,libero_10/t9,38,8,True,재수집(고정물 위치 무작위: 저장 상태 재현 불가),"reset 마다 microwave_1_main 위치가 약 ±1cm 무작위, 저장 데이터에 기록 없음"
+209,libero_spatial/t4,39,8,True,재수집(고정물 위치 무작위: 저장 상태 재현 불가),"reset 마다 flat_stove_1_main, wooden_cabinet_1_main 위치가 약 ±1cm 무작위, 저장 데이터에 기록 없음"
+210,libero_10/t2,16,4,True,미수집,
+211,libero_goal/t2,34,3,True,미수집,
+212,libero_spatial/t2,17,2,False,미수집,
+213,libero_10/t9,35,8,True,재수집(고정물 위치 무작위: 저장 상태 재현 불가),"reset 마다 microwave_1_main 위치가 약 ±1cm 무작위, 저장 데이터에 기록 없음"
+214,libero_object/t0,8,4,True,미수집,
+215,libero_goal/t9,46,9,True,미수집,
+216,libero_goal/t6,22,3,False,미수집,
+217,libero_goal/t9,16,14,True,미수집,
+218,libero_goal/t9,23,18,True,미수집,
+219,libero_object/t4,10,7,True,미수집,
+220,libero_10/t0,14,7,True,미수집,
+221,libero_object/t0,17,5,True,미수집,
+222,libero_object/t0,19,4,True,미수집,
+223,libero_goal/t9,22,8,True,미수집,
+224,libero_10/t6,25,3,False,미수집,
+225,libero_10/t2,39,4,False,미수집,
+226,libero_spatial/t0,10,2,False,미수집,
+227,libero_10/t0,46,4,False,미수집,
+228,libero_object/t0,49,3,False,미수집,
+229,libero_10/t0,31,8,True,미수집,
+230,libero_spatial/t2,33,2,False,미수집,
+231,libero_object/t6,44,4,False,미수집,
+232,libero_spatial/t6,3,3,False,미수집,
+233,libero_goal/t2,38,3,True,미수집,
+234,libero_spatial/t4,38,5,True,재수집(고정물 위치 무작위: 저장 상태 재현 불가),"reset 마다 flat_stove_1_main, wooden_cabinet_1_main 위치가 약 ±1cm 무작위, 저장 데이터에 기록 없음"
+235,libero_goal/t2,14,4,True,미수집,
+236,libero_goal/t6,39,3,False,미수집,
+237,libero_10/t0,43,4,False,미수집,
+238,libero_object/t2,35,3,False,미수집,
+239,libero_object/t9,26,4,True,미수집,
+240,libero_goal/t2,46,2,False,미수집,
+241,libero_spatial/t4,31,5,False,재수집(고정물 위치 무작위: 저장 상태 재현 불가),"reset 마다 flat_stove_1_main, wooden_cabinet_1_main 위치가 약 ±1cm 무작위, 저장 데이터에 기록 없음"
+242,libero_spatial/t6,18,3,False,미수집,
+243,libero_10/t2,20,4,True,미수집,
+244,libero_10/t4,28,3,False,미수집,
+245,libero_object/t9,39,3,False,미수집,
+246,libero_object/t9,10,3,False,미수집,
+247,libero_10/t9,1,8,True,재수집(고정물 위치 무작위: 저장 상태 재현 불가),"reset 마다 microwave_1_main 위치가 약 ±1cm 무작위, 저장 데이터에 기록 없음"
+248,libero_10/t2,4,3,True,미수집,
+249,libero_10/t0,45,5,True,미수집,
+250,libero_object/t9,23,3,False,미수집,
+251,libero_goal/t2,39,3,True,미수집,
+252,libero_10/t9,6,9,True,재수집(고정물 위치 무작위: 저장 상태 재현 불가),"reset 마다 microwave_1_main 위치가 약 ±1cm 무작위, 저장 데이터에 기록 없음"
+253,libero_object/t9,46,3,False,미수집,
+254,libero_goal/t9,49,12,True,미수집,
+255,libero_10/t0,47,7,True,미수집,
+256,libero_object/t2,24,7,True,미수집,
+257,libero_object/t6,34,4,False,미수집,
+258,libero_goal/t2,9,4,True,미수집,
+259,libero_goal/t4,15,1,False,미수집,
+260,libero_10/t6,28,3,True,미수집,
+261,libero_10/t2,47,4,True,미수집,
+262,libero_spatial/t9,15,3,False,미수집,
+263,libero_object/t2,49,5,True,미수집,
+264,libero_goal/t6,43,3,False,미수집,
+265,libero_spatial/t0,16,3,False,미수집,
+266,libero_goal/t4,11,1,False,미수집,
+267,libero_10/t0,33,11,True,미수집,
+268,libero_object/t9,47,4,True,미수집,
+269,libero_goal/t2,35,2,True,미수집,
+270,libero_goal/t2,41,2,False,미수집,
+271,libero_10/t6,1,3,False,미수집,
+272,libero_spatial/t4,41,6,False,재수집(고정물 위치 무작위: 저장 상태 재현 불가),"reset 마다 flat_stove_1_main, wooden_cabinet_1_main 위치가 약 ±1cm 무작위, 저장 데이터에 기록 없음"
+273,libero_object/t4,15,4,True,미수집,
+274,libero_object/t2,38,5,True,미수집,
+275,libero_spatial/t9,12,2,False,미수집,
+276,libero_10/t4,20,3,False,미수집,
+277,libero_object/t0,31,4,False,미수집,
+278,libero_object/t4,1,11,True,미수집,
+279,libero_10/t9,24,9,True,재수집(고정물 위치 무작위: 저장 상태 재현 불가),"reset 마다 microwave_1_main 위치가 약 ±1cm 무작위, 저장 데이터에 기록 없음"
+280,libero_goal/t9,37,13,True,미수집,
+281,libero_spatial/t6,16,3,False,미수집,
+282,libero_object/t2,44,5,True,미수집,
+283,libero_10/t0,15,13,True,미수집,
+284,libero_goal/t2,17,2,True,미수집,
+285,libero_object/t0,48,4,False,미수집,
+286,libero_spatial/t9,7,3,False,미수집,
+287,libero_goal/t2,29,2,False,미수집,
+288,libero_10/t0,0,5,True,미수집,
+289,libero_spatial/t0,43,2,False,미수집,
+290,libero_spatial/t6,34,3,False,미수집,
+291,libero_object/t6,25,4,False,미수집,
+292,libero_spatial/t4,23,4,False,재수집(고정물 위치 무작위: 저장 상태 재현 불가),"reset 마다 flat_stove_1_main, wooden_cabinet_1_main 위치가 약 ±1cm 무작위, 저장 데이터에 기록 없음"
+293,libero_10/t4,40,3,False,미수집,
+294,libero_object/t4,22,4,False,미수집,
+295,libero_10/t9,42,8,False,재수집(고정물 위치 무작위: 저장 상태 재현 불가),"reset 마다 microwave_1_main 위치가 약 ±1cm 무작위, 저장 데이터에 기록 없음"
+296,libero_10/t9,5,7,True,재수집(고정물 위치 무작위: 저장 상태 재현 불가),"reset 마다 microwave_1_main 위치가 약 ±1cm 무작위, 저장 데이터에 기록 없음"
+297,libero_10/t9,8,13,True,재수집(고정물 위치 무작위: 저장 상태 재현 불가),"reset 마다 microwave_1_main 위치가 약 ±1cm 무작위, 저장 데이터에 기록 없음"
+298,libero_10/t0,41,8,True,미수집,
+299,libero_goal/t2,32,4,True,미수집,

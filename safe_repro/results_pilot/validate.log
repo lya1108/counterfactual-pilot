@@ -1,0 +1,19 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+WARNING:robosuite_logs:No private macro file found!
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+WARNING:robosuite_logs:It is recommended to use a private macro file
+[robosuite WARNING] To setup, run: python /home/nuri/miniconda3/envs/fasi/lib/python3.12/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+WARNING:robosuite_logs:To setup, run: python /home/nuri/miniconda3/envs/fasi/lib/python3.12/site-packages/robosuite/scripts/setup_macros.py
+WARNING:root:Vision embedding key might need handling: model.paligemma_with_expert.paligemma.model.vision_tower.vision_model.embeddings.patch_embedding.bias
+WARNING:root:Vision embedding key might need handling: model.paligemma_with_expert.paligemma.model.vision_tower.vision_model.embeddings.patch_embedding.weight
+The PI05 model is a direct port of the OpenPI implementation. 
+This implementation follows the original OpenPI structure for compatibility. 
+Original implementation: https://github.com/Physical-Intelligence/openpi
+Loading model from: /home/nuri/yuna/ckpt/pi05_libero_finetuned
+✓ Loaded state dict from model.safetensors
+All keys loaded successfully!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Local assets not found. Downloading from HuggingFace Hub...
+Assets already downloaded at /home/nuri/.cache/libero/assets
+[0] libero_goal/t0 i21 k24: 재생 eef 6.0e-08 m, 행동 0.0e+00, 후보0 0.0e+00 | 기본 재현 eef 2.8e-02 m (정상파지 vs 저장 정상파지) | restore 0.005300510674715042 | 결과 {'0i': '정상파지', '0ii': '정상파지', '1i': '닫힘없음', '1ii': '닫힘없음', '2i': '빈손', '2ii': '접촉만', '3i': '빈손', '3ii': '빈손'} | 후보 L2(앞10) 1.107 | 17.2s
+STOP: 검증 상태 0 에서 재생/복원/기본 재현 실패 -> 전체 중단

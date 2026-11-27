@@ -1,0 +1,21 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+WARNING:robosuite_logs:No private macro file found!
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+WARNING:robosuite_logs:It is recommended to use a private macro file
+[robosuite WARNING] To setup, run: python /home/nuri/miniconda3/envs/fasi/lib/python3.12/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+WARNING:robosuite_logs:To setup, run: python /home/nuri/miniconda3/envs/fasi/lib/python3.12/site-packages/robosuite/scripts/setup_macros.py
+WARNING:root:Vision embedding key might need handling: model.paligemma_with_expert.paligemma.model.vision_tower.vision_model.embeddings.patch_embedding.bias
+WARNING:root:Vision embedding key might need handling: model.paligemma_with_expert.paligemma.model.vision_tower.vision_model.embeddings.patch_embedding.weight
+The PI05 model is a direct port of the OpenPI implementation. 
+This implementation follows the original OpenPI structure for compatibility. 
+Original implementation: https://github.com/Physical-Intelligence/openpi
+Loading model from: /home/nuri/yuna/ckpt/pi05_libero_finetuned
+✓ Loaded state dict from model.safetensors
+All keys loaded successfully!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Local assets not found. Downloading from HuggingFace Hub...
+Assets already downloaded at /home/nuri/.cache/libero/assets
+[o0] libero_goal/t2 i20 k3 비트리거 재생 일치 | 점검 {'restore': True, 'cand0_action': True, 'cand0_future_score': np.True_, 'cand0_grasp': True} {'cand0_action_dev': 0.0, 'cand0_future_score_diff': [np.float64(0.0), np.float64(0.0), np.float64(5.960464477539063e-08)], 'stored_first_grasp_same_window': '빈손'} | 결과 ['빈손', '빈손', '빈손', '빈손', '빈손', '빈손', '빈손', '빈손'] | +10 점수 [-1.051 -1.15  -1.147 -1.083 -1.157 -1.095 -1.124 -1.132] | 17.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o1] libero_goal/t9 i43 k5 트리거 재생 일치 | 점검 {'restore': False, 'cand0_action': True, 'cand0_future_score': np.False_, 'cand0_grasp': True} {'cand0_action_dev': 0.0, 'cand0_future_score_diff': [np.float64(0.003683447837829701), np.float64(0.005111396312713623), np.float64(0.023931264877319558)], 'stored_first_grasp_same_window': '접촉만'} | 결과 ['접촉만', '접촉만', '빈손', '접촉만', '빈손', '접촉만', '접촉만', '접촉만'] | +10 점수 [-0.985 -0.977 -0.88  -1.054 -0.944 -0.852 -0.782 -0.885] | 17.3s
+STOP: o1 점검 실패 -> 즉시 중단

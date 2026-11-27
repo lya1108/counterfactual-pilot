@@ -1,0 +1,29 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+WARNING:robosuite_logs:No private macro file found!
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+WARNING:robosuite_logs:It is recommended to use a private macro file
+[robosuite WARNING] To setup, run: python /home/nuri/miniconda3/envs/fasi/lib/python3.12/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+WARNING:robosuite_logs:To setup, run: python /home/nuri/miniconda3/envs/fasi/lib/python3.12/site-packages/robosuite/scripts/setup_macros.py
+롤아웃 3094, 상태 119, 과제 14 | 묶음별 성공률 {'alt_path': 0.506, 'grip_shift': 0.029, 'interp': 0.297, 'orig': 0.0, 'perturb': 0.043}
+[libero_10/t0] (25s)
+[libero_10/t2] (41s)
+[libero_10/t4] (60s)
+[libero_10/t6] (78s)
+[libero_goal/t2] (102s)
+[libero_goal/t9] (127s)
+[libero_object/t0] (151s)
+[libero_object/t2] (176s)
+[libero_object/t4] (192s)
+[libero_object/t6] (211s)
+[libero_object/t9] (237s)
+[libero_spatial/t2] (259s)
+[libero_spatial/t6] (278s)
+[libero_spatial/t9] (293s)
+[imm | interp_only | mse] interp: MAE 0.562 r 0.71 alt_path: MAE 0.546 r 0.70 perturb: MAE 0.766 r 0.41 grip_shift: MAE 0.730 r 0.58 | 상태내 순위 0.634 [0.61-0.66] | 첫파지 구분 0.885 [0.86-0.91] (상태 119) | 원본 주변 Δ순위상관 +0.147 [+0.08,+0.21] | Δ부호 0.591 (n=1060) | 방향미분 부호 0.588 (n=865) | 원본주변 선택 0.076 vs 무작위 0.037 차 +0.039 [-0.002,+0.085]
+[imm | interp_only | mse+rank] interp: MAE 0.568 r 0.71 alt_path: MAE 0.543 r 0.70 perturb: MAE 0.768 r 0.38 grip_shift: MAE 0.776 r 0.51 | 상태내 순위 0.646 [0.62-0.67] | 첫파지 구분 0.904 [0.88-0.93] (상태 119) | 원본 주변 Δ순위상관 +0.148 [+0.08,+0.21] | Δ부호 0.591 (n=1060) | 방향미분 부호 0.591 (n=865) | 원본주변 선택 0.084 vs 무작위 0.037 차 +0.047 [+0.007,+0.094]
+[imm | all | mse] interp: MAE 0.495 r 0.73 alt_path: MAE 0.496 r 0.72 perturb: MAE 0.651 r 0.45 grip_shift: MAE 0.522 r 0.67 | 상태내 순위 0.662 [0.63-0.69] | 첫파지 구분 0.908 [0.88-0.94] (상태 119) | 원본 주변 Δ순위상관 +0.220 [+0.15,+0.29] | Δ부호 0.619 (n=1060) | 방향미분 부호 0.593 (n=865) | 원본주변 선택 0.059 vs 무작위 0.037 차 +0.022 [-0.012,+0.060]
+[imm | all | mse+rank] interp: MAE 0.523 r 0.71 alt_path: MAE 0.503 r 0.72 perturb: MAE 0.706 r 0.43 grip_shift: MAE 0.596 r 0.64 | 상태내 순위 0.664 [0.63-0.69] | 첫파지 구분 0.921 [0.90-0.94] (상태 119) | 원본 주변 Δ순위상관 +0.198 [+0.13,+0.27] | Δ부호 0.604 (n=1060) | 방향미분 부호 0.594 (n=865) | 원본주변 선택 0.059 vs 무작위 0.037 차 +0.022 [-0.012,+0.060]
+[mean | interp_only | mse] interp: MAE 0.535 r 0.69 alt_path: MAE 0.507 r 0.73 perturb: MAE 0.583 r 0.48 grip_shift: MAE 0.647 r 0.43 | 상태내 순위 0.658 [0.63-0.69] | 첫파지 구분 0.874 [0.84-0.90] (상태 119) | 원본 주변 Δ순위상관 +0.299 [+0.23,+0.36] | Δ부호 0.634 (n=995) | 방향미분 부호 0.650 (n=815) | 원본주변 선택 0.076 vs 무작위 0.037 차 +0.039 [-0.003,+0.083]
+[mean | interp_only | mse+rank] interp: MAE 0.556 r 0.67 alt_path: MAE 0.523 r 0.71 perturb: MAE 0.621 r 0.43 grip_shift: MAE 0.689 r 0.42 | 상태내 순위 0.662 [0.63-0.69] | 첫파지 구분 0.883 [0.85-0.91] (상태 119) | 원본 주변 Δ순위상관 +0.293 [+0.23,+0.36] | Δ부호 0.629 (n=995) | 방향미분 부호 0.648 (n=815) | 원본주변 선택 0.084 vs 무작위 0.037 차 +0.047 [+0.004,+0.096]
+[mean | all | mse] interp: MAE 0.490 r 0.70 alt_path: MAE 0.477 r 0.76 perturb: MAE 0.492 r 0.54 grip_shift: MAE 0.502 r 0.54 | 상태내 순위 0.688 [0.65-0.72] | 첫파지 구분 0.911 [0.88-0.94] (상태 119) | 원본 주변 Δ순위상관 +0.427 [+0.36,+0.49] | Δ부호 0.677 (n=995) | 방향미분 부호 0.683 (n=815) | 원본주변 선택 0.092 vs 무작위 0.037 차 +0.056 [+0.011,+0.104]
+[mean | all | mse+rank] interp: MAE 0.510 r 0.67 alt_path: MAE 0.492 r 0.73 perturb: MAE 0.502 r 0.52 grip_shift: MAE 0.516 r 0.51 | 상태내 순위 0.685 [0.65-0.72] | 첫파지 구분 0.925 [0.90-0.94] (상태 119) | 원본 주변 Δ순위상관 +0.393 [+0.33,+0.45] | Δ부호 0.668 (n=995) | 방향미분 부호 0.701 (n=815) | 원본주변 선택 0.084 vs 무작위 0.037 차 +0.047 [+0.005,+0.094]

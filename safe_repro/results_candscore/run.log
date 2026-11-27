@@ -1,0 +1,68 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+WARNING:robosuite_logs:No private macro file found!
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+WARNING:robosuite_logs:It is recommended to use a private macro file
+[robosuite WARNING] To setup, run: python /home/nuri/miniconda3/envs/fasi/lib/python3.12/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+WARNING:robosuite_logs:To setup, run: python /home/nuri/miniconda3/envs/fasi/lib/python3.12/site-packages/robosuite/scripts/setup_macros.py
+[헤드 재구성] libero_10/t0: 기존 LOTO 점수와 최대 차 4.44e-16
+[헤드 재구성] libero_10/t2: 기존 LOTO 점수와 최대 차 4.44e-16
+[헤드 재구성] libero_10/t4: 기존 LOTO 점수와 최대 차 4.44e-16
+[헤드 재구성] libero_10/t6: 기존 LOTO 점수와 최대 차 4.44e-16
+[헤드 재구성] libero_goal/t0: 기존 LOTO 점수와 최대 차 4.44e-16
+[헤드 재구성] libero_goal/t2: 기존 LOTO 점수와 최대 차 4.44e-16
+[헤드 재구성] libero_goal/t9: 기존 LOTO 점수와 최대 차 4.44e-16
+[헤드 재구성] libero_object/t0: 기존 LOTO 점수와 최대 차 4.44e-16
+[헤드 재구성] libero_object/t2: 기존 LOTO 점수와 최대 차 4.44e-16
+[헤드 재구성] libero_object/t4: 기존 LOTO 점수와 최대 차 4.44e-16
+[헤드 재구성] libero_object/t9: 기존 LOTO 점수와 최대 차 2.22e-16
+[헤드 재구성] libero_spatial/t6: 기존 LOTO 점수와 최대 차 4.44e-16
+WARNING:root:Vision embedding key might need handling: model.paligemma_with_expert.paligemma.model.vision_tower.vision_model.embeddings.patch_embedding.bias
+WARNING:root:Vision embedding key might need handling: model.paligemma_with_expert.paligemma.model.vision_tower.vision_model.embeddings.patch_embedding.weight
+The PI05 model is a direct port of the OpenPI implementation. 
+This implementation follows the original OpenPI structure for compatibility. 
+Original implementation: https://github.com/Physical-Intelligence/openpi
+Loading model from: /home/nuri/yuna/ckpt/pi05_libero_finetuned
+✓ Loaded state dict from model.safetensors
+All keys loaded successfully!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Local assets not found. Downloading from HuggingFace Hub...
+Assets already downloaded at /home/nuri/.cache/libero/assets
+[0] libero_goal/t0 i21: 점검 재생행동 0.0e+00, 후보0 suf 차 0.0e+00, 후보0 점수 차 0.0e+00, 행동 L2 일치 0.0e+00 | 점수 [1.589 1.557 1.579 1.542] | i ['정상파지', '닫힘없음', '닫힘없음', '빈손']
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[1] libero_10/t0 i29: 점검 재생행동 0.0e+00, 후보0 suf 차 0.0e+00, 후보0 점수 차 5.6e-17, 행동 L2 일치 0.0e+00 | 점수 [0.263 0.512 0.173 0.288] | i ['닫힘없음', '닫힘없음', '닫힘없음', '닫힘없음']
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[4] libero_goal/t9 i37: 점검 재생행동 0.0e+00, 후보0 suf 차 0.0e+00, 후보0 점수 차 0.0e+00, 행동 L2 일치 0.0e+00 | 점수 [0.392 0.372 0.359 0.362] | i ['빈손', '빈손', '빈손', '빈손']
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[5] libero_object/t4 i29: 점검 재생행동 0.0e+00, 후보0 suf 차 0.0e+00, 후보0 점수 차 4.2e-17, 행동 L2 일치 0.0e+00 | 점수 [-0.087 -0.013 -0.053 -0.047] | i ['빈손', '빈손', '빈손', '빈손']
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[6] libero_object/t0 i8: 점검 재생행동 0.0e+00, 후보0 suf 차 0.0e+00, 후보0 점수 차 5.6e-17, 행동 L2 일치 0.0e+00 | 점수 [ 0.059  0.02   0.003 -0.   ] | i ['빈손', '닫힘없음', '닫힘없음', '빈손']
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[7] libero_spatial/t6 i20: 점검 재생행동 0.0e+00, 후보0 suf 차 0.0e+00, 후보0 점수 차 8.3e-17, 행동 L2 일치 0.0e+00 | 점수 [0.088 0.098 0.066 0.054] | i ['접촉만', '빈손', '접촉만', '접촉만']
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[8] libero_object/t9 i13: 점검 재생행동 0.0e+00, 후보0 suf 차 0.0e+00, 후보0 점수 차 5.6e-17, 행동 L2 일치 0.0e+00 | 점수 [0.433 0.586 0.486 0.396] | i ['빈손', '빈손', '빈손', '빈손']
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[9] libero_goal/t2 i39: 점검 재생행동 0.0e+00, 후보0 suf 차 0.0e+00, 후보0 점수 차 9.0e-17, 행동 L2 일치 0.0e+00 | 점수 [-0.05  -0.061 -0.053 -0.091] | i ['빈손', '빈손', '빈손', '빈손']
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[10] libero_10/t4 i27: 점검 재생행동 0.0e+00, 후보0 suf 차 0.0e+00, 후보0 점수 차 0.0e+00, 행동 L2 일치 0.0e+00 | 점수 [-0.036  0.002 -0.009  0.12 ] | i ['빈손', '빈손', '빈손', '빈손']
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[11] libero_10/t2 i47: 점검 재생행동 0.0e+00, 후보0 suf 차 0.0e+00, 후보0 점수 차 8.3e-17, 행동 L2 일치 0.0e+00 | 점수 [0.203 0.189 0.26  0.225] | i ['빈손', '빈손', '빈손', '빈손']
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[12] libero_10/t6 i44: 점검 재생행동 0.0e+00, 후보0 suf 차 0.0e+00, 후보0 점수 차 6.9e-17, 행동 L2 일치 0.0e+00 | 점수 [-0.019 -0.076 -0.047 -0.05 ] | i ['빈손', '빈손', '빈손', '빈손']
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[13] libero_object/t2 i44: 점검 재생행동 0.0e+00, 후보0 suf 차 0.0e+00, 후보0 점수 차 6.2e-17, 행동 L2 일치 0.0e+00 | 점수 [ 0.046 -0.162 -0.08  -0.111] | i ['정상파지', '정상파지', '정상파지', '정상파지']
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[14] libero_10/t0 i19: 점검 재생행동 0.0e+00, 후보0 suf 차 0.0e+00, 후보0 점수 차 2.8e-17, 행동 L2 일치 0.0e+00 | 점수 [0.229 0.258 0.317 0.17 ] | i ['빈손', '빈손', '빈손', '빈손']
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[18] libero_object/t4 i10: 점검 재생행동 0.0e+00, 후보0 suf 차 0.0e+00, 후보0 점수 차 6.9e-18, 행동 L2 일치 0.0e+00 | 점수 [-0.017 -0.052 -0.09  -0.104] | i ['빈손', '빈손', '빈손', '정상파지']
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[19] libero_object/t0 i19: 점검 재생행동 0.0e+00, 후보0 suf 차 0.0e+00, 후보0 점수 차 5.6e-17, 행동 L2 일치 0.0e+00 | 점수 [0.143 0.126 0.15  0.065] | i ['빈손', '빈손', '빈손', '빈손']
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[20] libero_spatial/t6 i39: 점검 재생행동 0.0e+00, 후보0 suf 차 0.0e+00, 후보0 점수 차 5.6e-17, 행동 L2 일치 0.0e+00 | 점수 [0.485 0.479 0.449 0.513] | i ['접촉만', '빈손', '빈손', '접촉만']
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[21] libero_object/t9 i4: 점검 재생행동 0.0e+00, 후보0 suf 차 0.0e+00, 후보0 점수 차 9.7e-17, 행동 L2 일치 0.0e+00 | 점수 [ 0.042 -0.105 -0.018 -0.016] | i ['빈손', '접촉만', '접촉만', '접촉만']
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[22] libero_goal/t2 i37: 점검 재생행동 0.0e+00, 후보0 suf 차 0.0e+00, 후보0 점수 차 8.3e-17, 행동 L2 일치 0.0e+00 | 점수 [0.198 0.183 0.249 0.24 ] | i ['정상파지', '정상파지', '정상파지', '정상파지']
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[23] libero_10/t4 i48: 점검 재생행동 0.0e+00, 후보0 suf 차 0.0e+00, 후보0 점수 차 5.6e-17, 행동 L2 일치 0.0e+00 | 점수 [0.186 0.217 0.195 0.163] | i ['빈손', '빈손', '정상파지', '정상파지']
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[24] libero_10/t2 i32: 점검 재생행동 0.0e+00, 후보0 suf 차 0.0e+00, 후보0 점수 차 0.0e+00, 행동 L2 일치 0.0e+00 | 점수 [0.141 0.075 0.083 0.064] | i ['빈손', '빈손', '빈손', '빈손']

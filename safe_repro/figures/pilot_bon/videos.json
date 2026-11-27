@@ -1,0 +1,122 @@
+[
+ {
+  "i": 0,
+  "task": "libero_goal/t0",
+  "init": 21,
+  "cond": "i",
+  "results": [
+   "정상파지",
+   "닫힘없음",
+   "닫힘없음",
+   "빈손"
+  ],
+  "match_pilot": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "ours_pick": 3,
+  "file": "libero_goal_t0_i21_i.mp4"
+ },
+ {
+  "i": 18,
+  "task": "libero_object/t4",
+  "init": 10,
+  "cond": "i",
+  "results": [
+   "빈손",
+   "빈손",
+   "빈손",
+   "정상파지"
+  ],
+  "match_pilot": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "ours_pick": 3,
+  "file": "libero_object_t4_i10_i.mp4"
+ },
+ {
+  "i": 23,
+  "task": "libero_10/t4",
+  "init": 48,
+  "cond": "i",
+  "results": [
+   "빈손",
+   "빈손",
+   "정상파지",
+   "정상파지"
+  ],
+  "match_pilot": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "ours_pick": 3,
+  "file": "libero_10_t4_i48_i.mp4"
+ },
+ {
+  "i": 1,
+  "task": "libero_10/t0",
+  "init": 29,
+  "cond": "ii",
+  "results": [
+   "닫힘없음",
+   "정상파지",
+   "닫힘없음",
+   "정상파지"
+  ],
+  "match_pilot": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "ours_pick": 2,
+  "file": "libero_10_t0_i29_ii.mp4"
+ },
+ {
+  "i": 7,
+  "task": "libero_spatial/t6",
+  "init": 20,
+  "cond": "ii",
+  "results": [
+   "접촉만",
+   "빈손",
+   "정상파지",
+   "빈손"
+  ],
+  "match_pilot": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "ours_pick": 3,
+  "file": "libero_spatial_t6_i20_ii.mp4"
+ },
+ {
+  "i": 22,
+  "task": "libero_goal/t2",
+  "init": 37,
+  "cond": "ii",
+  "results": [
+   "정상파지",
+   "정상파지",
+   "정상파지",
+   "빈손"
+  ],
+  "match_pilot": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "ours_pick": 1,
+  "file": "libero_goal_t2_i37_ii.mp4"
+ }
+]

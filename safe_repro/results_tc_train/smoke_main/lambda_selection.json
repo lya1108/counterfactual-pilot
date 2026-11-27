@@ -1,0 +1,35 @@
+[
+ {
+  "fold": "libero_10/t0",
+  "horizon": 0,
+  "config": "Lstate+T",
+  "seed": 0,
+  "inner_tasks": [
+   "libero_object/t0",
+   "libero_object/t4",
+   "libero_object/t9"
+  ],
+  "chosen_lambda": 1.0,
+  "chosen_epoch": 20,
+  "inner_results": [
+   {
+    "lam": 0.0,
+    "epoch": 360,
+    "val_mse": 0.2803764045238495,
+    "val_pair_acc": 0.5130471523806863
+   },
+   {
+    "lam": 0.1,
+    "epoch": 360,
+    "val_mse": 0.32364073395729065,
+    "val_pair_acc": 0.5052465616531849
+   },
+   {
+    "lam": 1.0,
+    "epoch": 20,
+    "val_mse": 0.44536808133125305,
+    "val_pair_acc": 0.5194237155682235
+   }
+  ]
+ }
+]

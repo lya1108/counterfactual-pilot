@@ -1,0 +1,326 @@
+[
+ {
+  "fold": "libero_10/t0",
+  "seed": 0,
+  "lam": 1.0,
+  "epoch": 20
+ },
+ {
+  "fold": "libero_10/t0",
+  "seed": 1,
+  "lam": 1.0,
+  "epoch": 120
+ },
+ {
+  "fold": "libero_10/t0",
+  "seed": 2,
+  "lam": 0.0,
+  "epoch": 20
+ },
+ {
+  "fold": "libero_10/t2",
+  "seed": 0,
+  "lam": 0.1,
+  "epoch": 40
+ },
+ {
+  "fold": "libero_10/t2",
+  "seed": 1,
+  "lam": 0.0,
+  "epoch": 20
+ },
+ {
+  "fold": "libero_10/t2",
+  "seed": 2,
+  "lam": 0.0,
+  "epoch": 260
+ },
+ {
+  "fold": "libero_10/t4",
+  "seed": 0,
+  "lam": 1.0,
+  "epoch": 200
+ },
+ {
+  "fold": "libero_10/t4",
+  "seed": 1,
+  "lam": 0.0,
+  "epoch": 300
+ },
+ {
+  "fold": "libero_10/t4",
+  "seed": 2,
+  "lam": 0.1,
+  "epoch": 100
+ },
+ {
+  "fold": "libero_10/t6",
+  "seed": 0,
+  "lam": 1.0,
+  "epoch": 40
+ },
+ {
+  "fold": "libero_10/t6",
+  "seed": 1,
+  "lam": 0.0,
+  "epoch": 300
+ },
+ {
+  "fold": "libero_10/t6",
+  "seed": 2,
+  "lam": 0.1,
+  "epoch": 300
+ },
+ {
+  "fold": "libero_goal/t0",
+  "seed": 0,
+  "lam": 0.0,
+  "epoch": 60
+ },
+ {
+  "fold": "libero_goal/t0",
+  "seed": 1,
+  "lam": 0.1,
+  "epoch": 80
+ },
+ {
+  "fold": "libero_goal/t0",
+  "seed": 2,
+  "lam": 1.0,
+  "epoch": 20
+ },
+ {
+  "fold": "libero_goal/t2",
+  "seed": 0,
+  "lam": 1.0,
+  "epoch": 60
+ },
+ {
+  "fold": "libero_goal/t2",
+  "seed": 1,
+  "lam": 0.1,
+  "epoch": 280
+ },
+ {
+  "fold": "libero_goal/t2",
+  "seed": 2,
+  "lam": 0.1,
+  "epoch": 20
+ },
+ {
+  "fold": "libero_goal/t4",
+  "seed": 0,
+  "lam": 1.0,
+  "epoch": 280
+ },
+ {
+  "fold": "libero_goal/t4",
+  "seed": 1,
+  "lam": 1.0,
+  "epoch": 160
+ },
+ {
+  "fold": "libero_goal/t4",
+  "seed": 2,
+  "lam": 0.0,
+  "epoch": 60
+ },
+ {
+  "fold": "libero_goal/t6",
+  "seed": 0,
+  "lam": 1.0,
+  "epoch": 20
+ },
+ {
+  "fold": "libero_goal/t6",
+  "seed": 1,
+  "lam": 1.0,
+  "epoch": 20
+ },
+ {
+  "fold": "libero_goal/t6",
+  "seed": 2,
+  "lam": 0.0,
+  "epoch": 20
+ },
+ {
+  "fold": "libero_goal/t9",
+  "seed": 0,
+  "lam": 1.0,
+  "epoch": 200
+ },
+ {
+  "fold": "libero_goal/t9",
+  "seed": 1,
+  "lam": 1.0,
+  "epoch": 20
+ },
+ {
+  "fold": "libero_goal/t9",
+  "seed": 2,
+  "lam": 1.0,
+  "epoch": 80
+ },
+ {
+  "fold": "libero_object/t0",
+  "seed": 0,
+  "lam": 0.1,
+  "epoch": 300
+ },
+ {
+  "fold": "libero_object/t0",
+  "seed": 1,
+  "lam": 1.0,
+  "epoch": 60
+ },
+ {
+  "fold": "libero_object/t0",
+  "seed": 2,
+  "lam": 0.1,
+  "epoch": 140
+ },
+ {
+  "fold": "libero_object/t2",
+  "seed": 0,
+  "lam": 1.0,
+  "epoch": 20
+ },
+ {
+  "fold": "libero_object/t2",
+  "seed": 1,
+  "lam": 0.1,
+  "epoch": 40
+ },
+ {
+  "fold": "libero_object/t2",
+  "seed": 2,
+  "lam": 0.1,
+  "epoch": 20
+ },
+ {
+  "fold": "libero_object/t4",
+  "seed": 0,
+  "lam": 0.1,
+  "epoch": 160
+ },
+ {
+  "fold": "libero_object/t4",
+  "seed": 1,
+  "lam": 1.0,
+  "epoch": 300
+ },
+ {
+  "fold": "libero_object/t4",
+  "seed": 2,
+  "lam": 0.1,
+  "epoch": 20
+ },
+ {
+  "fold": "libero_object/t6",
+  "seed": 0,
+  "lam": 0.0,
+  "epoch": 240
+ },
+ {
+  "fold": "libero_object/t6",
+  "seed": 1,
+  "lam": 1.0,
+  "epoch": 40
+ },
+ {
+  "fold": "libero_object/t6",
+  "seed": 2,
+  "lam": 0.1,
+  "epoch": 120
+ },
+ {
+  "fold": "libero_object/t9",
+  "seed": 0,
+  "lam": 0.1,
+  "epoch": 20
+ },
+ {
+  "fold": "libero_object/t9",
+  "seed": 1,
+  "lam": 0.0,
+  "epoch": 260
+ },
+ {
+  "fold": "libero_object/t9",
+  "seed": 2,
+  "lam": 0.0,
+  "epoch": 220
+ },
+ {
+  "fold": "libero_spatial/t0",
+  "seed": 0,
+  "lam": 1.0,
+  "epoch": 60
+ },
+ {
+  "fold": "libero_spatial/t0",
+  "seed": 1,
+  "lam": 0.0,
+  "epoch": 200
+ },
+ {
+  "fold": "libero_spatial/t0",
+  "seed": 2,
+  "lam": 0.1,
+  "epoch": 300
+ },
+ {
+  "fold": "libero_spatial/t2",
+  "seed": 0,
+  "lam": 1.0,
+  "epoch": 20
+ },
+ {
+  "fold": "libero_spatial/t2",
+  "seed": 1,
+  "lam": 0.1,
+  "epoch": 120
+ },
+ {
+  "fold": "libero_spatial/t2",
+  "seed": 2,
+  "lam": 0.1,
+  "epoch": 60
+ },
+ {
+  "fold": "libero_spatial/t6",
+  "seed": 0,
+  "lam": 0.1,
+  "epoch": 20
+ },
+ {
+  "fold": "libero_spatial/t6",
+  "seed": 1,
+  "lam": 1.0,
+  "epoch": 60
+ },
+ {
+  "fold": "libero_spatial/t6",
+  "seed": 2,
+  "lam": 1.0,
+  "epoch": 100
+ },
+ {
+  "fold": "libero_spatial/t9",
+  "seed": 0,
+  "lam": 1.0,
+  "epoch": 40
+ },
+ {
+  "fold": "libero_spatial/t9",
+  "seed": 1,
+  "lam": 0.0,
+  "epoch": 180
+ },
+ {
+  "fold": "libero_spatial/t9",
+  "seed": 2,
+  "lam": 0.0,
+  "epoch": 280
+ }
+]

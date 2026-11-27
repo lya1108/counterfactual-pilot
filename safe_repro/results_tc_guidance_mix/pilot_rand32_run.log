@@ -1,0 +1,74 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+WARNING:robosuite_logs:No private macro file found!
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+WARNING:robosuite_logs:It is recommended to use a private macro file
+[robosuite WARNING] To setup, run: python /home/nuri/miniconda3/envs/fasi/lib/python3.12/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+WARNING:robosuite_logs:To setup, run: python /home/nuri/miniconda3/envs/fasi/lib/python3.12/site-packages/robosuite/scripts/setup_macros.py
+WARNING:root:Vision embedding key might need handling: model.paligemma_with_expert.paligemma.model.vision_tower.vision_model.embeddings.patch_embedding.bias
+WARNING:root:Vision embedding key might need handling: model.paligemma_with_expert.paligemma.model.vision_tower.vision_model.embeddings.patch_embedding.weight
+The PI05 model is a direct port of the OpenPI implementation. 
+This implementation follows the original OpenPI structure for compatibility. 
+Original implementation: https://github.com/Physical-Intelligence/openpi
+Loading model from: /home/nuri/yuna/ckpt/pi05_libero_finetuned
+✓ Loaded state dict from model.safetensors
+All keys loaded successfully!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Local assets not found. Downloading from HuggingFace Hub...
+Assets already downloaded at /home/nuri/.cache/libero/assets
+[o0] rand32 -> 정상파지 | 유도 호출 2 | 행동 변화(앞10 위치) 1.807 | 예측점수 감소 +0.252 | 3.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o1] rand32 -> 빈손 | 유도 호출 2 | 행동 변화(앞10 위치) 1.497 | 예측점수 감소 +0.489 | 2.6s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o11] rand32 -> 빈손 | 유도 호출 4 | 행동 변화(앞10 위치) 2.925 | 예측점수 감소 +0.799 | 3.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o21] rand32 -> 빈손 | 유도 호출 12 | 행동 변화(앞10 위치) 2.219 | 예측점수 감소 -0.517 | 5.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o40] rand32 -> 닫힘없음 | 유도 호출 12 | 행동 변화(앞10 위치) 5.199 | 예측점수 감소 +1.643 | 4.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o57] rand32 -> 닫힘없음 | 유도 호출 12 | 행동 변화(앞10 위치) 3.606 | 예측점수 감소 +0.323 | 4.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o68] rand32 -> 접촉만 | 유도 호출 2 | 행동 변화(앞10 위치) 2.631 | 예측점수 감소 +1.642 | 2.5s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o70] rand32 -> 접촉만 | 유도 호출 7 | 행동 변화(앞10 위치) 2.645 | 예측점수 감소 -0.346 | 4.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o101] rand32 -> 빈손 | 유도 호출 4 | 행동 변화(앞10 위치) 2.790 | 예측점수 감소 -1.600 | 3.2s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o108] rand32 -> 빈손 | 유도 호출 3 | 행동 변화(앞10 위치) 5.322 | 예측점수 감소 -2.940 | 3.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o121] rand32 -> 접촉만 | 유도 호출 2 | 행동 변화(앞10 위치) 4.631 | 예측점수 감소 -0.506 | 2.5s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o139] rand32 -> 빈손 | 유도 호출 2 | 행동 변화(앞10 위치) 2.488 | 예측점수 감소 +0.031 | 2.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o142] rand32 -> 빈손 | 유도 호출 4 | 행동 변화(앞10 위치) 0.883 | 예측점수 감소 +1.250 | 3.5s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o144] rand32 -> 접촉만 | 유도 호출 3 | 행동 변화(앞10 위치) 3.189 | 예측점수 감소 -0.700 | 2.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o147] rand32 -> 빈손 | 유도 호출 9 | 행동 변화(앞10 위치) 1.507 | 예측점수 감소 +1.809 | 4.6s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o160] rand32 -> 빈손 | 유도 호출 2 | 행동 변화(앞10 위치) 2.638 | 예측점수 감소 -0.269 | 2.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o167] rand32 -> 빈손 | 유도 호출 11 | 행동 변화(앞10 위치) 2.003 | 예측점수 감소 -2.767 | 5.3s
+[o183] rand32 -> 접촉만 | 유도 호출 5 | 행동 변화(앞10 위치) 3.317 | 예측점수 감소 +1.871 | 3.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o184] rand32 -> 닫힘없음 | 유도 호출 12 | 행동 변화(앞10 위치) 4.010 | 예측점수 감소 -1.338 | 4.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o196] rand32 -> 빈손 | 유도 호출 3 | 행동 변화(앞10 위치) 3.034 | 예측점수 감소 +0.959 | 2.6s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o205] rand32 -> 빈손 | 유도 호출 5 | 행동 변화(앞10 위치) 2.919 | 예측점수 감소 -2.702 | 4.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o223] rand32 -> 빈손 | 유도 호출 3 | 행동 변화(앞10 위치) 5.337 | 예측점수 감소 -1.254 | 3.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o228] rand32 -> 닫힘없음 | 유도 호출 12 | 행동 변화(앞10 위치) 10.491 | 예측점수 감소 -0.631 | 4.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o243] rand32 -> 빈손 | 유도 호출 2 | 행동 변화(앞10 위치) 1.410 | 예측점수 감소 -0.674 | 2.4s
+[o248] rand32 -> 빈손 | 유도 호출 2 | 행동 변화(앞10 위치) 2.778 | 예측점수 감소 +0.131 | 2.5s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o249] rand32 -> 빈손 | 유도 호출 2 | 행동 변화(앞10 위치) 1.332 | 예측점수 감소 -1.029 | 2.9s
+[o255] rand32 -> 빈손 | 유도 호출 4 | 행동 변화(앞10 위치) 4.706 | 예측점수 감소 -4.004 | 3.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o285] rand32 -> 정상파지 | 유도 호출 2 | 행동 변화(앞10 위치) 1.677 | 예측점수 감소 +0.630 | 2.6s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o288] rand32 -> 빈손 | 유도 호출 5 | 행동 변화(앞10 위치) 4.185 | 예측점수 감소 +0.070 | 3.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o291] rand32 -> 빈손 | 유도 호출 2 | 행동 변화(앞10 위치) 1.840 | 예측점수 감소 -3.079 | 2.5s
+총 141s

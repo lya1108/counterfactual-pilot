@@ -1,0 +1,151 @@
+SAFE 격자 360 칸, 베이스라인 격자 396 칸 (실패 0 칸)
+
+=== 선택 (val_seen pooled falert_early, seed 평균). val_unseen 미사용 ===
+  SAFE-MLP           agg_hori=Mean        {'lr': 0.001, 'lam_reg': 0.001}                            val_seen 0.9314
+  SAFE-LSTM          agg_hori=Mean        {'lr': 1e-05, 'lam_reg': 0.01}                             val_seen 0.9248
+  embed-mahala       agg_hori=First       {'distance': 'mahala', 'cumsum': True}                     val_seen 0.9363
+  embed-cosine       agg_hori=Mean        {'distance': 'cosine', 'topk': 1, 'cumsum': True}          val_seen 0.9403
+  embed-euclid       agg_hori=Mean        {'distance': 'euclid', 'topk': 1, 'cumsum': True}          val_seen 0.9214
+  embed-pca_kmeans   agg_hori=First&Last  {'distance': 'pca_kmeans', 'pca_dim': 32, 'n_clusters': 64, 'cumsum': False} val_seen 0.8415
+  logpZO             agg_hori=Mean        {'batch_size': 32, 'forward_chunk_size': 512}              val_seen 0.9010
+
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+=== val_unseen, 3 seed 평균 ± 표준편차 ===
+                   탐지기     early pooled   early task-macro     end pooled   end task-macro
+              SAFE-MLP      0.346±0.039        0.648±0.041    0.900±0.050      0.958±0.028
+             SAFE-LSTM      0.389±0.052        0.698±0.032    0.768±0.082      0.845±0.056
+          embed-mahala      0.281±0.006        0.652±0.009    0.993±0.003      0.989±0.004
+          embed-cosine      0.363±0.066        0.615±0.006    0.814±0.053      0.854±0.033
+          embed-euclid      0.413±0.151        0.542±0.041    0.863±0.040      0.859±0.048
+      embed-pca_kmeans      0.377±0.056        0.439±0.035    0.655±0.048      0.656±0.014
+                logpZO      0.501±0.080        0.308±0.110    0.705±0.102      0.470±0.228
+         Head T (ours)      0.618±0.026        0.722±0.021    0.840±0.022      0.877±0.032
+            clock (시계)      0.235±0.000        0.500±0.000    0.981±0.000      0.968±0.000
+
+=== seed 는 무엇을 바꾸는가 (SAFE-LSTM, 선택된 설정) ===
+  SAFE 는 split 과 모델 초기화 앞에서 seed_everything(seed) 를 한 번만 부른다 —
+  그래서 한 seed 가 둘 다 움직인다. 아래는 그것을 분해한 것이다.
+
+                      설정    val_unseen early pooled      표준편차
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+          공식 (분할+초기화 함께)     [0.4488 0.3581 0.3602]    0.0518
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+             분할 고정, 초기화만     [0.4591 0.4216 0.4764]    0.0280
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+             초기화 고정, 분할만     [0.4591 0.3802 0.3678]    0.0495

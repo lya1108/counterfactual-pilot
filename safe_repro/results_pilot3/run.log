@@ -1,0 +1,67 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+WARNING:robosuite_logs:No private macro file found!
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+WARNING:robosuite_logs:It is recommended to use a private macro file
+[robosuite WARNING] To setup, run: python /home/nuri/miniconda3/envs/fasi/lib/python3.12/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+WARNING:robosuite_logs:To setup, run: python /home/nuri/miniconda3/envs/fasi/lib/python3.12/site-packages/robosuite/scripts/setup_macros.py
+WARNING:root:Vision embedding key might need handling: model.paligemma_with_expert.paligemma.model.vision_tower.vision_model.embeddings.patch_embedding.bias
+WARNING:root:Vision embedding key might need handling: model.paligemma_with_expert.paligemma.model.vision_tower.vision_model.embeddings.patch_embedding.weight
+The PI05 model is a direct port of the OpenPI implementation. 
+This implementation follows the original OpenPI structure for compatibility. 
+Original implementation: https://github.com/Physical-Intelligence/openpi
+Loading model from: /home/nuri/yuna/ckpt/pi05_libero_finetuned
+✓ Loaded state dict from model.safetensors
+All keys loaded successfully!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Local assets not found. Downloading from HuggingFace Hub...
+Assets already downloaded at /home/nuri/.cache/libero/assets
+[0] libero_goal/t0 i21: 평가 (유효 1) 저장 대비 0.0e+00 m, 같은 창 저장 정상파지 | {'0i': '정상파지', '0ii': '정상파지', '1i': '닫힘없음', '1ii': '정상파지', '2i': '닫힘없음', '2ii': '정상파지', '3i': '빈손', '3ii': '접촉만'} | 17.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[1] libero_10/t0 i29: 평가 (유효 2) 저장 대비 0.0e+00 m, 같은 창 저장 닫힘없음 | {'0i': '닫힘없음', '0ii': '닫힘없음', '1i': '닫힘없음', '1ii': '정상파지', '2i': '닫힘없음', '2ii': '닫힘없음', '3i': '닫힘없음', '3ii': '정상파지'} | 23.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[2] libero_10/t9 i26: 제외 - 재생 불일치(발동 전) (eef 1.9e-02 m, 행동 1.93)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[3] libero_spatial/t4 i34: 제외 - 재생 불일치(발동 전) (eef 3.5e-02 m, 행동 1.92)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[4] libero_goal/t9 i37: 평가 (유효 3) 저장 대비 0.0e+00 m, 같은 창 저장 빈손 | {'0i': '빈손', '0ii': '빈손', '1i': '빈손', '1ii': '빈손', '2i': '빈손', '2ii': '빈손', '3i': '빈손', '3ii': '빈손'} | 17.6s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[5] libero_object/t4 i29: 평가 (유효 4) 저장 대비 0.0e+00 m, 같은 창 저장 빈손 | {'0i': '빈손', '0ii': '빈손', '1i': '빈손', '1ii': '접촉만', '2i': '빈손', '2ii': '빈손', '3i': '빈손', '3ii': '빈손'} | 19.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[6] libero_object/t0 i8: 평가 (유효 5) 저장 대비 0.0e+00 m, 같은 창 저장 빈손 | {'0i': '빈손', '0ii': '빈손', '1i': '닫힘없음', '1ii': '빈손', '2i': '닫힘없음', '2ii': '빈손', '3i': '빈손', '3ii': '빈손'} | 22.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[7] libero_spatial/t6 i20: 평가 (유효 6) 저장 대비 0.0e+00 m, 같은 창 저장 접촉만 | {'0i': '접촉만', '0ii': '접촉만', '1i': '빈손', '1ii': '빈손', '2i': '접촉만', '2ii': '정상파지', '3i': '접촉만', '3ii': '빈손'} | 16.2s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[8] libero_object/t9 i13: 평가 (유효 7) 저장 대비 0.0e+00 m, 같은 창 저장 빈손 | {'0i': '빈손', '0ii': '빈손', '1i': '빈손', '1ii': '빈손', '2i': '빈손', '2ii': '빈손', '3i': '빈손', '3ii': '빈손'} | 21.5s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[9] libero_goal/t2 i39: 평가 (유효 8) 저장 대비 0.0e+00 m, 같은 창 저장 빈손 | {'0i': '빈손', '0ii': '빈손', '1i': '빈손', '1ii': '빈손', '2i': '빈손', '2ii': '빈손', '3i': '빈손', '3ii': '빈손'} | 15.6s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[10] libero_10/t4 i27: 평가 (유효 9) 저장 대비 0.0e+00 m, 같은 창 저장 빈손 | {'0i': '빈손', '0ii': '빈손', '1i': '빈손', '1ii': '빈손', '2i': '빈손', '2ii': '빈손', '3i': '빈손', '3ii': '빈손'} | 16.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[11] libero_10/t2 i47: 평가 (유효 10) 저장 대비 0.0e+00 m, 같은 창 저장 빈손 | {'0i': '빈손', '0ii': '빈손', '1i': '빈손', '1ii': '빈손', '2i': '빈손', '2ii': '빈손', '3i': '빈손', '3ii': '빈손'} | 13.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[12] libero_10/t6 i44: 평가 (유효 11) 저장 대비 0.0e+00 m, 같은 창 저장 빈손 | {'0i': '빈손', '0ii': '빈손', '1i': '빈손', '1ii': '빈손', '2i': '빈손', '2ii': '빈손', '3i': '빈손', '3ii': '빈손'} | 14.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[13] libero_object/t2 i44: 평가 (유효 12) 저장 대비 0.0e+00 m, 같은 창 저장 정상파지 | {'0i': '정상파지', '0ii': '정상파지', '1i': '정상파지', '1ii': '정상파지', '2i': '정상파지', '2ii': '정상파지', '3i': '정상파지', '3ii': '정상파지'} | 14.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[14] libero_10/t0 i19: 평가 (유효 13) 저장 대비 0.0e+00 m, 같은 창 저장 빈손 | {'0i': '빈손', '0ii': '빈손', '1i': '빈손', '1ii': '빈손', '2i': '빈손', '2ii': '빈손', '3i': '빈손', '3ii': '빈손'} | 23.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[15] libero_10/t9 i5: 제외 - 재생 불일치(발동 전) (eef 3.0e-02 m, 행동 1.92)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[16] libero_spatial/t4 i46: 제외 - 재생 불일치(발동 전) (eef 3.7e-02 m, 행동 1.91)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[17] libero_goal/t9 i15: 제외 - 재생 불일치(발동 전) (eef 1.5e-02 m, 행동 1.91)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[18] libero_object/t4 i10: 평가 (유효 14) 저장 대비 0.0e+00 m, 같은 창 저장 빈손 | {'0i': '빈손', '0ii': '빈손', '1i': '빈손', '1ii': '빈손', '2i': '빈손', '2ii': '빈손', '3i': '정상파지', '3ii': '빈손'} | 27.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[19] libero_object/t0 i19: 평가 (유효 15) 저장 대비 0.0e+00 m, 같은 창 저장 빈손 | {'0i': '빈손', '0ii': '빈손', '1i': '빈손', '1ii': '빈손', '2i': '빈손', '2ii': '빈손', '3i': '빈손', '3ii': '빈손'} | 14.5s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[20] libero_spatial/t6 i39: 평가 (유효 16) 저장 대비 0.0e+00 m, 같은 창 저장 접촉만 | {'0i': '접촉만', '0ii': '접촉만', '1i': '빈손', '1ii': '빈손', '2i': '빈손', '2ii': '빈손', '3i': '접촉만', '3ii': '닫는중이탈'} | 23.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[21] libero_object/t9 i4: 평가 (유효 17) 저장 대비 0.0e+00 m, 같은 창 저장 빈손 | {'0i': '빈손', '0ii': '빈손', '1i': '접촉만', '1ii': '접촉만', '2i': '접촉만', '2ii': '빈손', '3i': '접촉만', '3ii': '빈손'} | 13.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[22] libero_goal/t2 i37: 평가 (유효 18) 저장 대비 0.0e+00 m, 같은 창 저장 정상파지 | {'0i': '정상파지', '0ii': '정상파지', '1i': '정상파지', '1ii': '정상파지', '2i': '정상파지', '2ii': '정상파지', '3i': '정상파지', '3ii': '빈손'} | 12.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[23] libero_10/t4 i48: 평가 (유효 19) 저장 대비 0.0e+00 m, 같은 창 저장 빈손 | {'0i': '빈손', '0ii': '빈손', '1i': '빈손', '1ii': '빈손', '2i': '정상파지', '2ii': '정상파지', '3i': '정상파지', '3ii': '정상파지'} | 20.6s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[24] libero_10/t2 i32: 평가 (유효 20) 저장 대비 0.0e+00 m, 같은 창 저장 빈손 | {'0i': '빈손', '0ii': '빈손', '1i': '빈손', '1ii': '빈손', '2i': '빈손', '2ii': '빈손', '3i': '빈손', '3ii': '빈손'} | 13.5s
+끝: 유효 20개

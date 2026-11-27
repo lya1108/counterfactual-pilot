@@ -1,0 +1,135 @@
+격자 810 칸 = 3x3 집계 x 5 lr x 3 reg x 3 seed x 2 모델
+
+=== 1. 집계 9칸 비교 (각 칸의 lr/reg 는 val_seen 으로만 고름, seed 3개 평균) ===
+          모델    agg_hori    agg_diff     차원  val_seen  val_unseen  task-macro
+    SAFE-MLP       First       First   1024    0.8550      0.4058      0.7053
+    SAFE-MLP       First  First&Last   2048    0.8594      0.4202      0.7142
+    SAFE-MLP       First        Last   1024    0.8644      0.4473      0.7130
+    SAFE-MLP  First&Last       First   2048    0.8644      0.3902      0.6757
+    SAFE-MLP  First&Last  First&Last   4096    0.8693      0.4250      0.7046
+    SAFE-MLP  First&Last        Last   2048    0.8681      0.4049      0.6967
+    SAFE-MLP        Last       First   1024    0.8598      0.2869      0.6487
+    SAFE-MLP        Last  First&Last   2048    0.8658      0.2909      0.7079
+    SAFE-MLP        Last        Last   1024    0.8724      0.3129      0.6576
+   SAFE-LSTM       First       First   1024    0.8402      0.6030      0.7201
+   SAFE-LSTM       First  First&Last   2048    0.8343      0.5776      0.6840
+   SAFE-LSTM       First        Last   1024    0.8324      0.5588      0.7270
+   SAFE-LSTM  First&Last       First   2048    0.8623      0.4301      0.6378
+   SAFE-LSTM  First&Last  First&Last   4096    0.8649      0.4183      0.6822
+   SAFE-LSTM  First&Last        Last   2048    0.8673      0.4227      0.6925
+   SAFE-LSTM        Last       First   1024    0.8552      0.3996      0.4651
+   SAFE-LSTM        Last  First&Last   2048    0.8657      0.4742      0.6244
+   SAFE-LSTM        Last        Last   1024    0.8713      0.4495      0.6371
+
+=== 2. 선택 (val_seen pooled falert_early argmax, 9칸 x lr x reg 전체에서) ===
+    SAFE-MLP Last/Last  lr=0.0001   λ_reg=0.001    val_seen 0.8724
+   SAFE-LSTM Last/Last  lr=1e-05    λ_reg=0.01     val_seen 0.8713
+    SAFE-MLP (Mean/Mean) 참고용  lr=0.001    λ_reg=0.001    val_seen 0.8713
+   SAFE-LSTM (Mean/Mean) 참고용  lr=1e-05    λ_reg=0.01     val_seen 0.8758
+
+Seen tasks: [0, 1, 2, 3, 4, 5, 7, 8, 9, 11, 12, 14, 15, 16, 17, 18], Unseen tasks: [6, 10, 13, 19]
+train: 96 rollouts, 40 success, 56 fail
+val_seen: 64 rollouts, 27 success, 37 fail
+val_unseen: 200 rollouts, 103 success, 97 fail
+Seen tasks: [0, 1, 2, 3, 4, 5, 7, 8, 9, 11, 12, 14, 15, 16, 17, 18], Unseen tasks: [6, 10, 13, 19]
+train: 96 rollouts, 36 success, 60 fail
+val_seen: 64 rollouts, 31 success, 33 fail
+val_unseen: 200 rollouts, 103 success, 97 fail
+Seen tasks: [0, 1, 2, 3, 4, 5, 7, 8, 9, 11, 12, 14, 15, 16, 17, 18], Unseen tasks: [6, 10, 13, 19]
+train: 96 rollouts, 41 success, 55 fail
+val_seen: 64 rollouts, 26 success, 38 fail
+val_unseen: 200 rollouts, 103 success, 97 fail
+Seen tasks: [0, 1, 2, 3, 4, 5, 7, 8, 9, 11, 12, 14, 15, 16, 17, 18], Unseen tasks: [6, 10, 13, 19]
+train: 96 rollouts, 40 success, 56 fail
+val_seen: 64 rollouts, 27 success, 37 fail
+val_unseen: 200 rollouts, 103 success, 97 fail
+Seen tasks: [0, 1, 2, 3, 4, 5, 7, 8, 9, 11, 12, 14, 15, 16, 17, 18], Unseen tasks: [6, 10, 13, 19]
+train: 96 rollouts, 36 success, 60 fail
+val_seen: 64 rollouts, 31 success, 33 fail
+val_unseen: 200 rollouts, 103 success, 97 fail
+Seen tasks: [0, 1, 2, 3, 4, 5, 7, 8, 9, 11, 12, 14, 15, 16, 17, 18], Unseen tasks: [6, 10, 13, 19]
+train: 96 rollouts, 41 success, 55 fail
+val_seen: 64 rollouts, 26 success, 38 fail
+val_unseen: 200 rollouts, 103 success, 97 fail
+Seen tasks: [0, 1, 2, 3, 4, 5, 7, 8, 9, 11, 12, 14, 15, 16, 17, 18], Unseen tasks: [6, 10, 13, 19]
+train: 96 rollouts, 40 success, 56 fail
+val_seen: 64 rollouts, 27 success, 37 fail
+val_unseen: 200 rollouts, 103 success, 97 fail
+Seen tasks: [0, 1, 2, 3, 4, 5, 7, 8, 9, 11, 12, 14, 15, 16, 17, 18], Unseen tasks: [6, 10, 13, 19]
+train: 96 rollouts, 36 success, 60 fail
+val_seen: 64 rollouts, 31 success, 33 fail
+val_unseen: 200 rollouts, 103 success, 97 fail
+Seen tasks: [0, 1, 2, 3, 4, 5, 7, 8, 9, 11, 12, 14, 15, 16, 17, 18], Unseen tasks: [6, 10, 13, 19]
+train: 96 rollouts, 41 success, 55 fail
+val_seen: 64 rollouts, 26 success, 38 fail
+val_unseen: 200 rollouts, 103 success, 97 fail
+Seen tasks: [0, 1, 2, 3, 4, 5, 7, 8, 9, 11, 12, 14, 15, 16, 17, 18], Unseen tasks: [6, 10, 13, 19]
+train: 96 rollouts, 40 success, 56 fail
+val_seen: 64 rollouts, 27 success, 37 fail
+val_unseen: 200 rollouts, 103 success, 97 fail
+Seen tasks: [0, 1, 2, 3, 4, 5, 7, 8, 9, 11, 12, 14, 15, 16, 17, 18], Unseen tasks: [6, 10, 13, 19]
+train: 96 rollouts, 36 success, 60 fail
+val_seen: 64 rollouts, 31 success, 33 fail
+val_unseen: 200 rollouts, 103 success, 97 fail
+Seen tasks: [0, 1, 2, 3, 4, 5, 7, 8, 9, 11, 12, 14, 15, 16, 17, 18], Unseen tasks: [6, 10, 13, 19]
+train: 96 rollouts, 41 success, 55 fail
+val_seen: 64 rollouts, 26 success, 38 fail
+val_unseen: 200 rollouts, 103 success, 97 fail
+=== 3. Task Failure AUROC (val_unseen, 3 seed 평균±표준편차) ===
+  탐지기               집계칸            early pooled  early task-macro    end pooled  end task-macro
+  SAFE-MLP             Last/Last          0.313±0.012       0.658±0.077   0.930±0.023     0.949±0.036
+  SAFE-LSTM            Last/Last          0.449±0.084       0.637±0.058   0.787±0.088     0.872±0.031
+  SAFE-MLP (Mean/Mean) Mean/Mean          0.511±0.180       0.679±0.043   0.964±0.023     0.957±0.027
+  SAFE-LSTM (Mean/Mean) Mean/Mean          0.463±0.077       0.696±0.030   0.815±0.019     0.811±0.047
+  Head T (suf_mean)    Mean/Mean          0.735±0.079       0.783±0.023   0.920±0.033     0.913±0.022
+  Head T (같은 칸)     Last/Last          0.528±0.119       0.623±0.035   0.822±0.129     0.801±0.071
+  clock (시계)         Last/Last          0.235±0.000       0.500±0.000   0.985±0.000     0.975±0.000
+
+=== 4. 성공 에피소드 오경보율을 맞춘 작동점 (임계값은 val_seen 성공 에피소드에서만) ===
+  탐지 시점은 환경 스텝, 리드타임은 경보부터 에피소드 끝까지 남은 환경 스텝
+  --- 목표 오경보율 5% ---
+  탐지기                     실제 오경보율       실패 탐지율       평균 탐지 스텝       평균 리드타임
+  SAFE-MLP                     0.010        0.299            268            29
+  SAFE-LSTM                    0.091        0.440            192            95
+  SAFE-MLP (Mean/Mean)         0.010        0.474            263            33
+  SAFE-LSTM (Mean/Mean)         0.003        0.306            212            83
+  Head T (suf_mean)            0.013        0.498            159           134
+  Head T (같은 칸)             0.036        0.189            188           108
+  clock (시계)                 0.016        0.333            270            17
+
+  --- 목표 오경보율 10% ---
+  탐지기                     실제 오경보율       실패 탐지율       평균 탐지 스텝       평균 리드타임
+  SAFE-MLP                     0.071        0.584            234            60
+  SAFE-LSTM                    0.210        0.629            171           116
+  SAFE-MLP (Mean/Mean)         0.065        0.708            228            64
+  SAFE-LSTM (Mean/Mean)         0.094        0.509            197            95
+  Head T (suf_mean)            0.029        0.601            147           145
+  Head T (같은 칸)             0.074        0.302            173           121
+  clock (시계)                 0.094        1.000            257            31
+
+  --- 목표 오경보율 20% ---
+  탐지기                     실제 오경보율       실패 탐지율       평균 탐지 스텝       평균 리드타임
+  SAFE-MLP                     0.395        0.966            181           107
+  SAFE-LSTM                    0.434        0.828            145           141
+  SAFE-MLP (Mean/Mean)         0.476        0.935            145           143
+  SAFE-LSTM (Mean/Mean)         0.301        0.759            170           118
+  Head T (suf_mean)            0.142        0.825            117           172
+  Head T (같은 칸)             0.214        0.749            133           156
+  clock (시계)                 0.259        1.000            223            64
+
+=== 5. Functional CP (공식), eval_time='by earliest stop', seed 0 ===
+  SAFE-MLP             α=0.2: 오경보율 0.330 (명목 0.20), 탐지율 0.515, 평균 상대 탐지시간 0.495, bal_acc 0.593
+  SAFE-LSTM            α=0.2: 오경보율 0.000 (명목 0.20), 탐지율 0.021, 평균 상대 탐지시간 0.983, bal_acc 0.510
+  Head T (같은 칸)     α=0.2: 오경보율 0.350 (명목 0.20), 탐지율 0.495, 평균 상대 탐지시간 0.750, bal_acc 0.573
+  clock (시계)         α=0.2: 오경보율 0.000 (명목 0.20), 탐지율 0.000, 평균 상대 탐지시간 1.000, bal_acc 0.500
+  Head T (suf_mean)    α=0.2: 오경보율 0.573 (명목 0.20), 탐지율 0.794, 평균 상대 탐지시간 0.458, bal_acc 0.610
+  SAFE-MLP (Mean/Mean) α=0.2: 오경보율 0.184 (명목 0.20), 탐지율 0.402, 평균 상대 탐지시간 0.607, bal_acc 0.609
+  SAFE-LSTM (Mean/Mean) α=0.2: 오경보율 0.000 (명목 0.20), 탐지율 0.010, 평균 상대 탐지시간 0.994, bal_acc 0.505
+
+=== 6. 1단계(agg_diff=Mean 고정) 대비 early task-macro ===
+  탐지기                     1단계       2단계       차이
+  SAFE-MLP                 0.648     0.658   +0.009
+  SAFE-LSTM                0.698     0.637   -0.061
+  Head T (suf_mean)        0.722     0.783   +0.061
+  clock (시계)             0.500     0.500   +0.000
+  (1단계와 2단계는 롤아웃이 다르다 — 360개 중 32개가 성공/실패가 뒤집혔다)

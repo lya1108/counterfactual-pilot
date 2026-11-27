@@ -1,0 +1,453 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+WARNING:robosuite_logs:No private macro file found!
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+WARNING:robosuite_logs:It is recommended to use a private macro file
+[robosuite WARNING] To setup, run: python /home/nuri/miniconda3/envs/fasi/lib/python3.12/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+WARNING:robosuite_logs:To setup, run: python /home/nuri/miniconda3/envs/fasi/lib/python3.12/site-packages/robosuite/scripts/setup_macros.py
+[full] 대상 228개 (제외 과제 ['libero_10/t9', 'libero_spatial/t4'], r3 유효 20개 유지)
+WARNING:root:Vision embedding key might need handling: model.paligemma_with_expert.paligemma.model.vision_tower.vision_model.embeddings.patch_embedding.bias
+WARNING:root:Vision embedding key might need handling: model.paligemma_with_expert.paligemma.model.vision_tower.vision_model.embeddings.patch_embedding.weight
+The PI05 model is a direct port of the OpenPI implementation. 
+This implementation follows the original OpenPI structure for compatibility. 
+Original implementation: https://github.com/Physical-Intelligence/openpi
+Loading model from: /home/nuri/yuna/ckpt/pi05_libero_finetuned
+✓ Loaded state dict from model.safetensors
+All keys loaded successfully!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Local assets not found. Downloading from HuggingFace Hub...
+Assets already downloaded at /home/nuri/.cache/libero/assets
+[o24] libero_goal/t9 i24 k6 시도 2 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0.     0.     0.0086] 첫파지 ['닫힘없음', '닫힘없음', '빈손'] (저장 닫힘없음) | 반복 3회 행동 동일 후보 4/8 | 60.6s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o25] libero_object/t2 i11 k4 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['정상파지', '정상파지', '정상파지'] (저장 정상파지) | 반복 3회 행동 동일 후보 8/8 | 39.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o26] libero_object/t9 i17 k5 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['접촉만', '접촉만', '접촉만'] (저장 접촉만) | 반복 3회 행동 동일 후보 8/8 | 34.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o27] libero_10/t0 i32 k4 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['닫힘없음', '닫힘없음', '닫힘없음'] (저장 닫힘없음) | 반복 3회 행동 동일 후보 8/8 | 52.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o28] libero_10/t4 i48 k2 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 48.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o29] libero_goal/t2 i10 k2 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 6/8 | 45.2s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o30] libero_goal/t9 i5 k5 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0.0307 0.     0.0243] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 3/8 | 36.2s
+[o31] libero_goal/t9 i35 k10 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0.0128 0.0016 0.0098] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 0/8 | 39.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o32] libero_10/t2 i24 k4 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 7/8 | 34.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o33] libero_10/t6 i34 k2 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 38.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o34] libero_goal/t4 i24 k1 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['정상파지', '정상파지', '정상파지'] (저장 정상파지) | 반복 3회 행동 동일 후보 8/8 | 41.0s
+[o35] libero_goal/t4 i41 k1 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['정상파지', '정상파지', '정상파지'] (저장 정상파지) | 반복 3회 행동 동일 후보 8/8 | 36.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o36] libero_object/t2 i18 k4 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 35.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o39] libero_spatial/t2 i28 k2 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['접촉만', '접촉만', '접촉만'] (저장 접촉만) | 반복 3회 행동 동일 후보 8/8 | 39.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o40] libero_object/t0 i16 k4 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['닫힘없음', '닫힘없음', '닫힘없음'] (저장 닫힘없음) | 반복 3회 행동 동일 후보 8/8 | 58.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o41] libero_goal/t2 i24 k2 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 5/8 | 39.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o43] libero_object/t4 i2 k4 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 61.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o44] libero_goal/t4 i40 k2 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['정상파지', '정상파지', '정상파지'] (저장 정상파지) | 반복 3회 행동 동일 후보 8/8 | 29.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o45] libero_object/t2 i12 k4 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['접촉만', '접촉만', '접촉만'] (저장 접촉만) | 반복 3회 행동 동일 후보 8/8 | 40.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o46] libero_spatial/t9 i4 k2 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['닫힘없음', '닫힘없음', '닫힘없음'] (저장 닫힘없음) | 반복 3회 행동 동일 후보 8/8 | 47.2s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o48] libero_10/t6 i44 k4 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 36.5s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o50] libero_object/t2 i48 k3 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['정상파지', '정상파지', '정상파지'] (저장 정상파지) | 반복 3회 행동 동일 후보 8/8 | 45.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o51] libero_10/t4 i43 k3 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 55.5s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o52] libero_10/t2 i32 k4 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 35.6s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o53] libero_object/t4 i18 k4 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['접촉만', '접촉만', '접촉만'] (저장 접촉만) | 반복 3회 행동 동일 후보 8/8 | 40.5s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o56] libero_10/t2 i10 k3 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 39.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o57] libero_10/t0 i19 k5 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 65.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o58] libero_goal/t2 i12 k4 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['닫힘없음', '닫힘없음', '닫힘없음'] (저장 닫힘없음) | 반복 3회 행동 동일 후보 8/8 | 55.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o59] libero_object/t4 i20 k4 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['닫힘없음', '닫힘없음', '닫힘없음'] (저장 닫힘없음) | 반복 3회 행동 동일 후보 8/8 | 55.5s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o60] libero_spatial/t0 i38 k2 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 40.3s
+[o62] libero_spatial/t0 i8 k2 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['정상파지', '정상파지', '정상파지'] (저장 정상파지) | 반복 3회 행동 동일 후보 8/8 | 47.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o63] libero_goal/t9 i15 k13 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['접촉만', '접촉만', '접촉만'] (저장 접촉만) | 반복 3회 행동 동일 후보 8/8 | 43.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o65] libero_goal/t2 i48 k3 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['정상파지', '정상파지', '정상파지'] (저장 정상파지) | 반복 3회 행동 동일 후보 8/8 | 34.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o66] libero_10/t0 i30 k4 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['닫힘없음', '닫힘없음', '닫힘없음'] (저장 닫힘없음) | 반복 3회 행동 동일 후보 8/8 | 58.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o67] libero_spatial/t9 i29 k3 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 42.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o68] libero_object/t0 i21 k4 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 43.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o69] libero_object/t6 i17 k4 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 37.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o70] libero_object/t9 i13 k5 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 60.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o71] libero_spatial/t6 i39 k4 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['접촉만', '접촉만', '접촉만'] (저장 접촉만) | 반복 3회 행동 동일 후보 8/8 | 62.5s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o72] libero_10/t6 i5 k3 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 36.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o73] libero_object/t4 i21 k4 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 70.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o75] libero_object/t0 i30 k4 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 37.5s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o76] libero_10/t0 i1 k43 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['정상파지', '정상파지', '정상파지'] (저장 정상파지) | 반복 3회 행동 동일 후보 8/8 | 45.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o77] libero_object/t6 i1 k4 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 36.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o79] libero_10/t2 i2 k4 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 7/8 | 35.2s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o80] libero_goal/t2 i23 k2 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 41.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o82] libero_object/t2 i20 k5 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['접촉만', '접촉만', '접촉만'] (저장 접촉만) | 반복 3회 행동 동일 후보 8/8 | 45.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o83] libero_object/t4 i45 k5 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['접촉만', '접촉만', '접촉만'] (저장 접촉만) | 반복 3회 행동 동일 후보 8/8 | 52.2s
+[o84] libero_object/t4 i25 k3 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['정상파지', '정상파지', '정상파지'] (저장 정상파지) | 반복 3회 행동 동일 후보 8/8 | 35.6s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o86] libero_spatial/t6 i11 k3 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['정상파지', '정상파지', '정상파지'] (저장 정상파지) | 반복 3회 행동 동일 후보 8/8 | 38.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o87] libero_goal/t6 i30 k3 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['정상파지', '정상파지', '정상파지'] (저장 정상파지) | 반복 3회 행동 동일 후보 8/8 | 40.2s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o89] libero_object/t4 i23 k3 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['접촉만', '접촉만', '접촉만'] (저장 접촉만) | 반복 3회 행동 동일 후보 8/8 | 37.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o90] libero_object/t9 i12 k4 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 35.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o91] libero_10/t0 i25 k9 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 43.9s
+[o92] libero_10/t0 i36 k5 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 57.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o93] libero_10/t2 i31 k3 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 39.5s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o94] libero_10/t0 i12 k12 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 44.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o95] libero_10/t4 i17 k3 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['정상파지', '정상파지', '정상파지'] (저장 정상파지) | 반복 3회 행동 동일 후보 8/8 | 47.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o96] libero_goal/t2 i4 k3 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['접촉만', '접촉만', '접촉만'] (저장 접촉만) | 반복 3회 행동 동일 후보 7/8 | 69.2s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o97] libero_10/t2 i49 k4 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 35.5s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o98] libero_goal/t2 i49 k3 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 7/8 | 48.5s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o99] libero_10/t2 i29 k4 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 35.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o101] libero_object/t4 i40 k5 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 46.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o102] libero_goal/t2 i13 k2 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['닫힘없음', '닫힘없음', '닫힘없음'] (저장 닫힘없음) | 반복 3회 행동 동일 후보 8/8 | 56.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o103] libero_10/t0 i3 k17 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['정상파지', '정상파지', '정상파지'] (저장 정상파지) | 반복 3회 행동 동일 후보 8/8 | 55.5s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o104] libero_10/t4 i19 k2 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 54.2s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o105] libero_object/t0 i40 k3 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 37.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o106] libero_10/t0 i13 k5 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['닫힘없음', '닫힘없음', '닫힘없음'] (저장 닫힘없음) | 반복 3회 행동 동일 후보 8/8 | 70.5s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o108] libero_goal/t9 i3 k13 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['접촉만', '접촉만', '접촉만'] (저장 접촉만) | 반복 3회 행동 동일 후보 8/8 | 43.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o110] libero_goal/t0 i21 k24 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['정상파지', '정상파지', '정상파지'] (저장 정상파지) | 반복 3회 행동 동일 후보 8/8 | 33.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o112] libero_object/t4 i24 k5 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['닫힘없음', '닫힘없음', '닫힘없음'] (저장 닫힘없음) | 반복 3회 행동 동일 후보 8/8 | 54.2s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o114] libero_object/t2 i26 k3 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 41.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o115] libero_spatial/t2 i9 k2 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['정상파지', '정상파지', '정상파지'] (저장 정상파지) | 반복 3회 행동 동일 후보 8/8 | 46.9s
+[o117] libero_spatial/t2 i25 k2 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 40.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o118] libero_object/t4 i11 k4 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 71.5s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o119] libero_goal/t6 i27 k3 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 38.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o120] libero_spatial/t2 i43 k2 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['닫는중이탈', '닫는중이탈', '닫는중이탈'] (저장 닫는중이탈) | 반복 3회 행동 동일 후보 8/8 | 41.6s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o121] libero_object/t6 i2 k4 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 36.5s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o122] libero_10/t2 i43 k4 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 35.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o123] libero_object/t4 i19 k4 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['접촉만', '접촉만', '접촉만'] (저장 접촉만) | 반복 3회 행동 동일 후보 8/8 | 40.5s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o124] libero_goal/t2 i37 k2 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['정상파지', '정상파지', '정상파지'] (저장 정상파지) | 반복 3회 행동 동일 후보 8/8 | 33.2s
+[o125] libero_goal/t2 i33 k3 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 45.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o126] libero_object/t9 i0 k3 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['정상파지', '정상파지', '정상파지'] (저장 정상파지) | 반복 3회 행동 동일 후보 8/8 | 41.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o127] libero_goal/t4 i14 k2 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['정상파지', '정상파지', '정상파지'] (저장 정상파지) | 반복 3회 행동 동일 후보 8/8 | 30.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o128] libero_10/t6 i17 k3 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['접촉만', '접촉만', '접촉만'] (저장 접촉만) | 반복 3회 행동 동일 후보 8/8 | 36.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o129] libero_goal/t2 i3 k4 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 61.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o130] libero_spatial/t0 i13 k2 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['정상파지', '정상파지', '정상파지'] (저장 정상파지) | 반복 3회 행동 동일 후보 8/8 | 39.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o131] libero_goal/t2 i19 k4 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 52.2s
+[o132] libero_goal/t2 i30 k2 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['정상파지', '정상파지', '정상파지'] (저장 정상파지) | 반복 3회 행동 동일 후보 8/8 | 33.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o133] libero_object/t4 i26 k4 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['접촉만', '접촉만', '접촉만'] (저장 접촉만) | 반복 3회 행동 동일 후보 8/8 | 40.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o134] libero_10/t0 i28 k8 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 48.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o137] libero_object/t0 i46 k3 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 42.0s
+[o138] libero_object/t0 i0 k3 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['닫는중이탈', '닫는중이탈', '닫는중이탈'] (저장 닫는중이탈) | 반복 3회 행동 동일 후보 8/8 | 42.5s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o139] libero_10/t6 i2 k3 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 36.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o141] libero_10/t0 i29 k5 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['닫힘없음', '닫힘없음', '닫힘없음'] (저장 닫힘없음) | 반복 3회 행동 동일 후보 8/8 | 61.2s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o142] libero_10/t4 i41 k3 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 52.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o143] libero_object/t9 i21 k3 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 40.6s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o144] libero_object/t2 i0 k3 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 42.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o145] libero_10/t0 i21 k9 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 44.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o146] libero_object/t4 i32 k6 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['접촉만', '접촉만', '접촉만'] (저장 접촉만) | 반복 3회 행동 동일 후보 8/8 | 46.9s
+[o147] libero_object/t4 i29 k4 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 49.5s
+[o148] libero_object/t4 i35 k11 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 76.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o149] libero_goal/t6 i26 k3 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['정상파지', '정상파지', '정상파지'] (저장 정상파지) | 반복 3회 행동 동일 후보 8/8 | 39.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o150] libero_goal/t9 i7 k6 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0.0155 0.0155 0.0155] 첫파지 ['정상파지', '정상파지', '정상파지'] (저장 정상파지) | 반복 3회 행동 동일 후보 0/8 | 40.5s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o153] libero_goal/t2 i22 k3 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 6/8 | 52.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o154] libero_spatial/t9 i0 k3 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 47.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o156] libero_object/t9 i48 k4 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 50.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o157] libero_10/t6 i14 k3 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['정상파지', '정상파지', '정상파지'] (저장 정상파지) | 반복 3회 행동 동일 후보 8/8 | 38.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o158] libero_10/t0 i8 k8 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 62.0s
+[o159] libero_10/t0 i5 k9 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['정상파지', '정상파지', '정상파지'] (저장 정상파지) | 반복 3회 행동 동일 후보 8/8 | 60.5s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o160] libero_object/t9 i4 k4 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 37.2s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o161] libero_spatial/t2 i1 k2 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['정상파지', '정상파지', '정상파지'] (저장 정상파지) | 반복 3회 행동 동일 후보 8/8 | 41.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o162] libero_object/t4 i43 k3 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['접촉만', '접촉만', '접촉만'] (저장 접촉만) | 반복 3회 행동 동일 후보 8/8 | 40.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o164] libero_goal/t6 i9 k3 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['정상파지', '정상파지', '정상파지'] (저장 정상파지) | 반복 3회 행동 동일 후보 8/8 | 33.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o165] libero_object/t4 i47 k4 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['접촉만', '접촉만', '접촉만'] (저장 접촉만) | 반복 3회 행동 동일 후보 8/8 | 41.5s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o166] libero_goal/t9 i18 k14 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0.0072 0.     0.0042] 첫파지 ['닫힘없음', '닫힘없음', '닫힘없음'] (저장 닫힘없음) | 반복 3회 행동 동일 후보 0/8 | 58.5s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o167] libero_goal/t2 i42 k4 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['닫힘없음', '닫힘없음', '닫힘없음'] (저장 닫힘없음) | 반복 3회 행동 동일 후보 8/8 | 58.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o168] libero_spatial/t6 i23 k3 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 42.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o169] libero_goal/t2 i0 k2 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['정상파지', '정상파지', '정상파지'] (저장 정상파지) | 반복 3회 행동 동일 후보 8/8 | 34.7s
+[o170] libero_goal/t2 i26 k3 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 55.6s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o171] libero_object/t6 i5 k4 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['접촉만', '접촉만', '접촉만'] (저장 접촉만) | 반복 3회 행동 동일 후보 8/8 | 36.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o174] libero_goal/t2 i28 k2 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['정상파지', '정상파지', '정상파지'] (저장 정상파지) | 반복 3회 행동 동일 후보 8/8 | 33.6s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o175] libero_10/t0 i9 k6 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 45.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o176] libero_10/t2 i36 k4 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 36.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o177] libero_goal/t2 i7 k3 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 47.6s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o178] libero_10/t0 i37 k10 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['정상파지', '정상파지', '정상파지'] (저장 정상파지) | 반복 3회 행동 동일 후보 8/8 | 42.5s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o179] libero_spatial/t0 i49 k2 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['정상파지', '정상파지', '정상파지'] (저장 정상파지) | 반복 3회 행동 동일 후보 8/8 | 32.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o180] libero_spatial/t9 i34 k2 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 47.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o181] libero_10/t0 i22 k4 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['접촉만', '접촉만', '접촉만'] (저장 접촉만) | 반복 3회 행동 동일 후보 8/8 | 48.7s
+[o182] libero_10/t0 i11 k9 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 37.2s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o183] libero_goal/t2 i16 k3 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['닫힘없음', '닫힘없음', '닫힘없음'] (저장 닫힘없음) | 반복 3회 행동 동일 후보 8/8 | 56.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o184] libero_10/t0 i49 k5 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 39.5s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o186] libero_goal/t4 i45 k1 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['정상파지', '정상파지', '정상파지'] (저장 정상파지) | 반복 3회 행동 동일 후보 8/8 | 30.5s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o187] libero_spatial/t6 i20 k4 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['접촉만', '접촉만', '접촉만'] (저장 접촉만) | 반복 3회 행동 동일 후보 8/8 | 42.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o188] libero_goal/t2 i36 k2 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 3/8 | 46.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o190] libero_spatial/t6 i2 k3 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['정상파지', '정상파지', '정상파지'] (저장 정상파지) | 반복 3회 행동 동일 후보 8/8 | 41.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o192] libero_object/t9 i1 k3 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 35.6s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o194] libero_10/t0 i2 k4 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['닫힘없음', '닫힘없음', '닫힘없음'] (저장 닫힘없음) | 반복 3회 행동 동일 후보 8/8 | 56.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o196] libero_10/t2 i5 k4 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 35.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o197] libero_object/t4 i46 k4 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['접촉만', '접촉만', '접촉만'] (저장 접촉만) | 반복 3회 행동 동일 후보 8/8 | 40.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o198] libero_goal/t9 i1 k6 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0.0113 0.0247 0.0247] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 0/8 | 37.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o199] libero_10/t0 i17 k7 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 54.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o200] libero_10/t2 i9 k4 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 7/8 | 35.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o202] libero_10/t6 i22 k3 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['닫는중이탈', '닫는중이탈', '닫는중이탈'] (저장 닫는중이탈) | 반복 3회 행동 동일 후보 8/8 | 43.5s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o203] libero_object/t6 i48 k4 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['접촉만', '접촉만', '접촉만'] (저장 접촉만) | 반복 3회 행동 동일 후보 8/8 | 36.2s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o204] libero_10/t0 i23 k10 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['닫힘없음', '닫힘없음', '닫힘없음'] (저장 닫힘없음) | 반복 3회 행동 동일 후보 8/8 | 62.3s
+[o205] libero_10/t0 i20 k9 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['닫힘없음', '닫힘없음', '닫힘없음'] (저장 닫힘없음) | 반복 3회 행동 동일 후보 8/8 | 64.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o206] libero_10/t4 i5 k3 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['정상파지', '정상파지', '정상파지'] (저장 정상파지) | 반복 3회 행동 동일 후보 8/8 | 40.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o207] libero_goal/t9 i44 k12 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 46.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o210] libero_10/t2 i16 k4 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 35.5s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o211] libero_goal/t2 i34 k3 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['정상파지', '정상파지', '정상파지'] (저장 정상파지) | 반복 3회 행동 동일 후보 8/8 | 53.5s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o212] libero_spatial/t2 i17 k2 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['정상파지', '정상파지', '정상파지'] (저장 정상파지) | 반복 3회 행동 동일 후보 8/8 | 38.6s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o214] libero_object/t0 i8 k4 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 65.2s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o215] 제외: 10회 재시도 내 후보0 첫 행동 정확 일치 없음 (시도 10, 차 [0.0104, 0.0196, 0.0191, 0.0191, 0.011, 0.0196, 0.0098, 0.0098, 0.0097, 0.0196])
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o216] libero_goal/t6 i22 k3 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['정상파지', '정상파지', '정상파지'] (저장 정상파지) | 반복 3회 행동 동일 후보 8/8 | 37.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o217] libero_goal/t9 i16 k14 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['정상파지', '정상파지', '정상파지'] (저장 정상파지) | 반복 3회 행동 동일 후보 0/8 | 42.9s
+[o218] libero_goal/t9 i23 k18 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 43.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o219] libero_object/t4 i10 k7 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 75.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o220] libero_10/t0 i14 k7 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['닫힘없음', '닫힘없음', '닫힘없음'] (저장 닫힘없음) | 반복 3회 행동 동일 후보 8/8 | 38.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o221] libero_object/t0 i17 k5 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 38.3s
+[o222] libero_object/t0 i19 k4 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 36.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o223] libero_goal/t9 i22 k8 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0.0092 0.     0.0317] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 1/8 | 38.2s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o224] libero_10/t6 i25 k3 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['정상파지', '정상파지', '정상파지'] (저장 정상파지) | 반복 3회 행동 동일 후보 8/8 | 37.6s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o225] libero_10/t2 i39 k4 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 35.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o226] libero_spatial/t0 i10 k2 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['정상파지', '정상파지', '정상파지'] (저장 정상파지) | 반복 3회 행동 동일 후보 8/8 | 32.2s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o227] libero_10/t0 i46 k4 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['정상파지', '정상파지', '정상파지'] (저장 정상파지) | 반복 3회 행동 동일 후보 8/8 | 65.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o228] libero_object/t0 i49 k3 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 42.5s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o229] libero_10/t0 i31 k8 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 57.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o230] libero_spatial/t2 i33 k2 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['접촉만', '접촉만', '접촉만'] (저장 접촉만) | 반복 3회 행동 동일 후보 8/8 | 45.5s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o231] libero_object/t6 i44 k4 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 36.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o232] libero_spatial/t6 i3 k3 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['정상파지', '정상파지', '정상파지'] (저장 정상파지) | 반복 3회 행동 동일 후보 8/8 | 37.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o233] libero_goal/t2 i38 k3 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 7/8 | 42.4s
+[o235] libero_goal/t2 i14 k4 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 40.2s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o236] libero_goal/t6 i39 k3 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['정상파지', '정상파지', '정상파지'] (저장 정상파지) | 반복 3회 행동 동일 후보 8/8 | 37.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o237] libero_10/t0 i43 k4 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 47.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o238] libero_object/t2 i35 k3 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 43.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o239] libero_object/t9 i26 k4 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 46.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o240] libero_goal/t2 i46 k2 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['접촉만', '접촉만', '접촉만'] (저장 접촉만) | 반복 3회 행동 동일 후보 7/8 | 47.2s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o242] libero_spatial/t6 i18 k3 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['정상파지', '정상파지', '정상파지'] (저장 정상파지) | 반복 3회 행동 동일 후보 8/8 | 38.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o243] libero_10/t2 i20 k4 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 35.5s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o244] libero_10/t4 i28 k3 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['정상파지', '정상파지', '정상파지'] (저장 정상파지) | 반복 3회 행동 동일 후보 8/8 | 64.2s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o245] libero_object/t9 i39 k3 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['정상파지', '정상파지', '정상파지'] (저장 정상파지) | 반복 3회 행동 동일 후보 8/8 | 51.8s
+[o246] libero_object/t9 i10 k3 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 38.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o248] libero_10/t2 i4 k3 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 35.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o249] libero_10/t0 i45 k5 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 68.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o250] libero_object/t9 i23 k3 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['정상파지', '정상파지', '정상파지'] (저장 정상파지) | 반복 3회 행동 동일 후보 8/8 | 42.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o251] libero_goal/t2 i39 k3 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 42.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o253] libero_object/t9 i46 k3 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 40.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o254] libero_goal/t9 i49 k12 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 43.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o255] libero_10/t0 i47 k7 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 73.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o256] libero_object/t2 i24 k7 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['접촉만', '접촉만', '접촉만'] (저장 접촉만) | 반복 3회 행동 동일 후보 8/8 | 42.5s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o257] libero_object/t6 i34 k4 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['접촉만', '접촉만', '접촉만'] (저장 접촉만) | 반복 3회 행동 동일 후보 8/8 | 40.6s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o258] libero_goal/t2 i9 k4 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 41.6s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o259] libero_goal/t4 i15 k1 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['닫는중이탈', '닫는중이탈', '닫는중이탈'] (저장 닫는중이탈) | 반복 3회 행동 동일 후보 8/8 | 39.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o260] libero_10/t6 i28 k3 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['정상파지', '정상파지', '정상파지'] (저장 정상파지) | 반복 3회 행동 동일 후보 8/8 | 36.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o261] libero_10/t2 i47 k4 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 7/8 | 35.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o262] libero_spatial/t9 i15 k3 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['정상파지', '정상파지', '정상파지'] (저장 정상파지) | 반복 3회 행동 동일 후보 8/8 | 48.2s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o263] libero_object/t2 i49 k5 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['정상파지', '정상파지', '정상파지'] (저장 정상파지) | 반복 3회 행동 동일 후보 8/8 | 51.6s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o264] libero_goal/t6 i43 k3 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['접촉만', '접촉만', '접촉만'] (저장 접촉만) | 반복 3회 행동 동일 후보 8/8 | 38.5s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o265] libero_spatial/t0 i16 k3 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['정상파지', '정상파지', '정상파지'] (저장 정상파지) | 반복 3회 행동 동일 후보 8/8 | 35.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o266] libero_goal/t4 i11 k1 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['정상파지', '정상파지', '정상파지'] (저장 정상파지) | 반복 3회 행동 동일 후보 8/8 | 29.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o267] libero_10/t0 i33 k11 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['정상파지', '정상파지', '정상파지'] (저장 정상파지) | 반복 3회 행동 동일 후보 8/8 | 76.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o268] libero_object/t9 i47 k4 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 36.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o269] libero_goal/t2 i35 k2 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 7/8 | 47.3s
+[o270] libero_goal/t2 i41 k2 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['정상파지', '정상파지', '정상파지'] (저장 정상파지) | 반복 3회 행동 동일 후보 8/8 | 27.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o271] libero_10/t6 i1 k3 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['닫는중이탈', '닫는중이탈', '닫는중이탈'] (저장 닫는중이탈) | 반복 3회 행동 동일 후보 8/8 | 36.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o273] libero_object/t4 i15 k4 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 41.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o274] libero_object/t2 i38 k5 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['정상파지', '정상파지', '정상파지'] (저장 정상파지) | 반복 3회 행동 동일 후보 8/8 | 37.6s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o275] libero_spatial/t9 i12 k2 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['정상파지', '정상파지', '정상파지'] (저장 정상파지) | 반복 3회 행동 동일 후보 8/8 | 47.5s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o276] libero_10/t4 i20 k3 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['정상파지', '정상파지', '정상파지'] (저장 정상파지) | 반복 3회 행동 동일 후보 8/8 | 61.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o277] libero_object/t0 i31 k4 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 38.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o278] libero_object/t4 i1 k11 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['닫힘없음', '닫힘없음', '닫힘없음'] (저장 닫힘없음) | 반복 3회 행동 동일 후보 8/8 | 55.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o280] libero_goal/t9 i37 k13 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 42.2s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o281] libero_spatial/t6 i16 k3 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 41.6s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o282] libero_object/t2 i44 k5 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['정상파지', '정상파지', '정상파지'] (저장 정상파지) | 반복 3회 행동 동일 후보 8/8 | 37.2s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o283] libero_10/t0 i15 k13 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['정상파지', '정상파지', '정상파지'] (저장 정상파지) | 반복 3회 행동 동일 후보 8/8 | 53.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o284] libero_goal/t2 i17 k2 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 68.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o285] libero_object/t0 i48 k4 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 38.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o286] libero_spatial/t9 i7 k3 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 47.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o287] libero_goal/t2 i29 k2 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 7/8 | 43.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o288] libero_10/t0 i0 k5 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['접촉만', '접촉만', '접촉만'] (저장 접촉만) | 반복 3회 행동 동일 후보 8/8 | 57.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o289] libero_spatial/t0 i43 k2 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['정상파지', '정상파지', '정상파지'] (저장 정상파지) | 반복 3회 행동 동일 후보 8/8 | 47.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o290] libero_spatial/t6 i34 k3 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['접촉만', '접촉만', '접촉만'] (저장 접촉만) | 반복 3회 행동 동일 후보 8/8 | 45.2s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o291] libero_object/t6 i25 k4 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 35.5s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o293] libero_10/t4 i40 k3 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['빈손', '빈손', '빈손'] (저장 빈손) | 반복 3회 행동 동일 후보 8/8 | 53.6s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o294] libero_object/t4 i22 k4 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['닫힘없음', '닫힘없음', '닫힘없음'] (저장 닫힘없음) | 반복 3회 행동 동일 후보 8/8 | 54.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o298] libero_10/t0 i41 k8 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['닫힘없음', '닫힘없음', '닫힘없음'] (저장 닫힘없음) | 반복 3회 행동 동일 후보 8/8 | 60.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o299] libero_goal/t2 i32 k4 시도 1 | 점검 {'replay': True, 'cand0_action': True, 'restore_exact': True} | 후보0 반복 점수차 [0. 0. 0.] 첫파지 ['닫힘없음', '닫힘없음', '닫힘없음'] (저장 닫힘없음) | 반복 3회 행동 동일 후보 8/8 | 55.4s

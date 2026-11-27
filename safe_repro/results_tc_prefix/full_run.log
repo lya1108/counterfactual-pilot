@@ -1,0 +1,490 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+WARNING:robosuite_logs:No private macro file found!
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+WARNING:robosuite_logs:It is recommended to use a private macro file
+[robosuite WARNING] To setup, run: python /home/nuri/miniconda3/envs/fasi/lib/python3.12/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+WARNING:robosuite_logs:To setup, run: python /home/nuri/miniconda3/envs/fasi/lib/python3.12/site-packages/robosuite/scripts/setup_macros.py
+WARNING:root:Vision embedding key might need handling: model.paligemma_with_expert.paligemma.model.vision_tower.vision_model.embeddings.patch_embedding.bias
+WARNING:root:Vision embedding key might need handling: model.paligemma_with_expert.paligemma.model.vision_tower.vision_model.embeddings.patch_embedding.weight
+The PI05 model is a direct port of the OpenPI implementation. 
+This implementation follows the original OpenPI structure for compatibility. 
+Original implementation: https://github.com/Physical-Intelligence/openpi
+Loading model from: /home/nuri/yuna/ckpt/pi05_libero_finetuned
+✓ Loaded state dict from model.safetensors
+All keys loaded successfully!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Local assets not found. Downloading from HuggingFace Hub...
+Assets already downloaded at /home/nuri/.cache/libero/assets
+[o0] libero_goal/t2 i20 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 4.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o1] libero_goal/t9 i43 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o2] libero_10/t2 i11 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 2.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o3] libero_spatial/t2 i29 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.2s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o4] libero_object/t4 i28 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o5] libero_goal/t9 i29 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.2s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o6] libero_spatial/t6 i44 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o7] libero_object/t2 i46 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o9] libero_goal/t2 i40 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o10] libero_goal/t4 i13 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 2.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o11] libero_object/t0 i4 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o12] libero_10/t0 i38 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 4.6s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o14] libero_spatial/t0 i29 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o15] libero_goal/t2 i15 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.0s
+[o16] libero_goal/t2 i43 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 1.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o17] libero_goal/t6 i40 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o19] libero_object/t0 i33 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o20] libero_10/t2 i7 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 2.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o21] libero_10/t4 i27 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 4.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o23] libero_10/t0 i10 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 4.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o24] libero_goal/t9 i24 시도 3 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 5.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o25] libero_object/t2 i11 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o26] libero_object/t9 i17 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o27] libero_10/t0 i32 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 4.2s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o28] libero_10/t4 i48 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 4.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o29] libero_goal/t2 i10 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o30] libero_goal/t9 i5 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.1s
+[o31] libero_goal/t9 i35 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 2.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o32] libero_10/t2 i24 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 2.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o33] libero_10/t6 i34 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o34] libero_goal/t4 i24 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 2.9s
+[o35] libero_goal/t4 i41 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 1.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o36] libero_object/t2 i18 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o39] libero_spatial/t2 i28 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.2s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o40] libero_object/t0 i16 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o41] libero_goal/t2 i24 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o43] libero_object/t4 i2 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o44] libero_goal/t4 i40 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o45] libero_object/t2 i12 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o46] libero_spatial/t9 i4 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o48] libero_10/t6 i44 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 4.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o50] libero_object/t2 i48 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o51] libero_10/t4 i43 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 4.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o52] libero_10/t2 i32 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 2.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o53] libero_object/t4 i18 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o56] libero_10/t2 i10 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 2.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o57] libero_10/t0 i19 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 4.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o58] libero_goal/t2 i12 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o59] libero_object/t4 i20 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o60] libero_spatial/t0 i38 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.3s
+[o62] libero_spatial/t0 i8 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 2.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o63] libero_goal/t9 i15 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.6s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o65] libero_goal/t2 i48 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o66] libero_10/t0 i30 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 4.2s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o67] libero_spatial/t9 i29 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o68] libero_object/t0 i21 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o69] libero_object/t6 i17 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o70] libero_object/t9 i13 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o71] libero_spatial/t6 i39 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o72] libero_10/t6 i5 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o73] libero_object/t4 i21 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o75] libero_object/t0 i30 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o76] libero_10/t0 i1 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 6.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o77] libero_object/t6 i1 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o79] libero_10/t2 i2 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 2.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o80] libero_goal/t2 i23 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o82] libero_object/t2 i20 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o83] libero_object/t4 i45 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.8s
+[o84] libero_object/t4 i25 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 2.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o86] libero_spatial/t6 i11 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o87] libero_goal/t6 i30 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o89] libero_object/t4 i23 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o90] libero_object/t9 i12 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o91] libero_10/t0 i25 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 4.6s
+[o92] libero_10/t0 i36 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 2.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o93] libero_10/t2 i31 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 2.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o94] libero_10/t0 i12 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 4.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o95] libero_10/t4 i17 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 4.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o96] libero_goal/t2 i4 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o97] libero_10/t2 i49 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 2.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o98] libero_goal/t2 i49 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o99] libero_10/t2 i29 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 2.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o101] libero_object/t4 i40 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o102] libero_goal/t2 i13 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o103] libero_10/t0 i3 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 5.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o104] libero_10/t4 i19 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 4.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o105] libero_object/t0 i40 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o106] libero_10/t0 i13 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 4.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o108] libero_goal/t9 i3 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.6s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o110] libero_goal/t0 i21 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 4.2s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o112] libero_object/t4 i24 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o114] libero_object/t2 i26 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o115] libero_spatial/t2 i9 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.3s
+[o117] libero_spatial/t2 i25 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 2.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o118] libero_object/t4 i11 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o119] libero_goal/t6 i27 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o120] libero_spatial/t2 i43 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o121] libero_object/t6 i2 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o122] libero_10/t2 i43 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 2.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o123] libero_object/t4 i19 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o124] libero_goal/t2 i37 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.0s
+[o125] libero_goal/t2 i33 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 1.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o126] libero_object/t9 i0 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o127] libero_goal/t4 i14 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o128] libero_10/t6 i17 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 4.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o129] libero_goal/t2 i3 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o130] libero_spatial/t0 i13 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o131] libero_goal/t2 i19 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.1s
+[o132] libero_goal/t2 i30 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 1.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o133] libero_object/t4 i26 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o134] libero_10/t0 i28 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 4.5s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o137] libero_object/t0 i46 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.7s
+[o138] libero_object/t0 i0 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 2.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o139] libero_10/t6 i2 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o141] libero_10/t0 i29 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 4.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o142] libero_10/t4 i41 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 4.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o143] libero_object/t9 i21 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o144] libero_object/t2 i0 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o145] libero_10/t0 i21 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 4.5s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o146] libero_object/t4 i32 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.9s
+[o147] libero_object/t4 i29 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 2.2s
+[o148] libero_object/t4 i35 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 2.6s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o149] libero_goal/t6 i26 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o150] libero_goal/t9 i7 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.2s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o153] libero_goal/t2 i22 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o154] libero_spatial/t9 i0 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o156] libero_object/t9 i48 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o157] libero_10/t6 i14 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 4.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o158] libero_10/t0 i8 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 4.6s
+[o159] libero_10/t0 i5 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 2.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o160] libero_object/t9 i4 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o161] libero_spatial/t2 i1 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o162] libero_object/t4 i43 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o164] libero_goal/t6 i9 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o165] libero_object/t4 i47 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o166] libero_goal/t9 i18 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o167] libero_goal/t2 i42 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o168] libero_spatial/t6 i23 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o169] libero_goal/t2 i0 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.0s
+[o170] libero_goal/t2 i26 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 1.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o171] libero_object/t6 i5 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o174] libero_goal/t2 i28 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o175] libero_10/t0 i9 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 4.5s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o176] libero_10/t2 i36 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 2.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o177] libero_goal/t2 i7 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o178] libero_10/t0 i37 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 4.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o179] libero_spatial/t0 i49 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o180] libero_spatial/t9 i34 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o181] libero_10/t0 i22 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 4.3s
+[o182] libero_10/t0 i11 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 2.6s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o183] libero_goal/t2 i16 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o184] libero_10/t0 i49 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 4.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o186] libero_goal/t4 i45 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 2.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o187] libero_spatial/t6 i20 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o188] libero_goal/t2 i36 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o190] libero_spatial/t6 i2 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o192] libero_object/t9 i1 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o194] libero_10/t0 i2 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 4.2s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o196] libero_10/t2 i5 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 2.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o197] libero_object/t4 i46 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o198] libero_goal/t9 i1 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o199] libero_10/t0 i17 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 4.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o200] libero_10/t2 i9 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 2.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o202] libero_10/t6 i22 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o203] libero_object/t6 i48 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o204] libero_10/t0 i23 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 4.6s
+[o205] libero_10/t0 i20 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 2.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o206] libero_10/t4 i5 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 4.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o207] libero_goal/t9 i44 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.5s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o210] libero_10/t2 i16 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 2.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o211] libero_goal/t2 i34 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o212] libero_spatial/t2 i17 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.2s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o214] libero_object/t0 i8 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o216] libero_goal/t6 i22 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o217] libero_goal/t9 i16 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.6s
+[o218] libero_goal/t9 i23 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 2.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o219] libero_object/t4 i10 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o220] libero_10/t0 i14 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 4.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o221] libero_object/t0 i17 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.8s
+[o222] libero_object/t0 i19 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 2.2s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o223] libero_goal/t9 i22 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o224] libero_10/t6 i25 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o225] libero_10/t2 i39 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 2.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o226] libero_spatial/t0 i10 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.2s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o227] libero_10/t0 i46 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 4.2s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o228] libero_object/t0 i49 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o229] libero_10/t0 i31 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 4.5s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o230] libero_spatial/t2 i33 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.2s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o231] libero_object/t6 i44 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o232] libero_spatial/t6 i3 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o233] libero_goal/t2 i38 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.0s
+[o235] libero_goal/t2 i14 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 2.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o236] libero_goal/t6 i39 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o237] libero_10/t0 i43 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 4.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o238] libero_object/t2 i35 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o239] libero_object/t9 i26 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o240] libero_goal/t2 i46 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 2.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o242] libero_spatial/t6 i18 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o243] libero_10/t2 i20 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 2.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o244] libero_10/t4 i28 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 4.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o245] libero_object/t9 i39 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.8s
+[o246] libero_object/t9 i10 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 2.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o248] libero_10/t2 i4 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 2.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o249] libero_10/t0 i45 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 4.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o250] libero_object/t9 i23 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.6s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o251] libero_goal/t2 i39 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o253] libero_object/t9 i46 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o254] libero_goal/t9 i49 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.5s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o255] libero_10/t0 i47 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 4.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o256] libero_object/t2 i24 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o257] libero_object/t6 i34 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o258] libero_goal/t2 i9 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o259] libero_goal/t4 i15 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 2.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o260] libero_10/t6 i28 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o261] libero_10/t2 i47 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 2.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o262] libero_spatial/t9 i15 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o263] libero_object/t2 i49 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o264] libero_goal/t6 i43 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o265] libero_spatial/t0 i16 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o266] libero_goal/t4 i11 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 2.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o267] libero_10/t0 i33 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 4.6s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o268] libero_object/t9 i47 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o269] libero_goal/t2 i35 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.0s
+[o270] libero_goal/t2 i41 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 1.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o271] libero_10/t6 i1 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o273] libero_object/t4 i15 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o274] libero_object/t2 i38 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o275] libero_spatial/t9 i12 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.2s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o276] libero_10/t4 i20 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 4.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o277] libero_object/t0 i31 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o278] libero_object/t4 i1 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 4.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o280] libero_goal/t9 i37 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.6s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o281] libero_spatial/t6 i16 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o282] libero_object/t2 i44 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o283] libero_10/t0 i15 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 4.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o284] libero_goal/t2 i17 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o285] libero_object/t0 i48 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o286] libero_spatial/t9 i7 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o287] libero_goal/t2 i29 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o288] libero_10/t0 i0 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 4.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o289] libero_spatial/t0 i43 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.2s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o290] libero_spatial/t6 i34 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o291] libero_object/t6 i25 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o293] libero_10/t4 i40 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 4.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o294] libero_object/t4 i22 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o298] libero_10/t0 i41 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 4.5s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o299] libero_goal/t2 i32 시도 1 | prefix 8시드 동일 True | 기존 후보 일치 True (청크 최대차 0, latent 0) | 정상 | 3.0s
+총 859s

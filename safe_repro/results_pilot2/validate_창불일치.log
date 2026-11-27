@@ -1,0 +1,21 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+WARNING:robosuite_logs:No private macro file found!
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+WARNING:robosuite_logs:It is recommended to use a private macro file
+[robosuite WARNING] To setup, run: python /home/nuri/miniconda3/envs/fasi/lib/python3.12/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+WARNING:robosuite_logs:To setup, run: python /home/nuri/miniconda3/envs/fasi/lib/python3.12/site-packages/robosuite/scripts/setup_macros.py
+WARNING:root:Vision embedding key might need handling: model.paligemma_with_expert.paligemma.model.vision_tower.vision_model.embeddings.patch_embedding.bias
+WARNING:root:Vision embedding key might need handling: model.paligemma_with_expert.paligemma.model.vision_tower.vision_model.embeddings.patch_embedding.weight
+The PI05 model is a direct port of the OpenPI implementation. 
+This implementation follows the original OpenPI structure for compatibility. 
+Original implementation: https://github.com/Physical-Intelligence/openpi
+Loading model from: /home/nuri/yuna/ckpt/pi05_libero_finetuned
+✓ Loaded state dict from model.safetensors
+All keys loaded successfully!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Local assets not found. Downloading from HuggingFace Hub...
+Assets already downloaded at /home/nuri/.cache/libero/assets
+[0] libero_goal/t0 i21 k24: 점검 {'replay': True, 'vs_continuous': True, 'vs_stored': True, 'repeat': True} | 저장 대비 eef 0.0e+00 m | 연속 경로 대비 {'act_max': 0.0, 'obs_same': True, 'eef_max': 0.0, 'result_same': True} | 반복 {'act_max': 0.0, 'obs_same': True, 'eef_max': 0.0, 'result_same': True} | 결과 {'0i': '정상파지', '0ii': '정상파지', '1i': '닫힘없음', '1ii': '정상파지', '2i': '닫힘없음', '2ii': '정상파지', '3i': '빈손', '3ii': '접촉만'} | 18.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[1] libero_10/t0 i29 k5: 점검 {'replay': True, 'vs_continuous': True, 'vs_stored': False, 'repeat': True} | 저장 대비 eef 0.0e+00 m | 연속 경로 대비 {'act_max': 0.0, 'obs_same': True, 'eef_max': 0.0, 'result_same': True} | 반복 {'act_max': 0.0, 'obs_same': True, 'eef_max': 0.0, 'result_same': True} | 결과 {'0i': '닫힘없음', '0ii': '닫힘없음', '1i': '닫힘없음', '1ii': '정상파지', '2i': '닫힘없음', '2ii': '닫힘없음', '3i': '닫힘없음', '3ii': '정상파지'} | 24.7s
+STOP: 상태 1 재현성 점검 실패 -> 즉시 중단

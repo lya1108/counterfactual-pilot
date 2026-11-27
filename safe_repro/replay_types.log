@@ -1,0 +1,72 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+WARNING:robosuite_logs:No private macro file found!
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+WARNING:robosuite_logs:It is recommended to use a private macro file
+[robosuite WARNING] To setup, run: python /home/nuri/miniconda3/envs/fasi/lib/python3.12/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+WARNING:robosuite_logs:To setup, run: python /home/nuri/miniconda3/envs/fasi/lib/python3.12/site-packages/robosuite/scripts/setup_macros.py
+WARNING:root:Vision embedding key might need handling: model.paligemma_with_expert.paligemma.model.vision_tower.vision_model.embeddings.patch_embedding.bias
+WARNING:root:Vision embedding key might need handling: model.paligemma_with_expert.paligemma.model.vision_tower.vision_model.embeddings.patch_embedding.weight
+The PI05 model is a direct port of the OpenPI implementation. 
+This implementation follows the original OpenPI structure for compatibility. 
+Original implementation: https://github.com/Physical-Intelligence/openpi
+Loading model from: /home/nuri/yuna/ckpt/pi05_libero_finetuned
+✓ Loaded state dict from model.safetensors
+All keys loaded successfully!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Local assets not found. Downloading from HuggingFace Hub...
+Assets already downloaded at /home/nuri/.cache/libero/assets
+  libero_goal/t2 i1 [못잡음] 결과 일치 갈라짐 102 (7s)
+  libero_goal/t2 i3 [못잡음] 결과 일치 갈라짐 None (6s)
+    -> /home/nuri/yuna/safe_repro/figures/replay_types/F_못잡음_libero_goal_t2_i3.mp4
+  libero_goal/t2 i0 [성공] 결과 일치 갈라짐 None (2s)
+    -> /home/nuri/yuna/safe_repro/figures/replay_types/S_성공_libero_goal_t2_i0.mp4
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+  libero_spatial/t9 i2 [잡았다가놓침] 결과 일치 갈라짐 None (6s)
+    -> /home/nuri/yuna/safe_repro/figures/replay_types/F_잡았다가놓침_libero_spatial_t9_i2.mp4
+  libero_spatial/t9 i6 [못잡음] 결과 일치 갈라짐 None (6s)
+    -> /home/nuri/yuna/safe_repro/figures/replay_types/F_못잡음_libero_spatial_t9_i6.mp4
+  libero_spatial/t9 i17 [성공] 결과 일치 갈라짐 None (3s)
+    -> /home/nuri/yuna/safe_repro/figures/replay_types/S_성공_libero_spatial_t9_i17.mp4
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+  libero_object/t0 i9 [잡은채미완료] 결과 일치 갈라짐 None (6s)
+    -> /home/nuri/yuna/safe_repro/figures/replay_types/F_잡은채미완료_libero_object_t0_i9.mp4
+  libero_object/t0 i1 [성공] 결과 일치 갈라짐 None (4s)
+    -> /home/nuri/yuna/safe_repro/figures/replay_types/S_성공_libero_object_t0_i1.mp4
+Exception ignored in: <function MjRenderContext.__del__ at 0x7c603238d4e0>
+Traceback (most recent call last):
+  File "/home/nuri/miniconda3/envs/fasi/lib/python3.12/site-packages/robosuite/utils/binding_utils.py", line 199, in __del__
+    self.gl_ctx.free()
+  File "/home/nuri/miniconda3/envs/fasi/lib/python3.12/site-packages/robosuite/renderers/context/egl_context.py", line 149, in free
+    EGL.eglMakeCurrent(EGL_DISPLAY, EGL.EGL_NO_SURFACE, EGL.EGL_NO_SURFACE, EGL.EGL_NO_CONTEXT)
+  File "/home/nuri/miniconda3/envs/fasi/lib/python3.12/site-packages/OpenGL/error.py", line 230, in glCheckError
+    raise self._errorClass(
+OpenGL.raw.EGL._errors.EGLError: EGLError(
+	err = EGL_NOT_INITIALIZED,
+	baseOperation = eglMakeCurrent,
+	cArguments = (
+		<OpenGL._opaque.EGLDisplay_pointer object at 0x7c5d3bffc750>,
+		<OpenGL._opaque.EGLSurface_pointer object at 0x7c6032308cd0>,
+		<OpenGL._opaque.EGLSurface_pointer object at 0x7c6032308cd0>,
+		<OpenGL._opaque.EGLContext_pointer object at 0x7c6032308bd0>,
+	),
+	result = 0
+)
+Exception ignored in: <function EGLGLContext.__del__ at 0x7c603238d3a0>
+Traceback (most recent call last):
+  File "/home/nuri/miniconda3/envs/fasi/lib/python3.12/site-packages/robosuite/renderers/context/egl_context.py", line 155, in __del__
+    self.free()
+  File "/home/nuri/miniconda3/envs/fasi/lib/python3.12/site-packages/robosuite/renderers/context/egl_context.py", line 149, in free
+    EGL.eglMakeCurrent(EGL_DISPLAY, EGL.EGL_NO_SURFACE, EGL.EGL_NO_SURFACE, EGL.EGL_NO_CONTEXT)
+  File "/home/nuri/miniconda3/envs/fasi/lib/python3.12/site-packages/OpenGL/error.py", line 230, in glCheckError
+    raise self._errorClass(
+OpenGL.raw.EGL._errors.EGLError: EGLError(
+	err = EGL_NOT_INITIALIZED,
+	baseOperation = eglMakeCurrent,
+	cArguments = (
+		<OpenGL._opaque.EGLDisplay_pointer object at 0x7c5d3bffc750>,
+		<OpenGL._opaque.EGLSurface_pointer object at 0x7c6032308cd0>,
+		<OpenGL._opaque.EGLSurface_pointer object at 0x7c6032308cd0>,
+		<OpenGL._opaque.EGLContext_pointer object at 0x7c6032308bd0>,
+	),
+	result = 0
+)

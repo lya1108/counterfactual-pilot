@@ -11,6 +11,7 @@
 !/safe_detector/
 !/xattn_detector/
 !/reward_guidance/
+!/safe_repro/
 
 # 제외되는 것: Dreamerv3_study(별도 git 저장소, 3.3G), new_project, counterfactual_task,
 # data, models, results, videos, 2026-08 BC/world-model 스크립트, stack0.mp4, 스크린샷.

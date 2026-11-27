@@ -1,0 +1,535 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+WARNING:robosuite_logs:No private macro file found!
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+WARNING:robosuite_logs:It is recommended to use a private macro file
+[robosuite WARNING] To setup, run: python /home/nuri/miniconda3/envs/fasi/lib/python3.12/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+WARNING:robosuite_logs:To setup, run: python /home/nuri/miniconda3/envs/fasi/lib/python3.12/site-packages/robosuite/scripts/setup_macros.py
+WARNING:root:Vision embedding key might need handling: model.paligemma_with_expert.paligemma.model.vision_tower.vision_model.embeddings.patch_embedding.bias
+WARNING:root:Vision embedding key might need handling: model.paligemma_with_expert.paligemma.model.vision_tower.vision_model.embeddings.patch_embedding.weight
+The PI05 model is a direct port of the OpenPI implementation. 
+This implementation follows the original OpenPI structure for compatibility. 
+Original implementation: https://github.com/Physical-Intelligence/openpi
+Loading model from: /home/nuri/yuna/ckpt/pi05_libero_finetuned
+✓ Loaded state dict from model.safetensors
+All keys loaded successfully!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Local assets not found. Downloading from HuggingFace Hub...
+Assets already downloaded at /home/nuri/.cache/libero/assets
+[o0] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 15.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o1] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 14.5s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o2] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 13.5s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o3] v2 성공후보 있음 | 추가 π0.5(1.5x) 성공 0/0 | 스크립트 정상파지 | 3.6s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o4] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 2/8 | 스크립트 정상파지 | 14.5s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o5] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 빈손 | 14.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o6] v2 성공후보 있음 | 추가 π0.5(1.5x) 성공 0/0 | 스크립트 접촉만 | 4.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o7] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 14.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o9] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 14.6s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o10] v2 성공후보 있음 | 추가 π0.5(1.5x) 성공 0/0 | 스크립트 정상파지 | 2.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o11] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 15.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o12] v2 성공후보 있음 | 추가 π0.5(1.5x) 성공 0/0 | 스크립트 정상파지 | 4.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o14] v2 성공후보 있음 | 추가 π0.5(1.5x) 성공 0/0 | 스크립트 정상파지 | 3.6s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o15] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 1/8 | 스크립트 정상파지 | 14.1s
+[o16] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 13.2s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o17] v2 성공후보 있음 | 추가 π0.5(1.5x) 성공 0/0 | 스크립트 정상파지 | 3.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o19] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 16.2s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o20] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 13.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o21] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 15.6s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o23] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 15.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o24] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 15.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o25] v2 성공후보 있음 | 추가 π0.5(1.5x) 성공 0/0 | 스크립트 정상파지 | 3.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o26] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 14.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o27] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 15.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o28] v2 성공후보 있음 | 추가 π0.5(1.5x) 성공 0/0 | 스크립트 정상파지 | 4.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o29] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 14.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o30] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 14.5s
+[o31] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 13.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o32] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 13.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o33] v2 성공후보 있음 | 추가 π0.5(1.5x) 성공 0/0 | 스크립트 정상파지 | 3.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o34] v2 성공후보 있음 | 추가 π0.5(1.5x) 성공 0/0 | 스크립트 정상파지 | 2.8s
+[o35] v2 성공후보 있음 | 추가 π0.5(1.5x) 성공 0/0 | 스크립트 정상파지 | 1.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o36] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 14.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o39] v2 성공후보 있음 | 추가 π0.5(1.5x) 성공 0/0 | 스크립트 정상파지 | 3.5s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o40] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 15.6s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o41] v2 성공후보 있음 | 추가 π0.5(1.5x) 성공 0/0 | 스크립트 정상파지 | 2.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o43] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 14.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o44] v2 성공후보 있음 | 추가 π0.5(1.5x) 성공 0/0 | 스크립트 정상파지 | 2.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o45] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 14.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o46] v2 성공후보 있음 | 추가 π0.5(1.5x) 성공 0/0 | 스크립트 정상파지 | 3.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o48] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 14.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o50] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 14.5s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o51] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 15.5s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o52] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 13.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o53] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 14.2s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o56] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 13.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o57] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 16.6s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o58] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 닫힘없음 | 14.2s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o59] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 14.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o60] v2 성공후보 있음 | 추가 π0.5(1.5x) 성공 0/0 | 스크립트 정상파지 | 3.3s
+[o62] v2 성공후보 있음 | 추가 π0.5(1.5x) 성공 0/0 | 스크립트 정상파지 | 2.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o63] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 14.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o65] v2 성공후보 있음 | 추가 π0.5(1.5x) 성공 0/0 | 스크립트 정상파지 | 2.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o66] v2 성공후보 있음 | 추가 π0.5(1.5x) 성공 0/0 | 스크립트 정상파지 | 4.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o67] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 2/8 | 스크립트 정상파지 | 16.6s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o68] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 15.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o69] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 14.5s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o70] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 16.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o71] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 닫는중이탈 | 16.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o72] v2 성공후보 있음 | 추가 π0.5(1.5x) 성공 0/0 | 스크립트 정상파지 | 3.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o73] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 14.5s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o75] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 14.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o76] v2 성공후보 있음 | 추가 π0.5(1.5x) 성공 0/0 | 스크립트 정상파지 | 6.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o77] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 14.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o79] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 14.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o80] v2 성공후보 있음 | 추가 π0.5(1.5x) 성공 0/0 | 스크립트 정상파지 | 2.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o82] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 15.2s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o83] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 14.5s
+[o84] v2 성공후보 있음 | 추가 π0.5(1.5x) 성공 0/0 | 스크립트 정상파지 | 2.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o86] v2 성공후보 있음 | 추가 π0.5(1.5x) 성공 0/0 | 스크립트 정상파지 | 3.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o87] v2 성공후보 있음 | 추가 π0.5(1.5x) 성공 0/0 | 스크립트 정상파지 | 3.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o89] v2 성공후보 있음 | 추가 π0.5(1.5x) 성공 0/0 | 스크립트 정상파지 | 3.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o90] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 14.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o91] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 1/8 | 스크립트 정상파지 | 17.3s
+[o92] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 14.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o93] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 13.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o94] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 18.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o95] v2 성공후보 있음 | 추가 π0.5(1.5x) 성공 0/0 | 스크립트 정상파지 | 4.5s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o96] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 14.2s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o97] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 13.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o98] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 14.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o99] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 13.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o101] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 14.6s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o102] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 16.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o103] v2 성공후보 있음 | 추가 π0.5(1.5x) 성공 0/0 | 스크립트 정상파지 | 5.2s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o104] v2 성공후보 있음 | 추가 π0.5(1.5x) 성공 0/0 | 스크립트 정상파지 | 4.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o105] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 1/8 | 스크립트 정상파지 | 15.2s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o106] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 16.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o108] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 15.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Traceback (most recent call last):
+  File "/home/nuri/yuna/safe_repro/tc_collect_mix.py", line 78, in <module>
+    main()
+  File "/home/nuri/yuna/safe_repro/tc_collect_mix.py", line 65, in main
+    restore2(task, snap); B.append(("scripted", None, None, rollout(r.task, tid, init, t, scripted=True)))
+                                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nuri/yuna/safe_repro/tc_collect_mix.py", line 29, in rollout
+    a, _ = sc.action(); task.step(a); acts.append(a); g.append(float(a[6])); t += 1; log.record(t)
+           ^^^^^^^^^^^
+  File "/home/nuri/yuna/safe_repro/tc_scripted.py", line 50, in action
+    self._target(); tgt = self.grasp + np.array([0, 0, 0.10]); a[6] = -1.0
+    ^^^^^^^^^^^^^^
+  File "/home/nuri/yuna/safe_repro/tc_scripted.py", line 45, in _target
+    self.pl.ep = {0: {"descend": True}}
+    ^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'ep'
+Exception ignored in: <function MjRenderContext.__del__ at 0x783e4b12f240>
+Traceback (most recent call last):
+  File "/home/nuri/miniconda3/envs/fasi/lib/python3.12/site-packages/robosuite/utils/binding_utils.py", line 199, in __del__
+  File "/home/nuri/miniconda3/envs/fasi/lib/python3.12/site-packages/robosuite/renderers/context/egl_context.py", line 149, in free
+  File "/home/nuri/miniconda3/envs/fasi/lib/python3.12/site-packages/OpenGL/error.py", line 230, in glCheckError
+OpenGL.raw.EGL._errors.EGLError: <exception str() failed>
+Exception ignored in: <function EGLGLContext.__del__ at 0x783e4b12f100>
+Traceback (most recent call last):
+  File "/home/nuri/miniconda3/envs/fasi/lib/python3.12/site-packages/robosuite/renderers/context/egl_context.py", line 155, in __del__
+  File "/home/nuri/miniconda3/envs/fasi/lib/python3.12/site-packages/robosuite/renderers/context/egl_context.py", line 149, in free
+  File "/home/nuri/miniconda3/envs/fasi/lib/python3.12/site-packages/OpenGL/error.py", line 230, in glCheckError
+OpenGL.raw.EGL._errors.EGLError: <exception str() failed>
+[robosuite WARNING] No private macro file found! (macros.py:53)
+WARNING:robosuite_logs:No private macro file found!
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+WARNING:robosuite_logs:It is recommended to use a private macro file
+[robosuite WARNING] To setup, run: python /home/nuri/miniconda3/envs/fasi/lib/python3.12/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+WARNING:robosuite_logs:To setup, run: python /home/nuri/miniconda3/envs/fasi/lib/python3.12/site-packages/robosuite/scripts/setup_macros.py
+WARNING:root:Vision embedding key might need handling: model.paligemma_with_expert.paligemma.model.vision_tower.vision_model.embeddings.patch_embedding.bias
+WARNING:root:Vision embedding key might need handling: model.paligemma_with_expert.paligemma.model.vision_tower.vision_model.embeddings.patch_embedding.weight
+The PI05 model is a direct port of the OpenPI implementation. 
+This implementation follows the original OpenPI structure for compatibility. 
+Original implementation: https://github.com/Physical-Intelligence/openpi
+Loading model from: /home/nuri/yuna/ckpt/pi05_libero_finetuned
+✓ Loaded state dict from model.safetensors
+All keys loaded successfully!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Local assets not found. Downloading from HuggingFace Hub...
+Assets already downloaded at /home/nuri/.cache/libero/assets
+[o110] v2 성공후보 있음 | 추가 π0.5(1.5x) 성공 0/0 | 스크립트 없음(집기 과제 아님) | 4.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o112] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 14.2s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o114] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 13.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o115] v2 성공후보 있음 | 추가 π0.5(1.5x) 성공 0/0 | 스크립트 정상파지 | 3.5s
+[o117] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 15.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o118] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 14.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o119] v2 성공후보 있음 | 추가 π0.5(1.5x) 성공 0/0 | 스크립트 정상파지 | 3.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o120] v2 성공후보 있음 | 추가 π0.5(1.5x) 성공 0/0 | 스크립트 정상파지 | 3.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o121] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 13.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o122] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 13.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o123] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 13.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o124] v2 성공후보 있음 | 추가 π0.5(1.5x) 성공 0/0 | 스크립트 정상파지 | 2.9s
+[o125] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 12.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o126] v2 성공후보 있음 | 추가 π0.5(1.5x) 성공 0/0 | 스크립트 정상파지 | 3.2s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o127] v2 성공후보 있음 | 추가 π0.5(1.5x) 성공 0/0 | 스크립트 정상파지 | 2.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o128] v2 성공후보 있음 | 추가 π0.5(1.5x) 성공 0/0 | 스크립트 정상파지 | 3.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o129] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 닫힘없음 | 14.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o130] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지(성공종료) | 15.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o131] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 1/8 | 스크립트 정상파지 | 14.2s
+[o132] v2 성공후보 있음 | 추가 π0.5(1.5x) 성공 0/0 | 스크립트 정상파지 | 1.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o133] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 빈손 | 12.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o134] v2 성공후보 있음 | 추가 π0.5(1.5x) 성공 0/0 | 스크립트 정상파지 | 4.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o137] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 14.5s
+[o138] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 13.6s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o139] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 14.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o141] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 16.2s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o142] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 15.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o143] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 13.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o144] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 13.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o145] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 15.5s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o146] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 빈손 | 13.3s
+[o147] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 12.5s
+[o148] v2 성공후보 있음 | 추가 π0.5(1.5x) 성공 0/0 | 스크립트 정상파지 | 2.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o149] v2 성공후보 있음 | 추가 π0.5(1.5x) 성공 0/0 | 스크립트 정상파지 | 3.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o150] v2 성공후보 있음 | 추가 π0.5(1.5x) 성공 0/0 | 스크립트 정상파지 | 4.2s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o153] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 14.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o154] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 16.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o156] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 닫힘없음 | 13.5s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o157] v2 성공후보 있음 | 추가 π0.5(1.5x) 성공 0/0 | 스크립트 정상파지 | 3.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o158] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 15.3s
+[o159] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 13.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o160] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 13.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o161] v2 성공후보 있음 | 추가 π0.5(1.5x) 성공 0/0 | 스크립트 정상파지 | 3.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o162] v2 성공후보 있음 | 추가 π0.5(1.5x) 성공 0/0 | 스크립트 정상파지 | 3.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o164] v2 성공후보 있음 | 추가 π0.5(1.5x) 성공 0/0 | 스크립트 정상파지 | 3.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o165] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 13.6s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o166] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 14.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o167] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 14.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o168] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 16.6s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o169] v2 성공후보 있음 | 추가 π0.5(1.5x) 성공 0/0 | 스크립트 정상파지 | 2.9s
+[o170] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 13.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o171] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 14.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o174] v2 성공후보 있음 | 추가 π0.5(1.5x) 성공 0/0 | 스크립트 정상파지 | 2.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o175] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 15.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o176] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 13.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o177] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 13.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o178] v2 성공후보 있음 | 추가 π0.5(1.5x) 성공 0/0 | 스크립트 정상파지 | 4.2s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o179] v2 성공후보 있음 | 추가 π0.5(1.5x) 성공 0/0 | 스크립트 정상파지 | 3.2s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o180] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 16.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o181] v2 성공후보 있음 | 추가 π0.5(1.5x) 성공 0/0 | 스크립트 정상파지 | 3.9s
+[o182] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 14.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o183] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 14.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o184] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 15.6s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o186] v2 성공후보 있음 | 추가 π0.5(1.5x) 성공 0/0 | 스크립트 정상파지 | 2.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o187] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 1/8 | 스크립트 정상파지 | 15.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o188] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 14.2s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o190] v2 성공후보 있음 | 추가 π0.5(1.5x) 성공 0/0 | 스크립트 정상파지 | 3.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o192] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 13.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o194] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 15.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o196] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 13.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o197] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 13.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o198] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 14.2s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o199] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 15.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o200] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 13.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o202] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 14.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o203] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 13.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o204] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 1/8 | 스크립트 정상파지 | 17.1s
+[o205] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 17.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o206] v2 성공후보 있음 | 추가 π0.5(1.5x) 성공 0/0 | 스크립트 정상파지 | 4.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o207] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 닫힘없음 | 14.5s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o210] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 13.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o211] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 14.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o212] v2 성공후보 있음 | 추가 π0.5(1.5x) 성공 0/0 | 스크립트 정상파지 | 3.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o214] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 14.5s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o216] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 6/8 | 스크립트 정상파지 | 13.2s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o217] v2 성공후보 있음 | 추가 π0.5(1.5x) 성공 0/0 | 스크립트 정상파지 | 3.8s
+[o218] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 닫힘없음 | 14.2s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o219] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 14.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o220] v2 성공후보 있음 | 추가 π0.5(1.5x) 성공 0/0 | 스크립트 정상파지 | 4.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o221] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 16.9s
+[o222] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 13.5s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o223] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 13.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o224] v2 성공후보 있음 | 추가 π0.5(1.5x) 성공 0/0 | 스크립트 정상파지 | 3.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o225] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 13.5s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o226] v2 성공후보 있음 | 추가 π0.5(1.5x) 성공 0/0 | 스크립트 정상파지 | 3.2s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o227] v2 성공후보 있음 | 추가 π0.5(1.5x) 성공 0/0 | 스크립트 정상파지 | 4.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o228] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 14.6s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o229] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 19.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o230] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 16.2s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o231] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 13.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o232] v2 성공후보 있음 | 추가 π0.5(1.5x) 성공 0/0 | 스크립트 정상파지 | 3.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o233] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 14.3s
+[o235] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 13.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o236] v2 성공후보 있음 | 추가 π0.5(1.5x) 성공 0/0 | 스크립트 정상파지 | 3.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o237] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 15.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o238] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 13.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o239] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 닫힘없음 | 13.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o240] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 14.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o242] v2 성공후보 있음 | 추가 π0.5(1.5x) 성공 0/0 | 스크립트 빈손 | 4.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o243] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 13.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o244] v2 성공후보 있음 | 추가 π0.5(1.5x) 성공 0/0 | 스크립트 정상파지 | 4.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o245] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 13.7s
+[o246] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 12.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o248] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 13.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o249] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 15.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o250] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 4/8 | 스크립트 정상파지 | 13.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o251] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 14.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o253] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 13.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o254] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 닫힘없음 | 14.5s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o255] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 19.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o256] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 15.6s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o257] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 14.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o258] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 14.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o259] v2 성공후보 있음 | 추가 π0.5(1.5x) 성공 0/0 | 스크립트 정상파지 | 2.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o260] v2 성공후보 있음 | 추가 π0.5(1.5x) 성공 0/0 | 스크립트 정상파지 | 3.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o261] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 13.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o262] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 16.6s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o263] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 2/8 | 스크립트 접촉만 | 15.2s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o264] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 15.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o265] v2 성공후보 있음 | 추가 π0.5(1.5x) 성공 0/0 | 스크립트 정상파지 | 3.1s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o266] v2 성공후보 있음 | 추가 π0.5(1.5x) 성공 0/0 | 스크립트 정상파지 | 2.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o267] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 16.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o268] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 13.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o269] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 14.0s
+[o270] v2 성공후보 있음 | 추가 π0.5(1.5x) 성공 0/0 | 스크립트 정상파지 | 1.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o271] v2 성공후보 있음 | 추가 π0.5(1.5x) 성공 0/0 | 스크립트 정상파지 | 3.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o273] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 13.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o274] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 접촉만 | 12.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o275] v2 성공후보 있음 | 추가 π0.5(1.5x) 성공 0/0 | 스크립트 정상파지 | 3.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o276] v2 성공후보 있음 | 추가 π0.5(1.5x) 성공 0/0 | 스크립트 정상파지 | 4.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o277] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 14.5s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o278] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 14.6s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o280] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 14.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o281] v2 성공후보 있음 | 추가 π0.5(1.5x) 성공 0/0 | 스크립트 정상파지 | 3.7s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o282] v2 성공후보 있음 | 추가 π0.5(1.5x) 성공 0/0 | 스크립트 정상파지 | 3.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o283] v2 성공후보 있음 | 추가 π0.5(1.5x) 성공 0/0 | 스크립트 정상파지 | 4.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o284] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 14.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o285] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 14.8s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o286] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 16.6s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o287] v2 성공후보 있음 | 추가 π0.5(1.5x) 성공 0/0 | 스크립트 정상파지 | 3.0s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o288] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 15.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o289] v2 성공후보 있음 | 추가 π0.5(1.5x) 성공 0/0 | 스크립트 정상파지 | 3.6s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o290] v2 성공후보 있음 | 추가 π0.5(1.5x) 성공 0/0 | 스크립트 정상파지 | 4.3s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o291] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 13.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o293] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 15.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o294] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 빈손 | 12.9s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o298] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 정상파지 | 15.4s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o299] v2 성공후보 없음 | 추가 π0.5(1.5x) 성공 0/8 | 스크립트 닫힘없음 | 14.3s
+총 1750s

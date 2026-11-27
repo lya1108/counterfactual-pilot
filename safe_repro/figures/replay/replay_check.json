@@ -1,0 +1,12 @@
+[
+  {
+    "name": "libero_goal_t2_i42",
+    "why": "Ours 가 사건보다 91 스텝 먼저 울린다 (경보 150 / 빈 파지 241)",
+    "steps_replay": 300,
+    "steps_stored": 300,
+    "same_outcome": true,
+    "d_max": 0.013870155126445738,
+    "diverged": true,
+    "first_diverge_step": 240
+  }
+]

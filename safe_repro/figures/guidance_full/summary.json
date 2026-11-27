@@ -1,0 +1,66 @@
+[
+ {
+  "order": 96,
+  "task": "libero_goal/t2",
+  "init": 4,
+  "orig_episode_success": false,
+  "원래 π0.5": false,
+  "guidance λ=32": true
+ },
+ {
+  "order": 114,
+  "task": "libero_object/t2",
+  "init": 26,
+  "orig_episode_success": true,
+  "원래 π0.5": true,
+  "guidance λ=32": true
+ },
+ {
+  "order": 144,
+  "task": "libero_object/t2",
+  "init": 0,
+  "orig_episode_success": false,
+  "원래 π0.5": false,
+  "guidance λ=32": true
+ },
+ {
+  "order": 167,
+  "task": "libero_goal/t2",
+  "init": 42,
+  "orig_episode_success": false,
+  "원래 π0.5": false,
+  "guidance λ=32": true
+ },
+ {
+  "order": 168,
+  "task": "libero_spatial/t6",
+  "init": 23,
+  "orig_episode_success": false,
+  "원래 π0.5": false,
+  "guidance λ=32": true
+ },
+ {
+  "order": 269,
+  "task": "libero_goal/t2",
+  "init": 35,
+  "orig_episode_success": false,
+  "원래 π0.5": false,
+  "guidance λ=32": true
+ },
+ {
+  "order": 26,
+  "task": "libero_object/t9",
+  "init": 17,
+  "orig_episode_success": false,
+  "원래 π0.5": false,
+  "guidance λ=32": true
+ },
+ {
+  "order": 293,
+  "task": "libero_10/t4",
+  "init": 40,
+  "orig_episode_success": true,
+  "원래 π0.5": true,
+  "guidance λ=32": false
+ }
+]

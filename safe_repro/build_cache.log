@@ -1,0 +1,20 @@
+360 에피소드 x 9 칸
+  40/360  (3s)
+  80/360  (5s)
+  120/360  (6s)
+  160/360  (8s)
+  200/360  (9s)
+  240/360  (10s)
+  280/360  (11s)
+  320/360  (12s)
+  360/360  (14s)
+  First/First       -> First_First.npz  39 MB
+  First/Last        -> First_Last.npz  39 MB
+  First/First&Last  -> First_FirstandLast.npz  78 MB
+  Last/First       -> Last_First.npz  39 MB
+  Last/Last        -> Last_Last.npz  39 MB
+  Last/First&Last  -> Last_FirstandLast.npz  78 MB
+  First&Last/First       -> FirstandLast_First.npz  78 MB
+  First&Last/Last        -> FirstandLast_Last.npz  78 MB
+  First&Last/First&Last  -> FirstandLast_FirstandLast.npz  156 MB
+끝 (15s)

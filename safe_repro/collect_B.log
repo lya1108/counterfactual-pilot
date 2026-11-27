@@ -1,0 +1,44 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+WARNING:robosuite_logs:No private macro file found!
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+WARNING:robosuite_logs:It is recommended to use a private macro file
+[robosuite WARNING] To setup, run: python /home/nuri/miniconda3/envs/fasi/lib/python3.12/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+WARNING:robosuite_logs:To setup, run: python /home/nuri/miniconda3/envs/fasi/lib/python3.12/site-packages/robosuite/scripts/setup_macros.py
+모드 B: 360 에피소드 (이미 끝남 0) -> /home/nuri/yuna/safe_repro/data/stage2_B
+WARNING:root:Vision embedding key might need handling: model.paligemma_with_expert.paligemma.model.vision_tower.vision_model.embeddings.patch_embedding.bias
+WARNING:root:Vision embedding key might need handling: model.paligemma_with_expert.paligemma.model.vision_tower.vision_model.embeddings.patch_embedding.weight
+The PI05 model is a direct port of the OpenPI implementation. 
+This implementation follows the original OpenPI structure for compatibility. 
+Original implementation: https://github.com/Physical-Intelligence/openpi
+Loading model from: /home/nuri/yuna/ckpt/pi05_libero_finetuned
+✓ Loaded state dict from model.safetensors
+All keys loaded successfully!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Local assets not found. Downloading from HuggingFace Hub...
+Assets already downloaded at /home/nuri/.cache/libero/assets
+  [1/360] libero_10_t0_i30 F steps=520 calls=52  (39s, 39.1s/ep)
+  [2/360] libero_10_t0_i31 F steps=520 calls=52  (76s, 38.2s/ep)
+  [3/360] libero_10_t0_i32 F steps=520 calls=52  (114s, 38.0s/ep)
+  [4/360] libero_10_t0_i33 F steps=520 calls=52  (152s, 38.0s/ep)
+  [5/360] libero_10_t0_i34 S steps=389 calls=39 FLIP  (180s, 36.0s/ep)
+  [6/360] libero_10_t0_i35 S steps=520 calls=52 FLIP  (218s, 36.3s/ep)
+  [7/360] libero_10_t0_i36 F steps=520 calls=52  (255s, 36.5s/ep)
+  [8/360] libero_10_t0_i37 F steps=520 calls=52  (293s, 36.6s/ep)
+  [9/360] libero_10_t0_i38 F steps=520 calls=52  (330s, 36.7s/ep)
+  [10/360] libero_10_t0_i39 S steps=440 calls=44 FLIP  (362s, 36.2s/ep)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+  [11/360] libero_10_t2_i30 F steps=520 calls=52  (400s, 36.4s/ep)
+  [12/360] libero_10_t2_i31 F steps=520 calls=52  (437s, 36.4s/ep)
+  [13/360] libero_10_t2_i32 F steps=520 calls=52  (475s, 36.5s/ep)
+  [14/360] libero_10_t2_i33 F steps=520 calls=52  (512s, 36.6s/ep)
+  [15/360] libero_10_t2_i34 F steps=520 calls=52  (549s, 36.6s/ep)
+  [16/360] libero_10_t2_i35 F steps=520 calls=52  (587s, 36.7s/ep)
+  [17/360] libero_10_t2_i36 S steps=480 calls=48  (622s, 36.6s/ep)
+  [18/360] libero_10_t2_i37 S steps=257 calls=26  (641s, 35.6s/ep)
+  [19/360] libero_10_t2_i38 F steps=520 calls=52  (678s, 35.7s/ep)
+  [20/360] libero_10_t2_i39 S steps=226 calls=23  (695s, 34.7s/ep)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+  [21/360] libero_10_t4_i30 F steps=520 calls=52  (734s, 35.0s/ep)
+  [22/360] libero_10_t4_i31 F steps=520 calls=52  (771s, 35.1s/ep)
+  [23/360] libero_10_t4_i32 F steps=520 calls=52  (809s, 35.2s/ep)
+  [24/360] libero_10_t4_i33 F steps=520 calls=52  (847s, 35.3s/ep)

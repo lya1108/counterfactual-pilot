@@ -1,0 +1,64 @@
+[
+ {
+  "fold": "libero_10/t0",
+  "config": "P6+T",
+  "seed": 0,
+  "inner_tasks": [
+   "libero_object/t0",
+   "libero_object/t4",
+   "libero_object/t9"
+  ],
+  "chosen_lambda": 1.0,
+  "inner_results": [
+   {
+    "lam": 0.0,
+    "epoch": 400,
+    "val_mse": 0.4320114850997925,
+    "val_pair_acc": 0.44588526643322507
+   },
+   {
+    "lam": 0.1,
+    "epoch": 200,
+    "val_mse": 0.47005170583724976,
+    "val_pair_acc": 0.4514451534591341
+   },
+   {
+    "lam": 1.0,
+    "epoch": 300,
+    "val_mse": 0.5091494917869568,
+    "val_pair_acc": 0.47677431152912764
+   }
+  ]
+ },
+ {
+  "fold": "libero_10/t0",
+  "config": "P6+T|res",
+  "seed": 0,
+  "inner_tasks": [
+   "libero_object/t0",
+   "libero_object/t4",
+   "libero_object/t9"
+  ],
+  "chosen_lambda": 1.0,
+  "inner_results": [
+   {
+    "lam": 0.0,
+    "epoch": 20,
+    "val_mse": 0.12216009199619293,
+    "val_pair_acc": 0.4827185801429029
+   },
+   {
+    "lam": 0.1,
+    "epoch": 380,
+    "val_mse": 0.11670564115047455,
+    "val_pair_acc": 0.5141201258915753
+   },
+   {
+    "lam": 1.0,
+    "epoch": 380,
+    "val_mse": 0.14309120178222656,
+    "val_pair_acc": 0.5252093770066263
+   }
+  ]
+ }
+]

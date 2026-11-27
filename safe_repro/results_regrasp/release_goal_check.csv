@@ -1,0 +1,299 @@
+task,init,fail,stage,ngoal,nown,own15,own_end,all_end,gn,obj
+libero_10/t0,31,1,잡았다놓침,2,1,False,False,False,in alphabet_soup_1 basket_1_contain_region|in tomato_sauce_1 basket_1_contain_region,alphabet_soup_1
+libero_10/t0,33,1,잡은채미완료,2,1,True,True,False,in alphabet_soup_1 basket_1_contain_region|in tomato_sauce_1 basket_1_contain_region,alphabet_soup_1
+libero_10/t0,34,0,성공,2,1,True,True,True,in alphabet_soup_1 basket_1_contain_region|in tomato_sauce_1 basket_1_contain_region,alphabet_soup_1
+libero_10/t0,35,1,잡았다놓침,2,1,True,True,False,in alphabet_soup_1 basket_1_contain_region|in tomato_sauce_1 basket_1_contain_region,alphabet_soup_1
+libero_10/t0,37,1,잡았다놓침,2,1,True,True,False,in alphabet_soup_1 basket_1_contain_region|in tomato_sauce_1 basket_1_contain_region,alphabet_soup_1
+libero_10/t0,38,0,성공,2,1,True,True,True,in alphabet_soup_1 basket_1_contain_region|in tomato_sauce_1 basket_1_contain_region,alphabet_soup_1
+libero_10/t2,30,1,잡았다놓침,2,1,False,False,False,turnon flat_stove_1|on moka_pot_1 flat_stove_1_cook_region,moka_pot_1
+libero_10/t2,32,1,잡았다놓침,2,1,False,False,False,turnon flat_stove_1|on moka_pot_1 flat_stove_1_cook_region,moka_pot_1
+libero_10/t4,30,1,잡았다놓침,2,1,False,False,False,on porcelain_mug_1 plate_1|on white_yellow_mug_1 plate_2,porcelain_mug_1
+libero_10/t4,31,1,잡았다놓침,2,1,False,False,False,on porcelain_mug_1 plate_1|on white_yellow_mug_1 plate_2,porcelain_mug_1
+libero_10/t4,32,1,잡았다놓침,2,1,False,False,False,on porcelain_mug_1 plate_1|on white_yellow_mug_1 plate_2,porcelain_mug_1
+libero_10/t4,34,1,잡았다놓침,2,1,False,False,False,on porcelain_mug_1 plate_1|on white_yellow_mug_1 plate_2,white_yellow_mug_1
+libero_10/t4,35,1,잡은채미완료,2,1,True,False,False,on porcelain_mug_1 plate_1|on white_yellow_mug_1 plate_2,porcelain_mug_1
+libero_10/t4,37,0,성공,2,1,True,True,True,on porcelain_mug_1 plate_1|on white_yellow_mug_1 plate_2,porcelain_mug_1
+libero_10/t4,39,1,잡았다놓침,2,1,False,False,False,on porcelain_mug_1 plate_1|on white_yellow_mug_1 plate_2,porcelain_mug_1
+libero_10/t6,30,0,잡았다놓침,2,1,False,True,True,on porcelain_mug_1 plate_1|on chocolate_pudding_1 living_room_table_plate_right_region,porcelain_mug_1
+libero_10/t6,31,1,잡았다놓침,2,1,True,False,False,on porcelain_mug_1 plate_1|on chocolate_pudding_1 living_room_table_plate_right_region,porcelain_mug_1
+libero_10/t6,32,1,잡은채미완료,2,1,False,False,False,on porcelain_mug_1 plate_1|on chocolate_pudding_1 living_room_table_plate_right_region,porcelain_mug_1
+libero_10/t6,33,1,잡았다놓침,2,1,True,False,False,on porcelain_mug_1 plate_1|on chocolate_pudding_1 living_room_table_plate_right_region,porcelain_mug_1
+libero_10/t6,35,0,잡았다놓침,2,1,False,True,True,on porcelain_mug_1 plate_1|on chocolate_pudding_1 living_room_table_plate_right_region,porcelain_mug_1
+libero_10/t6,36,1,잡았다놓침,2,1,True,False,False,on porcelain_mug_1 plate_1|on chocolate_pudding_1 living_room_table_plate_right_region,porcelain_mug_1
+libero_10/t6,38,1,잡았다놓침,2,1,True,True,False,on porcelain_mug_1 plate_1|on chocolate_pudding_1 living_room_table_plate_right_region,porcelain_mug_1
+libero_10/t9,30,1,잡았다놓침,2,1,False,False,False,in white_yellow_mug_1 microwave_1_heating_region|close microwave_1,white_yellow_mug_1
+libero_10/t9,31,0,잡았다놓침,2,1,False,True,True,in white_yellow_mug_1 microwave_1_heating_region|close microwave_1,white_yellow_mug_1
+libero_10/t9,32,1,잡았다놓침,2,1,False,True,False,in white_yellow_mug_1 microwave_1_heating_region|close microwave_1,white_yellow_mug_1
+libero_10/t9,33,1,잡았다놓침,2,1,False,True,False,in white_yellow_mug_1 microwave_1_heating_region|close microwave_1,white_yellow_mug_1
+libero_10/t9,34,1,잡았다놓침,2,1,False,False,False,in white_yellow_mug_1 microwave_1_heating_region|close microwave_1,white_yellow_mug_1
+libero_10/t9,35,1,잡았다놓침,2,1,False,False,False,in white_yellow_mug_1 microwave_1_heating_region|close microwave_1,white_yellow_mug_1
+libero_10/t9,36,1,잡았다놓침,2,1,False,False,False,in white_yellow_mug_1 microwave_1_heating_region|close microwave_1,white_yellow_mug_1
+libero_10/t9,37,1,잡았다놓침,2,1,False,False,False,in white_yellow_mug_1 microwave_1_heating_region|close microwave_1,white_yellow_mug_1
+libero_10/t9,38,1,잡았다놓침,2,1,False,True,False,in white_yellow_mug_1 microwave_1_heating_region|close microwave_1,white_yellow_mug_1
+libero_10/t9,39,1,잡았다놓침,2,1,False,False,False,in white_yellow_mug_1 microwave_1_heating_region|close microwave_1,white_yellow_mug_1
+libero_goal/t4,31,1,잡았다놓침,1,1,False,False,False,on akita_black_bowl_1 wooden_cabinet_1_top_side,akita_black_bowl_1
+libero_goal/t4,33,1,잡았다놓침,1,1,False,False,False,on akita_black_bowl_1 wooden_cabinet_1_top_side,akita_black_bowl_1
+libero_goal/t6,31,0,잡았다놓침,1,1,False,True,True,on cream_cheese_1 akita_black_bowl_1,cream_cheese_1
+libero_goal/t6,35,1,잡았다놓침,1,1,False,False,False,on cream_cheese_1 akita_black_bowl_1,cream_cheese_1
+libero_goal/t6,37,1,잡았다놓침,1,1,False,False,False,on cream_cheese_1 akita_black_bowl_1,cream_cheese_1
+libero_goal/t6,39,0,잡았다놓침,1,1,False,True,True,on cream_cheese_1 akita_black_bowl_1,cream_cheese_1
+libero_goal/t9,36,0,잡았다놓침,1,1,False,True,True,on wine_bottle_1 wine_rack_1_top_region,wine_bottle_1
+libero_object/t0,0,0,잡았다놓침,1,1,False,True,True,in alphabet_soup_1 basket_1_contain_region,alphabet_soup_1
+libero_object/t0,5,0,성공,1,1,False,True,True,in alphabet_soup_1 basket_1_contain_region,alphabet_soup_1
+libero_object/t0,23,0,성공,1,1,False,True,True,in alphabet_soup_1 basket_1_contain_region,alphabet_soup_1
+libero_object/t0,40,1,잡았다놓침,1,1,False,False,False,in alphabet_soup_1 basket_1_contain_region,alphabet_soup_1
+libero_object/t0,41,0,성공,1,1,False,True,True,in alphabet_soup_1 basket_1_contain_region,alphabet_soup_1
+libero_object/t4,36,1,잡았다놓침,1,1,False,False,False,in ketchup_1 basket_1_contain_region,ketchup_1
+libero_object/t4,38,0,잡았다놓침,1,1,False,True,True,in ketchup_1 basket_1_contain_region,ketchup_1
+libero_object/t6,4,0,성공,1,1,False,True,True,in butter_1 basket_1_contain_region,butter_1
+libero_object/t6,9,0,잡았다놓침,1,1,False,True,True,in butter_1 basket_1_contain_region,butter_1
+libero_object/t6,10,1,잡았다놓침,1,1,False,False,False,in butter_1 basket_1_contain_region,butter_1
+libero_object/t6,16,1,잡았다놓침,1,1,False,False,False,in butter_1 basket_1_contain_region,butter_1
+libero_object/t6,31,1,잡았다놓침,1,1,False,False,False,in butter_1 basket_1_contain_region,butter_1
+libero_object/t6,38,1,잡았다놓침,1,1,False,False,False,in butter_1 basket_1_contain_region,butter_1
+libero_object/t6,42,1,잡았다놓침,1,1,False,False,False,in butter_1 basket_1_contain_region,butter_1
+libero_spatial/t0,30,0,성공,1,1,False,True,True,on akita_black_bowl_1 plate_1,akita_black_bowl_1
+libero_spatial/t0,33,1,잡았다놓침,1,1,False,False,False,on akita_black_bowl_1 plate_1,akita_black_bowl_1
+libero_spatial/t0,35,1,잡았다놓침,1,1,False,False,False,on akita_black_bowl_1 plate_1,akita_black_bowl_1
+libero_spatial/t0,38,1,잡았다놓침,1,1,False,False,False,on akita_black_bowl_1 plate_1,akita_black_bowl_1
+libero_spatial/t0,39,0,잡았다놓침,1,1,False,True,True,on akita_black_bowl_1 plate_1,akita_black_bowl_1
+libero_spatial/t4,31,1,잡았다놓침,1,1,False,False,False,on akita_black_bowl_1 plate_1,akita_black_bowl_1
+libero_spatial/t4,32,1,잡은채미완료,1,1,False,False,False,on akita_black_bowl_1 plate_1,akita_black_bowl_1
+libero_spatial/t4,35,0,성공,1,1,False,True,True,on akita_black_bowl_1 plate_1,akita_black_bowl_1
+libero_spatial/t4,38,0,성공,1,1,False,True,True,on akita_black_bowl_1 plate_1,akita_black_bowl_1
+libero_spatial/t9,1,1,잡은채미완료,1,1,False,False,False,on akita_black_bowl_1 plate_1,akita_black_bowl_1
+libero_spatial/t9,2,1,잡았다놓침,1,1,False,False,False,on akita_black_bowl_1 plate_1,akita_black_bowl_1
+libero_spatial/t9,4,1,잡았다놓침,1,1,False,False,False,on akita_black_bowl_1 plate_1,akita_black_bowl_1
+libero_spatial/t9,5,1,잡은채미완료,1,1,False,False,False,on akita_black_bowl_1 plate_1,akita_black_bowl_1
+libero_spatial/t9,7,1,잡았다놓침,1,1,False,False,False,on akita_black_bowl_1 plate_1,akita_black_bowl_1
+libero_spatial/t9,9,1,잡았다놓침,1,1,False,False,False,on akita_black_bowl_1 plate_1,akita_black_bowl_1
+libero_spatial/t9,10,1,잡았다놓침,1,1,False,False,False,on akita_black_bowl_1 plate_1,akita_black_bowl_1
+libero_spatial/t9,11,1,잡았다놓침,1,1,False,False,False,on akita_black_bowl_1 plate_1,akita_black_bowl_1
+libero_spatial/t9,12,1,잡았다놓침,1,1,False,False,False,on akita_black_bowl_1 plate_1,akita_black_bowl_1
+libero_spatial/t9,13,1,잡았다놓침,1,1,False,False,False,on akita_black_bowl_1 plate_1,akita_black_bowl_1
+libero_spatial/t9,15,1,잡았다놓침,1,1,False,False,False,on akita_black_bowl_1 plate_1,akita_black_bowl_1
+libero_spatial/t9,18,1,잡았다놓침,1,1,False,False,False,on akita_black_bowl_1 plate_1,akita_black_bowl_1
+libero_spatial/t9,19,1,잡았다놓침,1,1,False,False,False,on akita_black_bowl_1 plate_1,akita_black_bowl_1
+libero_spatial/t9,20,0,성공,1,1,False,True,True,on akita_black_bowl_1 plate_1,akita_black_bowl_1
+libero_spatial/t9,22,1,잡았다놓침,1,1,False,False,False,on akita_black_bowl_1 plate_1,akita_black_bowl_1
+libero_spatial/t9,23,1,잡았다놓침,1,1,False,False,False,on akita_black_bowl_1 plate_1,akita_black_bowl_1
+libero_spatial/t9,24,1,잡았다놓침,1,1,False,False,False,on akita_black_bowl_1 plate_1,akita_black_bowl_1
+libero_spatial/t9,27,1,잡았다놓침,1,1,False,False,False,on akita_black_bowl_1 plate_1,akita_black_bowl_1
+libero_spatial/t9,28,1,잡았다놓침,1,1,False,False,False,on akita_black_bowl_1 plate_1,akita_black_bowl_1
+libero_spatial/t9,30,1,잡았다놓침,1,1,False,False,False,on akita_black_bowl_1 plate_1,akita_black_bowl_1
+libero_spatial/t9,31,1,잡은채미완료,1,1,False,False,False,on akita_black_bowl_1 plate_1,akita_black_bowl_1
+libero_spatial/t9,34,1,잡았다놓침,1,1,False,False,False,on akita_black_bowl_1 plate_1,akita_black_bowl_1
+libero_spatial/t9,36,0,성공,1,1,False,True,True,on akita_black_bowl_1 plate_1,akita_black_bowl_1
+libero_spatial/t9,37,1,잡았다놓침,1,1,False,False,False,on akita_black_bowl_1 plate_1,akita_black_bowl_1
+libero_spatial/t9,39,1,잡았다놓침,1,1,False,False,False,on akita_black_bowl_1 plate_1,akita_black_bowl_1
+libero_spatial/t9,43,1,잡았다놓침,1,1,False,False,False,on akita_black_bowl_1 plate_1,akita_black_bowl_1
+libero_spatial/t9,44,1,잡았다놓침,1,1,False,False,False,on akita_black_bowl_1 plate_1,akita_black_bowl_1
+libero_spatial/t9,46,1,잡은채미완료,1,1,False,False,False,on akita_black_bowl_1 plate_1,akita_black_bowl_1
+libero_10/t0,0,1,잡은채미완료,2,1,True,True,False,in alphabet_soup_1 basket_1_contain_region|in tomato_sauce_1 basket_1_contain_region,alphabet_soup_1
+libero_10/t0,2,1,잡았다놓침,2,1,True,True,False,in alphabet_soup_1 basket_1_contain_region|in tomato_sauce_1 basket_1_contain_region,alphabet_soup_1
+libero_10/t0,3,1,잡은채미완료,2,1,True,True,False,in alphabet_soup_1 basket_1_contain_region|in tomato_sauce_1 basket_1_contain_region,alphabet_soup_1
+libero_10/t0,5,0,성공,2,1,True,True,True,in alphabet_soup_1 basket_1_contain_region|in tomato_sauce_1 basket_1_contain_region,alphabet_soup_1
+libero_10/t0,6,1,잡았다놓침,2,1,True,True,False,in alphabet_soup_1 basket_1_contain_region|in tomato_sauce_1 basket_1_contain_region,alphabet_soup_1
+libero_10/t0,8,1,잡았다놓침,2,1,True,True,False,in alphabet_soup_1 basket_1_contain_region|in tomato_sauce_1 basket_1_contain_region,alphabet_soup_1
+libero_10/t0,15,1,잡았다놓침,2,1,True,True,False,in alphabet_soup_1 basket_1_contain_region|in tomato_sauce_1 basket_1_contain_region,alphabet_soup_1
+libero_10/t0,22,0,잡았다놓침,2,1,True,True,True,in alphabet_soup_1 basket_1_contain_region|in tomato_sauce_1 basket_1_contain_region,alphabet_soup_1
+libero_10/t0,23,1,잡았다놓침,2,1,True,True,False,in alphabet_soup_1 basket_1_contain_region|in tomato_sauce_1 basket_1_contain_region,alphabet_soup_1
+libero_10/t0,24,1,잡았다놓침,2,1,True,True,False,in alphabet_soup_1 basket_1_contain_region|in tomato_sauce_1 basket_1_contain_region,alphabet_soup_1
+libero_10/t0,25,1,잡았다놓침,2,1,True,True,False,in alphabet_soup_1 basket_1_contain_region|in tomato_sauce_1 basket_1_contain_region,tomato_sauce_1
+libero_10/t0,26,1,잡았다놓침,2,1,True,True,False,in alphabet_soup_1 basket_1_contain_region|in tomato_sauce_1 basket_1_contain_region,alphabet_soup_1
+libero_10/t0,28,1,잡았다놓침,2,1,True,True,False,in alphabet_soup_1 basket_1_contain_region|in tomato_sauce_1 basket_1_contain_region,alphabet_soup_1
+libero_10/t0,29,1,잡았다놓침,2,1,True,True,False,in alphabet_soup_1 basket_1_contain_region|in tomato_sauce_1 basket_1_contain_region,alphabet_soup_1
+libero_10/t0,40,1,잡았다놓침,2,1,True,True,False,in alphabet_soup_1 basket_1_contain_region|in tomato_sauce_1 basket_1_contain_region,alphabet_soup_1
+libero_10/t0,41,1,잡았다놓침,2,1,True,True,False,in alphabet_soup_1 basket_1_contain_region|in tomato_sauce_1 basket_1_contain_region,alphabet_soup_1
+libero_10/t0,42,1,잡았다놓침,2,1,True,True,False,in alphabet_soup_1 basket_1_contain_region|in tomato_sauce_1 basket_1_contain_region,alphabet_soup_1
+libero_10/t0,43,0,성공,2,1,True,True,True,in alphabet_soup_1 basket_1_contain_region|in tomato_sauce_1 basket_1_contain_region,alphabet_soup_1
+libero_10/t0,44,0,성공,2,1,True,True,True,in alphabet_soup_1 basket_1_contain_region|in tomato_sauce_1 basket_1_contain_region,alphabet_soup_1
+libero_10/t0,46,1,잡았다놓침,2,1,True,True,False,in alphabet_soup_1 basket_1_contain_region|in tomato_sauce_1 basket_1_contain_region,alphabet_soup_1
+libero_10/t0,47,1,잡았다놓침,2,1,False,False,False,in alphabet_soup_1 basket_1_contain_region|in tomato_sauce_1 basket_1_contain_region,alphabet_soup_1
+libero_10/t0,48,1,잡았다놓침,2,1,True,True,False,in alphabet_soup_1 basket_1_contain_region|in tomato_sauce_1 basket_1_contain_region,alphabet_soup_1
+libero_10/t2,4,1,잡았다놓침,2,1,False,False,False,turnon flat_stove_1|on moka_pot_1 flat_stove_1_cook_region,moka_pot_1
+libero_10/t2,7,1,잡았다놓침,2,1,False,False,False,turnon flat_stove_1|on moka_pot_1 flat_stove_1_cook_region,moka_pot_1
+libero_10/t2,19,1,잡았다놓침,2,1,False,False,False,turnon flat_stove_1|on moka_pot_1 flat_stove_1_cook_region,moka_pot_1
+libero_10/t2,22,1,잡았다놓침,2,1,False,False,False,turnon flat_stove_1|on moka_pot_1 flat_stove_1_cook_region,moka_pot_1
+libero_10/t2,25,1,잡았다놓침,2,1,False,False,False,turnon flat_stove_1|on moka_pot_1 flat_stove_1_cook_region,moka_pot_1
+libero_10/t4,1,1,잡았다놓침,2,1,False,False,False,on porcelain_mug_1 plate_1|on white_yellow_mug_1 plate_2,porcelain_mug_1
+libero_10/t4,2,1,잡았다놓침,2,1,True,True,False,on porcelain_mug_1 plate_1|on white_yellow_mug_1 plate_2,white_yellow_mug_1
+libero_10/t4,3,1,잡았다놓침,2,1,False,False,False,on porcelain_mug_1 plate_1|on white_yellow_mug_1 plate_2,porcelain_mug_1
+libero_10/t4,5,1,잡았다놓침,2,1,False,False,False,on porcelain_mug_1 plate_1|on white_yellow_mug_1 plate_2,porcelain_mug_1
+libero_10/t4,8,1,잡았다놓침,2,1,False,False,False,on porcelain_mug_1 plate_1|on white_yellow_mug_1 plate_2,porcelain_mug_1
+libero_10/t4,9,1,잡았다놓침,2,1,False,False,False,on porcelain_mug_1 plate_1|on white_yellow_mug_1 plate_2,porcelain_mug_1
+libero_10/t4,10,1,잡았다놓침,2,1,False,False,False,on porcelain_mug_1 plate_1|on white_yellow_mug_1 plate_2,porcelain_mug_1
+libero_10/t4,13,0,성공,2,1,True,True,True,on porcelain_mug_1 plate_1|on white_yellow_mug_1 plate_2,porcelain_mug_1
+libero_10/t4,14,1,잡았다놓침,2,1,False,False,False,on porcelain_mug_1 plate_1|on white_yellow_mug_1 plate_2,porcelain_mug_1
+libero_10/t4,16,1,잡았다놓침,2,1,False,False,False,on porcelain_mug_1 plate_1|on white_yellow_mug_1 plate_2,porcelain_mug_1
+libero_10/t4,17,0,성공,2,1,False,True,True,on porcelain_mug_1 plate_1|on white_yellow_mug_1 plate_2,porcelain_mug_1
+libero_10/t4,18,1,잡았다놓침,2,1,False,False,False,on porcelain_mug_1 plate_1|on white_yellow_mug_1 plate_2,porcelain_mug_1
+libero_10/t4,20,1,잡았다놓침,2,1,True,True,False,on porcelain_mug_1 plate_1|on white_yellow_mug_1 plate_2,porcelain_mug_1
+libero_10/t4,22,1,잡았다놓침,2,1,False,False,False,on porcelain_mug_1 plate_1|on white_yellow_mug_1 plate_2,porcelain_mug_1
+libero_10/t4,23,1,잡았다놓침,2,1,False,False,False,on porcelain_mug_1 plate_1|on white_yellow_mug_1 plate_2,porcelain_mug_1
+libero_10/t4,24,1,잡았다놓침,2,1,False,False,False,on porcelain_mug_1 plate_1|on white_yellow_mug_1 plate_2,porcelain_mug_1
+libero_10/t4,26,1,잡은채미완료,2,1,False,False,False,on porcelain_mug_1 plate_1|on white_yellow_mug_1 plate_2,porcelain_mug_1
+libero_10/t4,27,1,잡은채미완료,2,1,True,True,False,on porcelain_mug_1 plate_1|on white_yellow_mug_1 plate_2,porcelain_mug_1
+libero_10/t4,28,1,잡았다놓침,2,1,False,False,False,on porcelain_mug_1 plate_1|on white_yellow_mug_1 plate_2,porcelain_mug_1
+libero_10/t4,29,1,잡았다놓침,2,1,False,False,False,on porcelain_mug_1 plate_1|on white_yellow_mug_1 plate_2,porcelain_mug_1
+libero_10/t4,40,0,성공,2,1,True,True,True,on porcelain_mug_1 plate_1|on white_yellow_mug_1 plate_2,porcelain_mug_1
+libero_10/t4,41,1,잡았다놓침,2,1,False,False,False,on porcelain_mug_1 plate_1|on white_yellow_mug_1 plate_2,porcelain_mug_1
+libero_10/t4,42,1,잡았다놓침,2,1,False,False,False,on porcelain_mug_1 plate_1|on white_yellow_mug_1 plate_2,porcelain_mug_1
+libero_10/t4,43,1,잡았다놓침,2,1,False,False,False,on porcelain_mug_1 plate_1|on white_yellow_mug_1 plate_2,porcelain_mug_1
+libero_10/t4,45,1,잡았다놓침,2,1,False,False,False,on porcelain_mug_1 plate_1|on white_yellow_mug_1 plate_2,porcelain_mug_1
+libero_10/t4,47,1,잡았다놓침,2,1,False,False,False,on porcelain_mug_1 plate_1|on white_yellow_mug_1 plate_2,porcelain_mug_1
+libero_10/t4,48,1,잡았다놓침,2,1,False,False,False,on porcelain_mug_1 plate_1|on white_yellow_mug_1 plate_2,porcelain_mug_1
+libero_10/t4,49,1,잡았다놓침,2,1,False,False,False,on porcelain_mug_1 plate_1|on white_yellow_mug_1 plate_2,white_yellow_mug_1
+libero_10/t6,0,1,잡았다놓침,2,1,False,False,False,on porcelain_mug_1 plate_1|on chocolate_pudding_1 living_room_table_plate_right_region,porcelain_mug_1
+libero_10/t6,1,1,잡았다놓침,2,1,False,False,False,on porcelain_mug_1 plate_1|on chocolate_pudding_1 living_room_table_plate_right_region,porcelain_mug_1
+libero_10/t6,2,1,잡은채미완료,2,1,True,False,False,on porcelain_mug_1 plate_1|on chocolate_pudding_1 living_room_table_plate_right_region,porcelain_mug_1
+libero_10/t6,3,1,잡았다놓침,2,1,False,False,False,on porcelain_mug_1 plate_1|on chocolate_pudding_1 living_room_table_plate_right_region,porcelain_mug_1
+libero_10/t6,4,1,잡은채미완료,2,1,False,False,False,on porcelain_mug_1 plate_1|on chocolate_pudding_1 living_room_table_plate_right_region,porcelain_mug_1
+libero_10/t6,6,0,성공,2,1,True,True,True,on porcelain_mug_1 plate_1|on chocolate_pudding_1 living_room_table_plate_right_region,porcelain_mug_1
+libero_10/t6,7,1,잡았다놓침,2,1,False,False,False,on porcelain_mug_1 plate_1|on chocolate_pudding_1 living_room_table_plate_right_region,porcelain_mug_1
+libero_10/t6,8,1,잡았다놓침,2,1,False,False,False,on porcelain_mug_1 plate_1|on chocolate_pudding_1 living_room_table_plate_right_region,porcelain_mug_1
+libero_10/t6,10,1,잡았다놓침,2,1,False,False,False,on porcelain_mug_1 plate_1|on chocolate_pudding_1 living_room_table_plate_right_region,porcelain_mug_1
+libero_10/t6,11,1,잡은채미완료,2,1,False,False,False,on porcelain_mug_1 plate_1|on chocolate_pudding_1 living_room_table_plate_right_region,porcelain_mug_1
+libero_10/t6,12,1,잡았다놓침,2,1,False,False,False,on porcelain_mug_1 plate_1|on chocolate_pudding_1 living_room_table_plate_right_region,porcelain_mug_1
+libero_10/t6,13,1,잡았다놓침,2,1,False,False,False,on porcelain_mug_1 plate_1|on chocolate_pudding_1 living_room_table_plate_right_region,porcelain_mug_1
+libero_10/t6,14,1,잡았다놓침,2,1,True,False,False,on porcelain_mug_1 plate_1|on chocolate_pudding_1 living_room_table_plate_right_region,porcelain_mug_1
+libero_10/t6,15,1,잡았다놓침,2,1,True,True,False,on porcelain_mug_1 plate_1|on chocolate_pudding_1 living_room_table_plate_right_region,porcelain_mug_1
+libero_10/t6,17,1,잡았다놓침,2,1,True,False,False,on porcelain_mug_1 plate_1|on chocolate_pudding_1 living_room_table_plate_right_region,porcelain_mug_1
+libero_10/t6,18,1,잡았다놓침,2,1,True,True,False,on porcelain_mug_1 plate_1|on chocolate_pudding_1 living_room_table_plate_right_region,porcelain_mug_1
+libero_10/t6,19,1,잡았다놓침,2,1,False,False,False,on porcelain_mug_1 plate_1|on chocolate_pudding_1 living_room_table_plate_right_region,porcelain_mug_1
+libero_10/t6,20,1,잡았다놓침,2,1,False,True,False,on porcelain_mug_1 plate_1|on chocolate_pudding_1 living_room_table_plate_right_region,porcelain_mug_1
+libero_10/t6,21,1,잡았다놓침,2,1,True,False,False,on porcelain_mug_1 plate_1|on chocolate_pudding_1 living_room_table_plate_right_region,porcelain_mug_1
+libero_10/t6,22,1,잡았다놓침,2,1,False,False,False,on porcelain_mug_1 plate_1|on chocolate_pudding_1 living_room_table_plate_right_region,porcelain_mug_1
+libero_10/t6,23,1,잡았다놓침,2,1,True,True,False,on porcelain_mug_1 plate_1|on chocolate_pudding_1 living_room_table_plate_right_region,porcelain_mug_1
+libero_10/t6,24,1,잡았다놓침,2,1,False,False,False,on porcelain_mug_1 plate_1|on chocolate_pudding_1 living_room_table_plate_right_region,porcelain_mug_1
+libero_10/t6,25,1,잡았다놓침,2,1,True,True,False,on porcelain_mug_1 plate_1|on chocolate_pudding_1 living_room_table_plate_right_region,porcelain_mug_1
+libero_10/t6,26,1,잡았다놓침,2,1,False,False,False,on porcelain_mug_1 plate_1|on chocolate_pudding_1 living_room_table_plate_right_region,porcelain_mug_1
+libero_10/t6,27,0,성공,2,1,False,True,True,on porcelain_mug_1 plate_1|on chocolate_pudding_1 living_room_table_plate_right_region,porcelain_mug_1
+libero_10/t6,28,1,잡은채미완료,2,1,True,True,False,on porcelain_mug_1 plate_1|on chocolate_pudding_1 living_room_table_plate_right_region,porcelain_mug_1
+libero_10/t6,29,1,잡았다놓침,2,1,True,False,False,on porcelain_mug_1 plate_1|on chocolate_pudding_1 living_room_table_plate_right_region,porcelain_mug_1
+libero_10/t6,40,1,잡았다놓침,2,1,True,False,False,on porcelain_mug_1 plate_1|on chocolate_pudding_1 living_room_table_plate_right_region,porcelain_mug_1
+libero_10/t6,42,1,잡았다놓침,2,1,False,False,False,on porcelain_mug_1 plate_1|on chocolate_pudding_1 living_room_table_plate_right_region,porcelain_mug_1
+libero_10/t6,43,1,잡았다놓침,2,1,True,True,False,on porcelain_mug_1 plate_1|on chocolate_pudding_1 living_room_table_plate_right_region,porcelain_mug_1
+libero_10/t6,45,1,잡은채미완료,2,1,False,False,False,on porcelain_mug_1 plate_1|on chocolate_pudding_1 living_room_table_plate_right_region,porcelain_mug_1
+libero_10/t6,46,1,잡았다놓침,2,1,False,True,False,on porcelain_mug_1 plate_1|on chocolate_pudding_1 living_room_table_plate_right_region,porcelain_mug_1
+libero_10/t6,48,1,잡았다놓침,2,1,False,False,False,on porcelain_mug_1 plate_1|on chocolate_pudding_1 living_room_table_plate_right_region,porcelain_mug_1
+libero_10/t6,49,1,잡았다놓침,2,1,False,True,False,on porcelain_mug_1 plate_1|on chocolate_pudding_1 living_room_table_plate_right_region,porcelain_mug_1
+libero_10/t9,0,0,잡았다놓침,2,1,False,True,True,in white_yellow_mug_1 microwave_1_heating_region|close microwave_1,white_yellow_mug_1
+libero_10/t9,1,1,잡았다놓침,2,1,False,False,False,in white_yellow_mug_1 microwave_1_heating_region|close microwave_1,white_yellow_mug_1
+libero_10/t9,2,1,잡았다놓침,2,1,False,False,False,in white_yellow_mug_1 microwave_1_heating_region|close microwave_1,white_yellow_mug_1
+libero_10/t9,3,1,잡았다놓침,2,1,False,False,False,in white_yellow_mug_1 microwave_1_heating_region|close microwave_1,white_yellow_mug_1
+libero_10/t9,4,1,잡았다놓침,2,1,False,False,False,in white_yellow_mug_1 microwave_1_heating_region|close microwave_1,white_yellow_mug_1
+libero_10/t9,6,1,잡았다놓침,2,1,False,False,False,in white_yellow_mug_1 microwave_1_heating_region|close microwave_1,white_yellow_mug_1
+libero_10/t9,7,1,잡았다놓침,2,1,False,False,False,in white_yellow_mug_1 microwave_1_heating_region|close microwave_1,white_yellow_mug_1
+libero_10/t9,8,1,잡았다놓침,2,1,False,False,False,in white_yellow_mug_1 microwave_1_heating_region|close microwave_1,white_yellow_mug_1
+libero_10/t9,10,1,잡았다놓침,2,1,False,False,False,in white_yellow_mug_1 microwave_1_heating_region|close microwave_1,white_yellow_mug_1
+libero_10/t9,11,0,잡았다놓침,2,1,False,True,True,in white_yellow_mug_1 microwave_1_heating_region|close microwave_1,white_yellow_mug_1
+libero_10/t9,12,1,잡았다놓침,2,1,False,False,False,in white_yellow_mug_1 microwave_1_heating_region|close microwave_1,white_yellow_mug_1
+libero_10/t9,13,1,잡았다놓침,2,1,False,False,False,in white_yellow_mug_1 microwave_1_heating_region|close microwave_1,white_yellow_mug_1
+libero_10/t9,14,1,잡았다놓침,2,1,False,False,False,in white_yellow_mug_1 microwave_1_heating_region|close microwave_1,white_yellow_mug_1
+libero_10/t9,15,1,잡았다놓침,2,1,False,False,False,in white_yellow_mug_1 microwave_1_heating_region|close microwave_1,white_yellow_mug_1
+libero_10/t9,16,0,잡았다놓침,2,1,False,True,True,in white_yellow_mug_1 microwave_1_heating_region|close microwave_1,white_yellow_mug_1
+libero_10/t9,18,1,잡았다놓침,2,1,False,False,False,in white_yellow_mug_1 microwave_1_heating_region|close microwave_1,white_yellow_mug_1
+libero_10/t9,19,1,잡았다놓침,2,1,False,True,False,in white_yellow_mug_1 microwave_1_heating_region|close microwave_1,white_yellow_mug_1
+libero_10/t9,20,1,잡았다놓침,2,1,False,False,False,in white_yellow_mug_1 microwave_1_heating_region|close microwave_1,white_yellow_mug_1
+libero_10/t9,21,1,잡았다놓침,2,1,False,False,False,in white_yellow_mug_1 microwave_1_heating_region|close microwave_1,white_yellow_mug_1
+libero_10/t9,22,1,잡았다놓침,2,1,False,False,False,in white_yellow_mug_1 microwave_1_heating_region|close microwave_1,white_yellow_mug_1
+libero_10/t9,23,1,잡았다놓침,2,1,False,True,False,in white_yellow_mug_1 microwave_1_heating_region|close microwave_1,white_yellow_mug_1
+libero_10/t9,24,1,잡은채미완료,2,1,False,False,False,in white_yellow_mug_1 microwave_1_heating_region|close microwave_1,white_yellow_mug_1
+libero_10/t9,25,1,잡았다놓침,2,1,False,False,False,in white_yellow_mug_1 microwave_1_heating_region|close microwave_1,white_yellow_mug_1
+libero_10/t9,26,1,잡았다놓침,2,1,False,False,False,in white_yellow_mug_1 microwave_1_heating_region|close microwave_1,white_yellow_mug_1
+libero_10/t9,28,1,잡았다놓침,2,1,False,False,False,in white_yellow_mug_1 microwave_1_heating_region|close microwave_1,white_yellow_mug_1
+libero_10/t9,29,1,잡았다놓침,2,1,False,False,False,in white_yellow_mug_1 microwave_1_heating_region|close microwave_1,white_yellow_mug_1
+libero_10/t9,40,1,잡았다놓침,2,1,False,False,False,in white_yellow_mug_1 microwave_1_heating_region|close microwave_1,white_yellow_mug_1
+libero_10/t9,41,1,잡았다놓침,2,1,False,False,False,in white_yellow_mug_1 microwave_1_heating_region|close microwave_1,white_yellow_mug_1
+libero_10/t9,42,1,잡았다놓침,2,1,False,False,False,in white_yellow_mug_1 microwave_1_heating_region|close microwave_1,white_yellow_mug_1
+libero_10/t9,43,1,잡았다놓침,2,1,False,False,False,in white_yellow_mug_1 microwave_1_heating_region|close microwave_1,white_yellow_mug_1
+libero_10/t9,44,1,잡았다놓침,2,1,False,False,False,in white_yellow_mug_1 microwave_1_heating_region|close microwave_1,white_yellow_mug_1
+libero_10/t9,45,1,잡았다놓침,2,1,False,False,False,in white_yellow_mug_1 microwave_1_heating_region|close microwave_1,white_yellow_mug_1
+libero_10/t9,46,1,잡았다놓침,2,1,False,False,False,in white_yellow_mug_1 microwave_1_heating_region|close microwave_1,white_yellow_mug_1
+libero_10/t9,47,1,잡았다놓침,2,1,False,False,False,in white_yellow_mug_1 microwave_1_heating_region|close microwave_1,white_yellow_mug_1
+libero_10/t9,48,1,잡았다놓침,2,1,False,False,False,in white_yellow_mug_1 microwave_1_heating_region|close microwave_1,white_yellow_mug_1
+libero_10/t9,49,1,잡았다놓침,2,1,False,False,False,in white_yellow_mug_1 microwave_1_heating_region|close microwave_1,white_yellow_mug_1
+libero_goal/t0,40,1,잡았다놓침,1,0,,,False,open wooden_cabinet_1_middle_region,akita_black_bowl_1
+libero_goal/t4,14,1,잡았다놓침,1,1,False,False,False,on akita_black_bowl_1 wooden_cabinet_1_top_side,akita_black_bowl_1
+libero_goal/t4,15,0,성공,1,1,False,True,True,on akita_black_bowl_1 wooden_cabinet_1_top_side,akita_black_bowl_1
+libero_goal/t4,16,1,잡았다놓침,1,1,False,False,False,on akita_black_bowl_1 wooden_cabinet_1_top_side,akita_black_bowl_1
+libero_goal/t4,24,1,잡았다놓침,1,1,False,False,False,on akita_black_bowl_1 wooden_cabinet_1_top_side,akita_black_bowl_1
+libero_goal/t4,41,1,잡았다놓침,1,1,False,False,False,on akita_black_bowl_1 wooden_cabinet_1_top_side,akita_black_bowl_1
+libero_goal/t6,0,0,잡았다놓침,1,1,False,True,True,on cream_cheese_1 akita_black_bowl_1,cream_cheese_1
+libero_goal/t6,1,1,잡았다놓침,1,1,False,False,False,on cream_cheese_1 akita_black_bowl_1,cream_cheese_1
+libero_goal/t6,4,1,잡은채미완료,1,1,False,False,False,on cream_cheese_1 akita_black_bowl_1,cream_cheese_1
+libero_goal/t6,5,1,잡았다놓침,1,1,False,False,False,on cream_cheese_1 akita_black_bowl_1,cream_cheese_1
+libero_goal/t6,7,1,잡았다놓침,1,1,False,False,False,on cream_cheese_1 akita_black_bowl_1,akita_black_bowl_1
+libero_goal/t6,11,0,잡았다놓침,1,1,False,True,True,on cream_cheese_1 akita_black_bowl_1,cream_cheese_1
+libero_goal/t6,13,0,잡았다놓침,1,1,True,True,True,on cream_cheese_1 akita_black_bowl_1,cream_cheese_1
+libero_goal/t6,14,1,잡았다놓침,1,1,False,False,False,on cream_cheese_1 akita_black_bowl_1,cream_cheese_1
+libero_goal/t6,21,1,잡았다놓침,1,1,False,False,False,on cream_cheese_1 akita_black_bowl_1,cream_cheese_1
+libero_goal/t6,23,0,잡았다놓침,1,1,True,True,True,on cream_cheese_1 akita_black_bowl_1,cream_cheese_1
+libero_goal/t6,25,0,성공,1,1,False,True,True,on cream_cheese_1 akita_black_bowl_1,akita_black_bowl_1
+libero_goal/t6,26,0,잡았다놓침,1,1,False,True,True,on cream_cheese_1 akita_black_bowl_1,cream_cheese_1
+libero_goal/t6,27,1,잡았다놓침,1,1,False,False,False,on cream_cheese_1 akita_black_bowl_1,akita_black_bowl_1
+libero_goal/t6,28,1,잡았다놓침,1,1,False,False,False,on cream_cheese_1 akita_black_bowl_1,cream_cheese_1
+libero_goal/t6,29,1,잡았다놓침,1,1,False,False,False,on cream_cheese_1 akita_black_bowl_1,cream_cheese_1
+libero_goal/t6,40,1,잡았다놓침,1,1,False,False,False,on cream_cheese_1 akita_black_bowl_1,cream_cheese_1
+libero_goal/t6,41,1,잡았다놓침,1,1,False,False,False,on cream_cheese_1 akita_black_bowl_1,cream_cheese_1
+libero_goal/t6,43,1,잡았다놓침,1,1,False,False,False,on cream_cheese_1 akita_black_bowl_1,cream_cheese_1
+libero_goal/t6,45,0,성공,1,1,False,True,True,on cream_cheese_1 akita_black_bowl_1,cream_cheese_1
+libero_goal/t6,46,1,잡았다놓침,1,1,False,False,False,on cream_cheese_1 akita_black_bowl_1,cream_cheese_1
+libero_goal/t6,47,0,잡았다놓침,1,1,False,True,True,on cream_cheese_1 akita_black_bowl_1,akita_black_bowl_1
+libero_goal/t6,48,0,잡았다놓침,1,1,True,True,True,on cream_cheese_1 akita_black_bowl_1,cream_cheese_1
+libero_goal/t9,7,1,잡았다놓침,1,1,False,False,False,on wine_bottle_1 wine_rack_1_top_region,wine_bottle_1
+libero_goal/t9,9,0,잡았다놓침,1,1,False,True,True,on wine_bottle_1 wine_rack_1_top_region,wine_bottle_1
+libero_goal/t9,16,1,잡았다놓침,1,1,False,False,False,on wine_bottle_1 wine_rack_1_top_region,wine_bottle_1
+libero_object/t4,0,1,잡았다놓침,1,1,False,False,False,in ketchup_1 basket_1_contain_region,ketchup_1
+libero_object/t4,5,1,잡았다놓침,1,1,False,False,False,in ketchup_1 basket_1_contain_region,ketchup_1
+libero_object/t4,7,0,성공,1,1,False,True,True,in ketchup_1 basket_1_contain_region,ketchup_1
+libero_object/t4,8,1,잡았다놓침,1,1,False,False,False,in ketchup_1 basket_1_contain_region,ketchup_1
+libero_object/t4,13,1,잡았다놓침,1,1,False,False,False,in ketchup_1 basket_1_contain_region,ketchup_1
+libero_object/t4,15,1,잡았다놓침,1,1,False,False,False,in ketchup_1 basket_1_contain_region,ketchup_1
+libero_object/t4,18,1,잡았다놓침,1,1,False,False,False,in ketchup_1 basket_1_contain_region,ketchup_1
+libero_object/t4,21,1,잡았다놓침,1,1,False,False,False,in ketchup_1 basket_1_contain_region,ketchup_1
+libero_object/t4,26,0,잡았다놓침,1,1,False,True,True,in ketchup_1 basket_1_contain_region,ketchup_1
+libero_object/t4,29,0,잡았다놓침,1,1,True,True,True,in ketchup_1 basket_1_contain_region,ketchup_1
+libero_object/t4,42,1,잡았다놓침,1,1,False,False,False,in ketchup_1 basket_1_contain_region,ketchup_1
+libero_object/t4,44,1,잡은채미완료,1,1,False,False,False,in ketchup_1 basket_1_contain_region,ketchup_1
+libero_object/t4,47,0,성공,1,1,False,True,True,in ketchup_1 basket_1_contain_region,ketchup_1
+libero_object/t4,49,1,잡았다놓침,1,1,False,False,False,in ketchup_1 basket_1_contain_region,ketchup_1
+libero_spatial/t0,4,1,잡았다놓침,1,1,False,False,False,on akita_black_bowl_1 plate_1,akita_black_bowl_1
+libero_spatial/t0,6,0,성공,1,1,False,True,True,on akita_black_bowl_1 plate_1,akita_black_bowl_1
+libero_spatial/t0,7,0,성공,1,1,False,True,True,on akita_black_bowl_1 plate_1,akita_black_bowl_1
+libero_spatial/t0,8,1,잡았다놓침,1,1,False,False,False,on akita_black_bowl_1 plate_1,akita_black_bowl_1
+libero_spatial/t0,12,1,잡았다놓침,1,1,False,False,False,on akita_black_bowl_1 plate_1,akita_black_bowl_1
+libero_spatial/t0,14,1,잡았다놓침,1,1,False,False,False,on akita_black_bowl_1 plate_1,akita_black_bowl_1
+libero_spatial/t0,16,1,잡았다놓침,1,1,False,False,False,on akita_black_bowl_1 plate_1,akita_black_bowl_1
+libero_spatial/t0,18,1,잡았다놓침,1,1,False,False,False,on akita_black_bowl_1 plate_1,akita_black_bowl_1
+libero_spatial/t0,20,0,성공,1,1,False,True,True,on akita_black_bowl_1 plate_1,akita_black_bowl_1
+libero_spatial/t0,21,1,잡았다놓침,1,1,False,False,False,on akita_black_bowl_1 plate_1,akita_black_bowl_1
+libero_spatial/t0,25,0,잡았다놓침,1,1,False,True,True,on akita_black_bowl_1 plate_1,akita_black_bowl_1
+libero_spatial/t0,29,0,성공,1,1,False,True,True,on akita_black_bowl_1 plate_1,akita_black_bowl_1
+libero_spatial/t0,40,1,잡은채미완료,1,1,False,False,False,on akita_black_bowl_1 plate_1,akita_black_bowl_1
+libero_spatial/t0,41,0,성공,1,1,False,True,True,on akita_black_bowl_1 plate_1,akita_black_bowl_1
+libero_spatial/t0,42,1,잡았다놓침,1,1,False,False,False,on akita_black_bowl_1 plate_1,akita_black_bowl_1
+libero_spatial/t0,47,0,잡았다놓침,1,1,True,True,True,on akita_black_bowl_1 plate_1,akita_black_bowl_1
+libero_spatial/t0,48,0,성공,1,1,False,True,True,on akita_black_bowl_1 plate_1,akita_black_bowl_1
+libero_spatial/t2,1,1,잡았다놓침,1,1,False,False,False,on akita_black_bowl_1 plate_1,akita_black_bowl_1
+libero_spatial/t2,7,0,성공,1,1,False,True,True,on akita_black_bowl_1 plate_1,akita_black_bowl_1
+libero_spatial/t2,11,0,성공,1,1,False,True,True,on akita_black_bowl_1 plate_1,akita_black_bowl_1
+libero_spatial/t2,13,1,잡았다놓침,1,1,False,False,False,on akita_black_bowl_1 plate_1,akita_black_bowl_1
+libero_spatial/t2,43,0,성공,1,1,False,True,True,on akita_black_bowl_1 plate_1,akita_black_bowl_1
+libero_spatial/t4,0,1,잡았다놓침,1,1,False,False,False,on akita_black_bowl_1 plate_1,akita_black_bowl_1
+libero_spatial/t4,2,1,잡았다놓침,1,1,False,False,False,on akita_black_bowl_1 plate_1,akita_black_bowl_1
+libero_spatial/t4,6,1,잡았다놓침,1,1,False,False,False,on akita_black_bowl_1 plate_1,akita_black_bowl_1
+libero_spatial/t4,7,1,잡았다놓침,1,1,False,False,False,on akita_black_bowl_1 plate_1,akita_black_bowl_1
+libero_spatial/t4,8,0,성공,1,1,False,True,True,on akita_black_bowl_1 plate_1,akita_black_bowl_1
+libero_spatial/t4,14,1,잡았다놓침,1,1,False,False,False,on akita_black_bowl_1 plate_1,akita_black_bowl_1
+libero_spatial/t4,16,1,잡았다놓침,1,1,False,False,False,on akita_black_bowl_1 plate_1,akita_black_bowl_1
+libero_spatial/t4,18,1,잡았다놓침,1,1,False,False,False,on akita_black_bowl_1 plate_1,akita_black_bowl_1
+libero_spatial/t4,26,1,잡았다놓침,1,1,False,False,False,on akita_black_bowl_1 plate_1,akita_black_bowl_1
+libero_spatial/t4,29,1,잡았다놓침,1,1,False,False,False,on akita_black_bowl_1 plate_1,akita_black_bowl_1
+libero_spatial/t4,47,1,잡았다놓침,1,1,False,False,False,on akita_black_bowl_1 plate_1,akita_black_bowl_1
+libero_spatial/t6,8,1,잡았다놓침,1,1,False,False,False,on akita_black_bowl_1 plate_1,akita_black_bowl_1
+libero_spatial/t6,14,0,성공,1,1,False,True,True,on akita_black_bowl_1 plate_1,akita_black_bowl_1
+libero_spatial/t6,15,1,잡았다놓침,1,1,False,False,False,on akita_black_bowl_1 plate_1,akita_black_bowl_1
+libero_spatial/t6,23,1,잡았다놓침,1,1,False,False,False,on akita_black_bowl_1 plate_1,akita_black_bowl_1
+libero_spatial/t6,40,0,성공,1,1,False,True,True,on akita_black_bowl_1 plate_1,akita_black_bowl_1

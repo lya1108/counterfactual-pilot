@@ -1,0 +1,6 @@
+order,task,trigger,s,f,gap,inverted,tiny,small,f_lab,f_noclose,f_later,s_closed_pre10,L2,near,a,kind
+103,libero_10/t0,False,0,7,-1.081585705280304,True,False,False,빈손,False,False,False,0.1899656504392624,False,1.081585705280304,역전
+162,libero_object/t4,False,6,3,-0.596178263425827,True,False,False,접촉만,False,True,False,0.21667610108852386,False,0.596178263425827,역전
+110,libero_goal/t0,True,7,2,-0.1732311248779297,True,False,True,닫힘없음,True,True,False,0.5758045315742493,False,0.1732311248779297,역전
+232,libero_spatial/t6,False,5,6,-0.07548794150352478,True,False,False,닫는중이탈,False,False,False,0.24723514914512634,False,0.07548794150352478,역전
+150,libero_goal/t9,True,5,6,1.607771098613739,False,False,False,빈손,False,True,False,0.8472585678100586,False,,정순(대조)

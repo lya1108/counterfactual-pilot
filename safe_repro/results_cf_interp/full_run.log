@@ -1,0 +1,63 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+WARNING:robosuite_logs:No private macro file found!
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+WARNING:robosuite_logs:It is recommended to use a private macro file
+[robosuite WARNING] To setup, run: python /home/nuri/miniconda3/envs/fasi/lib/python3.12/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+WARNING:robosuite_logs:To setup, run: python /home/nuri/miniconda3/envs/fasi/lib/python3.12/site-packages/robosuite/scripts/setup_macros.py
+WARNING:root:Vision embedding key might need handling: model.paligemma_with_expert.paligemma.model.vision_tower.vision_model.embeddings.patch_embedding.bias
+WARNING:root:Vision embedding key might need handling: model.paligemma_with_expert.paligemma.model.vision_tower.vision_model.embeddings.patch_embedding.weight
+The PI05 model is a direct port of the OpenPI implementation. 
+This implementation follows the original OpenPI structure for compatibility. 
+Original implementation: https://github.com/Physical-Intelligence/openpi
+Loading model from: /home/nuri/yuna/ckpt/pi05_libero_finetuned
+✓ Loaded state dict from model.safetensors
+All keys loaded successfully!
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Local assets not found. Downloading from HuggingFace Hub...
+Assets already downloaded at /home/nuri/.cache/libero/assets
+[o1] libero_goal/t9 L=46 t_c π=10 s=16 | pi_orig:. 0.0:. 0.1:. 0.2:. 0.3:. 0.4:. 0.5:. 0.6:S 0.7:S 0.8:S 0.9:S 1.0:S | 23s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o19] libero_object/t0 L=47 t_c π=16 s=17 | pi_orig:. 0.0:. 0.1:. 0.2:. 0.3:. 0.4:. 0.5:. 0.6:S 0.7:S 0.8:S 0.9:S 1.0:S | 23s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o30] libero_goal/t9 L=48 t_c π=11 s=18 | pi_orig:. 0.0:. 0.1:. 0.2:. 0.3:. 0.4:. 0.5:. 0.6:. 0.7:S 0.8:S 0.9:S 1.0:S | 21s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o36] libero_object/t2 L=52 t_c π=13 s=22 | pi_orig:. 0.0:. 0.1:. 0.2:. 0.3:. 0.4:. 0.5:. 0.6:. 0.7:. 0.8:S 0.9:S 1.0:S | 24s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o48] libero_10/t6 L=45 t_c π=14 s=15 | pi_orig:. 0.0:. 0.1:. 0.2:. 0.3:. 0.4:. 0.5:. 0.6:. 0.7:S 0.8:S 0.9:S 1.0:S | 23s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o53] libero_object/t4 L=47 t_c π=15 s=17 | pi_orig:. 0.0:. 0.1:. 0.2:. 0.3:S 0.4:S 0.5:S 0.6:S 0.7:S 0.8:S 0.9:. 1.0:S | 23s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o90] libero_object/t9 L=55 t_c π=12 s=25 | pi_orig:. 0.0:. 0.1:. 0.2:. 0.3:. 0.4:. 0.5:. 0.6:. 0.7:. 0.8:. 0.9:. 1.0:S | 23s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o101] libero_object/t4 L=53 t_c π=33 s=23 | pi_orig:. 0.0:. 0.1:. 0.2:S 0.3:. 0.4:. 0.5:. 0.6:. 0.7:. 0.8:. 0.9:S 1.0:S | 26s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o166] libero_goal/t9 L=57 t_c π=57 s=27 | pi_orig:. 0.0:. 0.1:. 0.2:. 0.3:. 0.4:. 0.5:. 0.6:. 0.7:. 0.8:S 0.9:. 1.0:S | 30s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o176] libero_10/t2 L=62 t_c π=10 s=32 | pi_orig:. 0.0:. 0.1:. 0.2:. 0.3:. 0.4:. 0.5:. 0.6:. 0.7:. 0.8:. 0.9:S 1.0:S | 24s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o180] libero_spatial/t9 L=63 t_c π=19 s=33 | pi_orig:. 0.0:. 0.1:. 0.2:. 0.3:. 0.4:. 0.5:. 0.6:. 0.7:. 0.8:. 0.9:S 1.0:S | 30s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o183] libero_goal/t2 L=48 t_c π=48 s=18 | pi_orig:. 0.0:. 0.1:. 0.2:. 0.3:. 0.4:. 0.5:. 0.6:. 0.7:. 0.8:S 0.9:S 1.0:S | 27s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o199] libero_10/t0 L=46 t_c π=19 s=16 | pi_orig:. 0.0:. 0.1:. 0.2:. 0.3:. 0.4:. 0.5:. 0.6:. 0.7:. 0.8:S 0.9:S 1.0:S | 25s
+[o205] libero_10/t0 L=45 t_c π=45 s=15 | pi_orig:. 0.0:. 0.1:S 0.2:. 0.3:. 0.4:. 0.5:S 0.6:S 0.7:S 0.8:S 0.9:S 1.0:S | 30s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o214] libero_object/t0 L=46 t_c π=46 s=16 | pi_orig:. 0.0:. 0.1:. 0.2:. 0.3:. 0.4:. 0.5:. 0.6:. 0.7:S 0.8:S 0.9:S 1.0:S | 29s
+[o228] libero_object/t0 L=46 t_c π=17 s=16 | pi_orig:. 0.0:. 0.1:. 0.2:. 0.3:. 0.4:. 0.5:S 0.6:S 0.7:S 0.8:S 0.9:S 1.0:S | 21s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o235] libero_goal/t2 L=44 t_c π=14 s=14 | pi_orig:. 0.0:. 0.1:. 0.2:. 0.3:. 0.4:. 0.5:. 0.6:. 0.7:. 0.8:S 0.9:S 1.0:S | 22s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o243] libero_10/t2 L=65 t_c π=11 s=35 | pi_orig:. 0.0:. 0.1:. 0.2:. 0.3:. 0.4:. 0.5:. 0.6:. 0.7:. 0.8:. 0.9:. 1.0:S | 23s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o246] libero_object/t9 L=48 t_c π=14 s=18 | pi_orig:. 0.0:. 0.1:. 0.2:. 0.3:. 0.4:. 0.5:. 0.6:. 0.7:. 0.8:. 0.9:S 1.0:S | 21s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o248] libero_10/t2 L=62 t_c π=10 s=32 | pi_orig:. 0.0:. 0.1:. 0.2:. 0.3:. 0.4:. 0.5:. 0.6:. 0.7:. 0.8:. 0.9:S 1.0:S | 23s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o251] libero_goal/t2 L=49 t_c π=20 s=19 | pi_orig:. 0.0:. 0.1:. 0.2:. 0.3:. 0.4:. 0.5:. 0.6:. 0.7:S 0.8:S 0.9:S 1.0:S | 22s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o268] libero_object/t9 L=51 t_c π=11 s=21 | pi_orig:. 0.0:. 0.1:. 0.2:. 0.3:. 0.4:. 0.5:. 0.6:. 0.7:. 0.8:. 0.9:S 1.0:S | 23s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o278] libero_object/t4 L=48 t_c π=48 s=18 | pi_orig:. 0.0:. 0.1:. 0.2:. 0.3:. 0.4:. 0.5:. 0.6:. 0.7:. 0.8:S 0.9:S 1.0:S | 28s
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+[o288] libero_10/t0 L=85 t_c π=55 s=55 | pi_orig:. 0.0:. 0.1:S 0.2:S 0.3:. 0.4:. 0.5:. 0.6:. 0.7:S 0.8:S 0.9:S 1.0:S | 35s
+총 596s

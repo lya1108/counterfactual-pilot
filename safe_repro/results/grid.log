@@ -1,0 +1,1804 @@
+  360 롤아웃, task 20, 특징 1024차원 (agg_hori=First, agg_diff=Mean 고정)
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "indep", "lr": 1e-05, "reg": 0.001, "seed": 0, "early_seen": 0.9141039236479321, "end_seen": 1.0, "early_unseen": 0.30979999999999996, "end_unseen": 0.9866, "sec": 2.092568874359131}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "indep", "lr": 1e-05, "reg": 0.001, "seed": 1, "early_seen": 0.9236479321314952, "end_seen": 1.0, "early_unseen": 0.30920000000000003, "end_unseen": 0.9944999999999999, "sec": 1.3031980991363525}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "indep", "lr": 1e-05, "reg": 0.001, "seed": 2, "early_seen": 0.9159090909090909, "end_seen": 1.0, "early_unseen": 0.311, "end_unseen": 0.9861, "sec": 1.3134918212890625}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "indep", "lr": 1e-05, "reg": 0.01, "seed": 0, "early_seen": 0.9141039236479321, "end_seen": 1.0, "early_unseen": 0.30979999999999996, "end_unseen": 0.9862, "sec": 1.357208251953125}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "indep", "lr": 1e-05, "reg": 0.01, "seed": 1, "early_seen": 0.9236479321314952, "end_seen": 1.0, "early_unseen": 0.309, "end_unseen": 0.9944, "sec": 1.3525590896606445}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "indep", "lr": 1e-05, "reg": 0.01, "seed": 2, "early_seen": 0.9159090909090909, "end_seen": 1.0, "early_unseen": 0.31089999999999995, "end_unseen": 0.9862000000000001, "sec": 1.3387739658355713}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "indep", "lr": 1e-05, "reg": 0.1, "seed": 0, "early_seen": 0.9130434782608696, "end_seen": 1.0, "early_unseen": 0.30970000000000003, "end_unseen": 0.9834, "sec": 1.3289453983306885}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "indep", "lr": 1e-05, "reg": 0.1, "seed": 1, "early_seen": 0.9215270413573701, "end_seen": 0.9989395546129375, "early_unseen": 0.30920000000000003, "end_unseen": 0.9929999999999999, "sec": 1.2330286502838135}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "indep", "lr": 1e-05, "reg": 0.1, "seed": 2, "early_seen": 0.9170454545454546, "end_seen": 1.0, "early_unseen": 0.3103, "end_unseen": 0.9864, "sec": 1.3269214630126953}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "indep", "lr": 3e-05, "reg": 0.001, "seed": 0, "early_seen": 0.9151643690349948, "end_seen": 1.0, "early_unseen": 0.2972, "end_unseen": 0.9835, "sec": 1.3307311534881592}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "indep", "lr": 3e-05, "reg": 0.001, "seed": 1, "early_seen": 0.9321314952279958, "end_seen": 1.0, "early_unseen": 0.2696, "end_unseen": 0.9794, "sec": 1.2507524490356445}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "indep", "lr": 3e-05, "reg": 0.001, "seed": 2, "early_seen": 0.9238636363636363, "end_seen": 0.9965909090909091, "early_unseen": 0.2905, "end_unseen": 0.974, "sec": 1.292694091796875}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "indep", "lr": 3e-05, "reg": 0.01, "seed": 0, "early_seen": 0.9151643690349948, "end_seen": 1.0, "early_unseen": 0.2949, "end_unseen": 0.9857, "sec": 1.294858455657959}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "indep", "lr": 3e-05, "reg": 0.01, "seed": 1, "early_seen": 0.9310710498409331, "end_seen": 1.0, "early_unseen": 0.26890000000000003, "end_unseen": 0.982, "sec": 1.2689886093139648}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "indep", "lr": 3e-05, "reg": 0.01, "seed": 2, "early_seen": 0.9238636363636363, "end_seen": 0.9965909090909091, "early_unseen": 0.2908, "end_unseen": 0.9763999999999999, "sec": 1.28452467918396}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "indep", "lr": 3e-05, "reg": 0.1, "seed": 0, "early_seen": 0.9162248144220572, "end_seen": 1.0, "early_unseen": 0.3045, "end_unseen": 0.9911, "sec": 1.313199520111084}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "indep", "lr": 3e-05, "reg": 0.1, "seed": 1, "early_seen": 0.9247083775185577, "end_seen": 1.0, "early_unseen": 0.28200000000000003, "end_unseen": 0.9912000000000001, "sec": 1.3296537399291992}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "indep", "lr": 3e-05, "reg": 0.1, "seed": 2, "early_seen": 0.9204545454545454, "end_seen": 1.0, "early_unseen": 0.298, "end_unseen": 0.9868, "sec": 1.3104336261749268}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "indep", "lr": 0.0001, "reg": 0.001, "seed": 0, "early_seen": 0.9321314952279958, "end_seen": 0.9925768822905621, "early_unseen": 0.30600000000000005, "end_unseen": 0.9280999999999999, "sec": 1.3150687217712402}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "indep", "lr": 0.0001, "reg": 0.001, "seed": 1, "early_seen": 0.9300106044538705, "end_seen": 0.9904559915164369, "early_unseen": 0.2865, "end_unseen": 0.9437, "sec": 1.3120863437652588}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "indep", "lr": 0.0001, "reg": 0.001, "seed": 2, "early_seen": 0.9170454545454545, "end_seen": 0.9806818181818182, "early_unseen": 0.30590000000000006, "end_unseen": 0.8972, "sec": 1.2861924171447754}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "indep", "lr": 0.0001, "reg": 0.01, "seed": 0, "early_seen": 0.9353128313891834, "end_seen": 0.9957582184517497, "early_unseen": 0.2948, "end_unseen": 0.9396, "sec": 1.3032817840576172}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "indep", "lr": 0.0001, "reg": 0.01, "seed": 1, "early_seen": 0.9310710498409331, "end_seen": 0.9904559915164369, "early_unseen": 0.28559999999999997, "end_unseen": 0.9536, "sec": 1.2612745761871338}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "indep", "lr": 0.0001, "reg": 0.01, "seed": 2, "early_seen": 0.9204545454545454, "end_seen": 0.9829545454545455, "early_unseen": 0.28579999999999994, "end_unseen": 0.9086000000000001, "sec": 1.2360022068023682}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "indep", "lr": 0.0001, "reg": 0.1, "seed": 0, "early_seen": 0.9215270413573701, "end_seen": 1.0, "early_unseen": 0.29760000000000003, "end_unseen": 0.9781, "sec": 1.2616302967071533}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "indep", "lr": 0.0001, "reg": 0.1, "seed": 1, "early_seen": 0.9374337221633087, "end_seen": 0.9978791092258749, "early_unseen": 0.2767, "end_unseen": 0.9735, "sec": 1.2766196727752686}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "indep", "lr": 0.0001, "reg": 0.1, "seed": 2, "early_seen": 0.9238636363636363, "end_seen": 0.9875, "early_unseen": 0.2891, "end_unseen": 0.9374, "sec": 1.2642991542816162}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "indep", "lr": 0.0003, "reg": 0.001, "seed": 0, "early_seen": 0.9162248144220573, "end_seen": 0.9904559915164369, "early_unseen": 0.3285, "end_unseen": 0.9346, "sec": 1.1910121440887451}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "indep", "lr": 0.0003, "reg": 0.001, "seed": 1, "early_seen": 0.9310710498409331, "end_seen": 0.9904559915164368, "early_unseen": 0.2756, "end_unseen": 0.9398, "sec": 1.2138147354125977}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "indep", "lr": 0.0003, "reg": 0.001, "seed": 2, "early_seen": 0.9181818181818181, "end_seen": 0.9795454545454546, "early_unseen": 0.2912, "end_unseen": 0.8964000000000001, "sec": 1.228057861328125}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "indep", "lr": 0.0003, "reg": 0.01, "seed": 0, "early_seen": 0.9215270413573702, "end_seen": 0.9915164369034996, "early_unseen": 0.32200000000000006, "end_unseen": 0.9448000000000001, "sec": 1.280177354812622}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "indep", "lr": 0.0003, "reg": 0.01, "seed": 1, "early_seen": 0.928950159066808, "end_seen": 0.9904559915164369, "early_unseen": 0.2796, "end_unseen": 0.9499, "sec": 1.3113412857055664}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "indep", "lr": 0.0003, "reg": 0.01, "seed": 2, "early_seen": 0.9170454545454546, "end_seen": 0.9795454545454546, "early_unseen": 0.27020000000000005, "end_unseen": 0.9014, "sec": 1.3053998947143555}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "indep", "lr": 0.0003, "reg": 0.1, "seed": 0, "early_seen": 0.9289501590668081, "end_seen": 0.9957582184517497, "early_unseen": 0.2964, "end_unseen": 0.9490000000000001, "sec": 1.3018362522125244}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "indep", "lr": 0.0003, "reg": 0.1, "seed": 1, "early_seen": 0.9331919406150583, "end_seen": 0.9915164369034994, "early_unseen": 0.2782, "end_unseen": 0.9454999999999999, "sec": 1.3079640865325928}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "indep", "lr": 0.0003, "reg": 0.1, "seed": 2, "early_seen": 0.9272727272727272, "end_seen": 0.9840909090909091, "early_unseen": 0.27859999999999996, "end_unseen": 0.9194000000000001, "sec": 1.3024373054504395}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "indep", "lr": 0.001, "reg": 0.001, "seed": 0, "early_seen": 0.9215270413573701, "end_seen": 0.9904559915164369, "early_unseen": 0.334, "end_unseen": 0.9405, "sec": 1.3090205192565918}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "indep", "lr": 0.001, "reg": 0.001, "seed": 1, "early_seen": 0.9289501590668081, "end_seen": 0.992576882290562, "early_unseen": 0.2728, "end_unseen": 0.9384999999999999, "sec": 1.2966711521148682}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "indep", "lr": 0.001, "reg": 0.001, "seed": 2, "early_seen": 0.921590909090909, "end_seen": 0.9829545454545454, "early_unseen": 0.2858, "end_unseen": 0.905, "sec": 1.3109099864959717}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "indep", "lr": 0.001, "reg": 0.01, "seed": 0, "early_seen": 0.9268292682926829, "end_seen": 0.9915164369034994, "early_unseen": 0.31620000000000004, "end_unseen": 0.9353, "sec": 1.320085048675537}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "indep", "lr": 0.001, "reg": 0.01, "seed": 1, "early_seen": 0.9321314952279958, "end_seen": 0.9915164369034994, "early_unseen": 0.2683, "end_unseen": 0.9399, "sec": 1.3307538032531738}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "indep", "lr": 0.001, "reg": 0.01, "seed": 2, "early_seen": 0.9227272727272727, "end_seen": 0.9818181818181818, "early_unseen": 0.2809, "end_unseen": 0.8909, "sec": 1.3200857639312744}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "indep", "lr": 0.001, "reg": 0.1, "seed": 0, "early_seen": 0.9289501590668081, "end_seen": 0.9957582184517497, "early_unseen": 0.2927, "end_unseen": 0.9485999999999999, "sec": 1.3284339904785156}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "indep", "lr": 0.001, "reg": 0.1, "seed": 1, "early_seen": 0.9342523860021209, "end_seen": 0.9904559915164369, "early_unseen": 0.2775, "end_unseen": 0.9459, "sec": 1.299208641052246}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "indep", "lr": 0.001, "reg": 0.1, "seed": 2, "early_seen": 0.921590909090909, "end_seen": 0.9840909090909091, "early_unseen": 0.2772, "end_unseen": 0.9156000000000001, "sec": 1.313514232635498}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "lstm", "lr": 1e-05, "reg": 0.001, "seed": 0, "early_seen": 0.8176033934252386, "end_seen": 0.8409331919406151, "early_unseen": 0.484, "end_unseen": 0.8889, "sec": 2.784167528152466}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "lstm", "lr": 1e-05, "reg": 0.001, "seed": 1, "early_seen": 0.8653234358430542, "end_seen": 0.9024390243902439, "early_unseen": 0.4871, "end_unseen": 0.8686, "sec": 2.5613343715667725}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "lstm", "lr": 1e-05, "reg": 0.001, "seed": 2, "early_seen": 0.8568181818181817, "end_seen": 0.875, "early_unseen": 0.4855999999999999, "end_unseen": 0.6975, "sec": 2.6284046173095703}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "lstm", "lr": 1e-05, "reg": 0.01, "seed": 0, "early_seen": 0.9109225874867444, "end_seen": 0.968186638388123, "early_unseen": 0.5752999999999999, "end_unseen": 0.9187000000000001, "sec": 2.519096612930298}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "lstm", "lr": 1e-05, "reg": 0.01, "seed": 1, "early_seen": 0.8971367974549311, "end_seen": 0.9639448568398727, "early_unseen": 0.5252, "end_unseen": 0.9074, "sec": 2.5608150959014893}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "lstm", "lr": 1e-05, "reg": 0.01, "seed": 2, "early_seen": 0.9272727272727272, "end_seen": 0.9806818181818182, "early_unseen": 0.5057999999999999, "end_unseen": 0.8603999999999998, "sec": 2.5428545475006104}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "lstm", "lr": 1e-05, "reg": 0.1, "seed": 0, "early_seen": 0.8016967126193001, "end_seen": 0.8610816542948039, "early_unseen": 0.6445000000000001, "end_unseen": 0.8281, "sec": 2.5020198822021484}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "lstm", "lr": 1e-05, "reg": 0.1, "seed": 1, "early_seen": 0.865323435843054, "end_seen": 0.9247083775185578, "early_unseen": 0.5026999999999999, "end_unseen": 0.7646, "sec": 2.5472984313964844}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "lstm", "lr": 1e-05, "reg": 0.1, "seed": 2, "early_seen": 0.9170454545454545, "end_seen": 0.9590909090909091, "early_unseen": 0.566, "end_unseen": 0.7404000000000001, "sec": 2.529317617416382}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "lstm", "lr": 3e-05, "reg": 0.001, "seed": 0, "early_seen": 0.8059384941675504, "end_seen": 0.8271474019088016, "early_unseen": 0.4904, "end_unseen": 0.8208000000000001, "sec": 2.478572130203247}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "lstm", "lr": 3e-05, "reg": 0.001, "seed": 1, "early_seen": 0.8080593849416755, "end_seen": 0.8494167550371156, "early_unseen": 0.5201, "end_unseen": 0.839, "sec": 2.587726354598999}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "lstm", "lr": 3e-05, "reg": 0.001, "seed": 2, "early_seen": 0.7931818181818181, "end_seen": 0.8045454545454547, "early_unseen": 0.4694, "end_unseen": 0.74515, "sec": 2.6222052574157715}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "lstm", "lr": 3e-05, "reg": 0.01, "seed": 0, "early_seen": 0.8388123011664899, "end_seen": 0.8695652173913044, "early_unseen": 0.5127999999999999, "end_unseen": 0.8155000000000001, "sec": 2.5577244758605957}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "lstm", "lr": 3e-05, "reg": 0.01, "seed": 1, "early_seen": 0.8271474019088016, "end_seen": 0.8441145281018028, "early_unseen": 0.5122, "end_unseen": 0.842, "sec": 2.506002426147461}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "lstm", "lr": 3e-05, "reg": 0.01, "seed": 2, "early_seen": 0.8568181818181818, "end_seen": 0.8636363636363636, "early_unseen": 0.5059, "end_unseen": 0.6910999999999999, "sec": 2.4928200244903564}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "lstm", "lr": 3e-05, "reg": 0.1, "seed": 0, "early_seen": 0.8653234358430542, "end_seen": 0.9225874867444327, "early_unseen": 0.6415, "end_unseen": 0.8638, "sec": 2.5076372623443604}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "lstm", "lr": 3e-05, "reg": 0.1, "seed": 1, "early_seen": 0.9013785790031813, "end_seen": 0.9480381760339343, "early_unseen": 0.5589, "end_unseen": 0.8383, "sec": 2.574922800064087}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "lstm", "lr": 3e-05, "reg": 0.1, "seed": 2, "early_seen": 0.9272727272727272, "end_seen": 0.9545454545454545, "early_unseen": 0.5667, "end_unseen": 0.8032999999999999, "sec": 2.535501718521118}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "lstm", "lr": 0.0001, "reg": 0.001, "seed": 0, "early_seen": 0.8016967126193001, "end_seen": 0.8356309650053021, "early_unseen": 0.5347500000000001, "end_unseen": 0.74185, "sec": 2.519788980484009}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "lstm", "lr": 0.0001, "reg": 0.001, "seed": 1, "early_seen": 0.7720042417815481, "end_seen": 0.8080593849416755, "early_unseen": 0.5071499999999999, "end_unseen": 0.7420500000000001, "sec": 2.4747586250305176}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "lstm", "lr": 0.0001, "reg": 0.001, "seed": 2, "early_seen": 0.7960227272727273, "end_seen": 0.8085227272727272, "early_unseen": 0.49905, "end_unseen": 0.673, "sec": 2.4768753051757812}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "lstm", "lr": 0.0001, "reg": 0.01, "seed": 0, "early_seen": 0.8621420996818663, "end_seen": 0.8780487804878048, "early_unseen": 0.5387, "end_unseen": 0.7863, "sec": 2.5352399349212646}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "lstm", "lr": 0.0001, "reg": 0.01, "seed": 1, "early_seen": 0.8366914103923647, "end_seen": 0.8515376458112407, "early_unseen": 0.5256, "end_unseen": 0.7821999999999999, "sec": 2.502021074295044}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "lstm", "lr": 0.0001, "reg": 0.01, "seed": 2, "early_seen": 0.8352272727272726, "end_seen": 0.8386363636363636, "early_unseen": 0.5233, "end_unseen": 0.6657, "sec": 2.4944443702697754}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "lstm", "lr": 0.0001, "reg": 0.1, "seed": 0, "early_seen": 0.8207847295864263, "end_seen": 0.8854718981972429, "early_unseen": 0.5057, "end_unseen": 0.7984000000000001, "sec": 2.4822206497192383}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "lstm", "lr": 0.0001, "reg": 0.1, "seed": 1, "early_seen": 0.8642629904559915, "end_seen": 0.9363732767762462, "early_unseen": 0.5046, "end_unseen": 0.8774000000000001, "sec": 2.466066837310791}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "lstm", "lr": 0.0001, "reg": 0.1, "seed": 2, "early_seen": 0.853409090909091, "end_seen": 0.8863636363636364, "early_unseen": 0.5336000000000001, "end_unseen": 0.6854, "sec": 2.461033582687378}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "lstm", "lr": 0.0003, "reg": 0.001, "seed": 0, "early_seen": 0.7969247083775185, "end_seen": 0.8329798515376459, "early_unseen": 0.5533, "end_unseen": 0.6827, "sec": 2.4663312435150146}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "lstm", "lr": 0.0003, "reg": 0.001, "seed": 1, "early_seen": 0.8297985153764581, "end_seen": 0.8425238600212089, "early_unseen": 0.5004, "end_unseen": 0.6956500000000001, "sec": 2.4631166458129883}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "lstm", "lr": 0.0003, "reg": 0.001, "seed": 2, "early_seen": 0.8130681818181819, "end_seen": 0.8267045454545454, "early_unseen": 0.5190000000000001, "end_unseen": 0.6469500000000001, "sec": 2.5173163414001465}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "lstm", "lr": 0.0003, "reg": 0.01, "seed": 0, "early_seen": 0.8504772004241782, "end_seen": 0.8960763520678684, "early_unseen": 0.5327, "end_unseen": 0.7576, "sec": 2.5801193714141846}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "lstm", "lr": 0.0003, "reg": 0.01, "seed": 1, "early_seen": 0.8101802757158006, "end_seen": 0.8176033934252386, "early_unseen": 0.5296, "end_unseen": 0.7437, "sec": 2.520533800125122}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "lstm", "lr": 0.0003, "reg": 0.01, "seed": 2, "early_seen": 0.8272727272727272, "end_seen": 0.8352272727272727, "early_unseen": 0.5352, "end_unseen": 0.6857, "sec": 2.5471296310424805}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "lstm", "lr": 0.0003, "reg": 0.1, "seed": 0, "early_seen": 0.855779427359491, "end_seen": 0.8812301166489926, "early_unseen": 0.4829, "end_unseen": 0.8054999999999999, "sec": 2.4699325561523438}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "lstm", "lr": 0.0003, "reg": 0.1, "seed": 1, "early_seen": 0.8769883351007424, "end_seen": 0.9215270413573702, "early_unseen": 0.5135000000000001, "end_unseen": 0.9115000000000001, "sec": 2.7297143936157227}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "lstm", "lr": 0.0003, "reg": 0.1, "seed": 2, "early_seen": 0.8431818181818181, "end_seen": 0.8511363636363636, "early_unseen": 0.5155, "end_unseen": 0.6994, "sec": 2.6092958450317383}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "lstm", "lr": 0.001, "reg": 0.001, "seed": 0, "early_seen": 0.8197242841993637, "end_seen": 0.8504772004241783, "early_unseen": 0.5651499999999999, "end_unseen": 0.70085, "sec": 2.5828564167022705}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "lstm", "lr": 0.001, "reg": 0.001, "seed": 1, "early_seen": 0.8229056203605515, "end_seen": 0.8207847295864262, "early_unseen": 0.48074999999999996, "end_unseen": 0.6740999999999999, "sec": 2.4784553050994873}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "lstm", "lr": 0.001, "reg": 0.001, "seed": 2, "early_seen": 0.8017045454545455, "end_seen": 0.8039772727272727, "early_unseen": 0.5357000000000001, "end_unseen": 0.6299999999999999, "sec": 2.4822745323181152}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "lstm", "lr": 0.001, "reg": 0.01, "seed": 0, "early_seen": 0.8515376458112407, "end_seen": 0.8950159066808059, "early_unseen": 0.52115, "end_unseen": 0.7493000000000001, "sec": 2.5170578956604004}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "lstm", "lr": 0.001, "reg": 0.01, "seed": 1, "early_seen": 0.8112407211028633, "end_seen": 0.8154825026511135, "early_unseen": 0.5363, "end_unseen": 0.7353500000000001, "sec": 2.5310873985290527}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "lstm", "lr": 0.001, "reg": 0.01, "seed": 2, "early_seen": 0.8443181818181819, "end_seen": 0.8488636363636364, "early_unseen": 0.5339999999999999, "end_unseen": 0.6955, "sec": 2.5900778770446777}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "lstm", "lr": 0.001, "reg": 0.1, "seed": 0, "early_seen": 0.8441145281018028, "end_seen": 0.8716861081654295, "early_unseen": 0.4661, "end_unseen": 0.8298, "sec": 2.4597606658935547}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "lstm", "lr": 0.001, "reg": 0.1, "seed": 1, "early_seen": 0.8356309650053022, "end_seen": 0.8589607635206787, "early_unseen": 0.46565, "end_unseen": 0.8200000000000001, "sec": 2.4579648971557617}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First", "model": "lstm", "lr": 0.001, "reg": 0.1, "seed": 2, "early_seen": 0.8386363636363636, "end_seen": 0.8613636363636363, "early_unseen": 0.48939999999999995, "end_unseen": 0.6979, "sec": 2.542181968688965}
+  360 롤아웃, task 20, 특징 1024차원 (agg_hori=Last, agg_diff=Mean 고정)
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "indep", "lr": 1e-05, "reg": 0.001, "seed": 0, "early_seen": 0.9162248144220573, "end_seen": 1.0, "early_unseen": 0.2724, "end_unseen": 0.935, "sec": 1.223879098892212}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "indep", "lr": 1e-05, "reg": 0.001, "seed": 1, "early_seen": 0.9278897136797455, "end_seen": 1.0, "early_unseen": 0.27199999999999996, "end_unseen": 0.9618, "sec": 1.2994444370269775}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "indep", "lr": 1e-05, "reg": 0.001, "seed": 2, "early_seen": 0.9079545454545455, "end_seen": 0.9965909090909091, "early_unseen": 0.2734, "end_unseen": 0.9440999999999999, "sec": 1.2705020904541016}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "indep", "lr": 1e-05, "reg": 0.01, "seed": 0, "early_seen": 0.9162248144220573, "end_seen": 1.0, "early_unseen": 0.2732, "end_unseen": 0.9348, "sec": 1.2162432670593262}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "indep", "lr": 1e-05, "reg": 0.01, "seed": 1, "early_seen": 0.9278897136797455, "end_seen": 1.0, "early_unseen": 0.2735, "end_unseen": 0.9607, "sec": 1.2943706512451172}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "indep", "lr": 1e-05, "reg": 0.01, "seed": 2, "early_seen": 0.9056818181818181, "end_seen": 0.9977272727272728, "early_unseen": 0.2741, "end_unseen": 0.9449000000000001, "sec": 1.2926840782165527}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "indep", "lr": 1e-05, "reg": 0.1, "seed": 0, "early_seen": 0.9162248144220573, "end_seen": 1.0, "early_unseen": 0.2808, "end_unseen": 0.9339999999999999, "sec": 1.292771577835083}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "indep", "lr": 1e-05, "reg": 0.1, "seed": 1, "early_seen": 0.9278897136797455, "end_seen": 1.0, "early_unseen": 0.28049999999999997, "end_unseen": 0.9554, "sec": 1.2957546710968018}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "indep", "lr": 1e-05, "reg": 0.1, "seed": 2, "early_seen": 0.9045454545454545, "end_seen": 0.9988636363636363, "early_unseen": 0.2707, "end_unseen": 0.9452, "sec": 1.2998309135437012}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "indep", "lr": 3e-05, "reg": 0.001, "seed": 0, "early_seen": 0.9257688229056202, "end_seen": 1.0, "early_unseen": 0.25110000000000005, "end_unseen": 0.9537, "sec": 1.296355962753296}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "indep", "lr": 3e-05, "reg": 0.001, "seed": 1, "early_seen": 0.9406150583244963, "end_seen": 0.9936373276776246, "early_unseen": 0.26649999999999996, "end_unseen": 0.9552, "sec": 1.291818380355835}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "indep", "lr": 3e-05, "reg": 0.001, "seed": 2, "early_seen": 0.9113636363636363, "end_seen": 0.9806818181818182, "early_unseen": 0.2453, "end_unseen": 0.8632, "sec": 1.279088020324707}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "indep", "lr": 3e-05, "reg": 0.01, "seed": 0, "early_seen": 0.9247083775185578, "end_seen": 1.0, "early_unseen": 0.24930000000000002, "end_unseen": 0.9562, "sec": 1.2968330383300781}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "indep", "lr": 3e-05, "reg": 0.01, "seed": 1, "early_seen": 0.9406150583244962, "end_seen": 0.9936373276776246, "early_unseen": 0.2652, "end_unseen": 0.9590000000000001, "sec": 1.3017010688781738}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "indep", "lr": 3e-05, "reg": 0.01, "seed": 2, "early_seen": 0.9147727272727273, "end_seen": 0.9829545454545454, "early_unseen": 0.2508, "end_unseen": 0.9015000000000001, "sec": 1.2954957485198975}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "indep", "lr": 3e-05, "reg": 0.1, "seed": 0, "early_seen": 0.9109225874867445, "end_seen": 1.0, "early_unseen": 0.2565, "end_unseen": 0.9588000000000001, "sec": 1.2639610767364502}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "indep", "lr": 3e-05, "reg": 0.1, "seed": 1, "early_seen": 0.9289501590668081, "end_seen": 0.9989395546129375, "early_unseen": 0.26489999999999997, "end_unseen": 0.9689, "sec": 1.3013331890106201}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "indep", "lr": 3e-05, "reg": 0.1, "seed": 2, "early_seen": 0.9090909090909091, "end_seen": 0.9920454545454547, "early_unseen": 0.27380000000000004, "end_unseen": 0.9441999999999999, "sec": 1.1981878280639648}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "indep", "lr": 0.0001, "reg": 0.001, "seed": 0, "early_seen": 0.9480381760339343, "end_seen": 0.9957582184517498, "early_unseen": 0.29679999999999995, "end_unseen": 0.8848, "sec": 1.199488878250122}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "indep", "lr": 0.0001, "reg": 0.001, "seed": 1, "early_seen": 0.9236479321314953, "end_seen": 0.977730646871686, "early_unseen": 0.277, "end_unseen": 0.8512000000000001, "sec": 1.226184368133545}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "indep", "lr": 0.0001, "reg": 0.001, "seed": 2, "early_seen": 0.9193181818181819, "end_seen": 0.9704545454545455, "early_unseen": 0.27430000000000004, "end_unseen": 0.7565000000000001, "sec": 1.2921743392944336}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "indep", "lr": 0.0001, "reg": 0.01, "seed": 0, "early_seen": 0.9416755037115588, "end_seen": 0.9957582184517498, "early_unseen": 0.3009, "end_unseen": 0.9069, "sec": 1.273860216140747}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "indep", "lr": 0.0001, "reg": 0.01, "seed": 1, "early_seen": 0.9321314952279958, "end_seen": 0.9819724284199363, "early_unseen": 0.2914, "end_unseen": 0.88, "sec": 1.2325024604797363}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "indep", "lr": 0.0001, "reg": 0.01, "seed": 2, "early_seen": 0.915909090909091, "end_seen": 0.9704545454545455, "early_unseen": 0.24050000000000002, "end_unseen": 0.7684999999999998, "sec": 1.2943792343139648}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "indep", "lr": 0.0001, "reg": 0.1, "seed": 0, "early_seen": 0.9278897136797455, "end_seen": 0.9968186638388122, "early_unseen": 0.2769, "end_unseen": 0.9336, "sec": 1.3130643367767334}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "indep", "lr": 0.0001, "reg": 0.1, "seed": 1, "early_seen": 0.9448568398727466, "end_seen": 0.9893955461293744, "early_unseen": 0.2923, "end_unseen": 0.9506, "sec": 1.3114192485809326}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "indep", "lr": 0.0001, "reg": 0.1, "seed": 2, "early_seen": 0.9193181818181819, "end_seen": 0.9795454545454546, "early_unseen": 0.24380000000000002, "end_unseen": 0.7985000000000001, "sec": 1.3274178504943848}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "indep", "lr": 0.0003, "reg": 0.001, "seed": 0, "early_seen": 0.9257688229056205, "end_seen": 0.9915164369034996, "early_unseen": 0.30279999999999996, "end_unseen": 0.9238, "sec": 1.2898468971252441}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "indep", "lr": 0.0003, "reg": 0.001, "seed": 1, "early_seen": 0.9172852598091198, "end_seen": 0.9787910922587486, "early_unseen": 0.28719999999999996, "end_unseen": 0.8669, "sec": 1.2367982864379883}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "indep", "lr": 0.0003, "reg": 0.001, "seed": 2, "early_seen": 0.9159090909090909, "end_seen": 0.9681818181818181, "early_unseen": 0.2552, "end_unseen": 0.7704000000000001, "sec": 1.3302021026611328}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "indep", "lr": 0.0003, "reg": 0.01, "seed": 0, "early_seen": 0.9204665959703076, "end_seen": 0.9915164369034996, "early_unseen": 0.2946, "end_unseen": 0.939, "sec": 1.240609884262085}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "indep", "lr": 0.0003, "reg": 0.01, "seed": 1, "early_seen": 0.9204665959703076, "end_seen": 0.9819724284199364, "early_unseen": 0.29109999999999997, "end_unseen": 0.8913, "sec": 1.2993948459625244}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "indep", "lr": 0.0003, "reg": 0.01, "seed": 2, "early_seen": 0.9136363636363637, "end_seen": 0.9693181818181817, "early_unseen": 0.2372, "end_unseen": 0.7814000000000001, "sec": 1.206451654434204}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "indep", "lr": 0.0003, "reg": 0.1, "seed": 0, "early_seen": 0.9427359490986214, "end_seen": 0.9946977730646871, "early_unseen": 0.2933, "end_unseen": 0.9177000000000001, "sec": 1.2091434001922607}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "indep", "lr": 0.0003, "reg": 0.1, "seed": 1, "early_seen": 0.9331919406150583, "end_seen": 0.9862142099681865, "early_unseen": 0.301, "end_unseen": 0.9065000000000001, "sec": 1.2155683040618896}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "indep", "lr": 0.0003, "reg": 0.1, "seed": 2, "early_seen": 0.9170454545454545, "end_seen": 0.9727272727272727, "early_unseen": 0.2358, "end_unseen": 0.7768999999999999, "sec": 1.2670238018035889}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "indep", "lr": 0.001, "reg": 0.001, "seed": 0, "early_seen": 0.9172852598091198, "end_seen": 0.9904559915164369, "early_unseen": 0.3062, "end_unseen": 0.9387, "sec": 1.2886619567871094}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "indep", "lr": 0.001, "reg": 0.001, "seed": 1, "early_seen": 0.9098621420996819, "end_seen": 0.9819724284199364, "early_unseen": 0.2922, "end_unseen": 0.8989, "sec": 1.2133407592773438}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "indep", "lr": 0.001, "reg": 0.001, "seed": 2, "early_seen": 0.9181818181818183, "end_seen": 0.9715909090909091, "early_unseen": 0.23800000000000002, "end_unseen": 0.789, "sec": 1.2932958602905273}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "indep", "lr": 0.001, "reg": 0.01, "seed": 0, "early_seen": 0.9204665959703076, "end_seen": 0.9915164369034996, "early_unseen": 0.2974, "end_unseen": 0.9490000000000001, "sec": 1.302309274673462}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "indep", "lr": 0.001, "reg": 0.01, "seed": 1, "early_seen": 0.9141039236479321, "end_seen": 0.9809119830328739, "early_unseen": 0.2859, "end_unseen": 0.9003, "sec": 1.2774176597595215}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "indep", "lr": 0.001, "reg": 0.01, "seed": 2, "early_seen": 0.9102272727272728, "end_seen": 0.9693181818181817, "early_unseen": 0.22769999999999999, "end_unseen": 0.7778, "sec": 1.2922320365905762}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "indep", "lr": 0.001, "reg": 0.1, "seed": 0, "early_seen": 0.9300106044538706, "end_seen": 0.9957582184517498, "early_unseen": 0.27530000000000004, "end_unseen": 0.9313, "sec": 1.218958854675293}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "indep", "lr": 0.001, "reg": 0.1, "seed": 1, "early_seen": 0.9300106044538706, "end_seen": 0.985153764581124, "early_unseen": 0.3051, "end_unseen": 0.8986000000000001, "sec": 1.3310084342956543}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "indep", "lr": 0.001, "reg": 0.1, "seed": 2, "early_seen": 0.9102272727272727, "end_seen": 0.9761363636363636, "early_unseen": 0.2328, "end_unseen": 0.7846, "sec": 1.3146519660949707}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "lstm", "lr": 1e-05, "reg": 0.001, "seed": 0, "early_seen": 0.8409331919406151, "end_seen": 0.8472958642629904, "early_unseen": 0.4899, "end_unseen": 0.7441, "sec": 2.681777000427246}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "lstm", "lr": 1e-05, "reg": 0.001, "seed": 1, "early_seen": 0.8844114528101802, "end_seen": 0.8759278897136797, "early_unseen": 0.45230000000000004, "end_unseen": 0.7415, "sec": 2.6371304988861084}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "lstm", "lr": 1e-05, "reg": 0.001, "seed": 2, "early_seen": 0.8715909090909091, "end_seen": 0.8500000000000001, "early_unseen": 0.42380000000000007, "end_unseen": 0.5668000000000001, "sec": 2.580784797668457}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "lstm", "lr": 1e-05, "reg": 0.01, "seed": 0, "early_seen": 0.8865323435843053, "end_seen": 0.9512195121951219, "early_unseen": 0.4311, "end_unseen": 0.6466000000000001, "sec": 2.553415060043335}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "lstm", "lr": 1e-05, "reg": 0.01, "seed": 1, "early_seen": 0.8897136797454931, "end_seen": 0.9554612937433722, "early_unseen": 0.3742, "end_unseen": 0.6822999999999999, "sec": 2.5578606128692627}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "lstm", "lr": 1e-05, "reg": 0.01, "seed": 2, "early_seen": 0.8863636363636362, "end_seen": 0.9511363636363637, "early_unseen": 0.30050000000000004, "end_unseen": 0.5975999999999999, "sec": 2.5678536891937256}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "lstm", "lr": 1e-05, "reg": 0.1, "seed": 0, "early_seen": 0.7762460233297985, "end_seen": 0.7995758218451751, "early_unseen": 0.44450000000000006, "end_unseen": 0.5111, "sec": 2.6267106533050537}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "lstm", "lr": 1e-05, "reg": 0.1, "seed": 1, "early_seen": 0.8048780487804879, "end_seen": 0.8218451749734889, "early_unseen": 0.34140000000000004, "end_unseen": 0.5349, "sec": 2.5285685062408447}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "lstm", "lr": 1e-05, "reg": 0.1, "seed": 2, "early_seen": 0.8397727272727272, "end_seen": 0.8886363636363637, "early_unseen": 0.2879999999999999, "end_unseen": 0.5144, "sec": 2.642651319503784}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "lstm", "lr": 3e-05, "reg": 0.001, "seed": 0, "early_seen": 0.8250265111346765, "end_seen": 0.8377518557794273, "early_unseen": 0.5649, "end_unseen": 0.7738, "sec": 2.4923651218414307}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "lstm", "lr": 3e-05, "reg": 0.001, "seed": 1, "early_seen": 0.8663838812301166, "end_seen": 0.8642629904559915, "early_unseen": 0.4626, "end_unseen": 0.5924999999999999, "sec": 2.5502219200134277}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "lstm", "lr": 3e-05, "reg": 0.001, "seed": 2, "early_seen": 0.8306818181818181, "end_seen": 0.8102272727272728, "early_unseen": 0.45280000000000004, "end_unseen": 0.5509999999999999, "sec": 2.488635540008545}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "lstm", "lr": 3e-05, "reg": 0.01, "seed": 0, "early_seen": 0.8006362672322376, "end_seen": 0.8069989395546129, "early_unseen": 0.5693, "end_unseen": 0.7277000000000001, "sec": 2.5473570823669434}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "lstm", "lr": 3e-05, "reg": 0.01, "seed": 1, "early_seen": 0.8812301166489926, "end_seen": 0.8621420996818664, "early_unseen": 0.4303, "end_unseen": 0.6144, "sec": 2.531771183013916}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "lstm", "lr": 3e-05, "reg": 0.01, "seed": 2, "early_seen": 0.8477272727272727, "end_seen": 0.8352272727272726, "early_unseen": 0.4199, "end_unseen": 0.5431, "sec": 2.545790433883667}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "lstm", "lr": 3e-05, "reg": 0.1, "seed": 0, "early_seen": 0.8525980911983033, "end_seen": 0.9024390243902438, "early_unseen": 0.44830000000000003, "end_unseen": 0.5560999999999999, "sec": 2.5155231952667236}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "lstm", "lr": 3e-05, "reg": 0.1, "seed": 1, "early_seen": 0.8716861081654295, "end_seen": 0.9088016967126193, "early_unseen": 0.43560000000000004, "end_unseen": 0.6058000000000001, "sec": 2.5206573009490967}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "lstm", "lr": 3e-05, "reg": 0.1, "seed": 2, "early_seen": 0.8465909090909091, "end_seen": 0.9022727272727273, "early_unseen": 0.3119, "end_unseen": 0.5655, "sec": 2.4879820346832275}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "lstm", "lr": 0.0001, "reg": 0.001, "seed": 0, "early_seen": 0.8377518557794273, "end_seen": 0.8515376458112406, "early_unseen": 0.5883, "end_unseen": 0.77615, "sec": 2.6232481002807617}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "lstm", "lr": 0.0001, "reg": 0.001, "seed": 1, "early_seen": 0.8313891834570519, "end_seen": 0.8335100742311771, "early_unseen": 0.46125000000000005, "end_unseen": 0.6202, "sec": 2.6429412364959717}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "lstm", "lr": 0.0001, "reg": 0.001, "seed": 2, "early_seen": 0.8431818181818181, "end_seen": 0.8454545454545455, "early_unseen": 0.45045, "end_unseen": 0.57875, "sec": 2.574333429336548}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "lstm", "lr": 0.0001, "reg": 0.01, "seed": 0, "early_seen": 0.8632025450689289, "end_seen": 0.8865323435843055, "early_unseen": 0.549, "end_unseen": 0.7301, "sec": 2.504819869995117}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "lstm", "lr": 0.0001, "reg": 0.01, "seed": 1, "early_seen": 0.8759278897136797, "end_seen": 0.8632025450689289, "early_unseen": 0.40680000000000005, "end_unseen": 0.58545, "sec": 2.5858683586120605}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "lstm", "lr": 0.0001, "reg": 0.01, "seed": 2, "early_seen": 0.8670454545454545, "end_seen": 0.8670454545454547, "early_unseen": 0.45080000000000003, "end_unseen": 0.5859, "sec": 2.5351760387420654}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "lstm", "lr": 0.0001, "reg": 0.1, "seed": 0, "early_seen": 0.8738069989395546, "end_seen": 0.9162248144220573, "early_unseen": 0.5586, "end_unseen": 0.7352, "sec": 2.6098337173461914}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "lstm", "lr": 0.0001, "reg": 0.1, "seed": 1, "early_seen": 0.9013785790031813, "end_seen": 0.9098621420996819, "early_unseen": 0.448, "end_unseen": 0.7784000000000001, "sec": 2.5271658897399902}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "lstm", "lr": 0.0001, "reg": 0.1, "seed": 2, "early_seen": 0.8818181818181818, "end_seen": 0.9113636363636364, "early_unseen": 0.4302000000000001, "end_unseen": 0.5201, "sec": 2.6357362270355225}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "lstm", "lr": 0.0003, "reg": 0.001, "seed": 0, "early_seen": 0.8510074231177095, "end_seen": 0.864793213149523, "early_unseen": 0.57465, "end_unseen": 0.74725, "sec": 2.598182439804077}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "lstm", "lr": 0.0003, "reg": 0.001, "seed": 1, "early_seen": 0.8658536585365854, "end_seen": 0.8626723223753976, "early_unseen": 0.4208, "end_unseen": 0.64305, "sec": 2.552460193634033}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "lstm", "lr": 0.0003, "reg": 0.001, "seed": 2, "early_seen": 0.8573863636363637, "end_seen": 0.8420454545454545, "early_unseen": 0.4310000000000001, "end_unseen": 0.5558000000000001, "sec": 2.654977798461914}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "lstm", "lr": 0.0003, "reg": 0.01, "seed": 0, "early_seen": 0.88016967126193, "end_seen": 0.8960763520678685, "early_unseen": 0.5105000000000001, "end_unseen": 0.6855, "sec": 2.5451247692108154}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "lstm", "lr": 0.0003, "reg": 0.01, "seed": 1, "early_seen": 0.8865323435843054, "end_seen": 0.88016967126193, "early_unseen": 0.36669999999999997, "end_unseen": 0.5732, "sec": 2.5690464973449707}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "lstm", "lr": 0.0003, "reg": 0.01, "seed": 2, "early_seen": 0.875, "end_seen": 0.8715909090909091, "early_unseen": 0.4038, "end_unseen": 0.5825500000000001, "sec": 2.656031370162964}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "lstm", "lr": 0.0003, "reg": 0.1, "seed": 0, "early_seen": 0.8759278897136797, "end_seen": 0.8854718981972428, "early_unseen": 0.5408, "end_unseen": 0.74, "sec": 2.6131863594055176}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "lstm", "lr": 0.0003, "reg": 0.1, "seed": 1, "early_seen": 0.9013785790031814, "end_seen": 0.9077412513255567, "early_unseen": 0.4238, "end_unseen": 0.6925, "sec": 2.6825435161590576}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "lstm", "lr": 0.0003, "reg": 0.1, "seed": 2, "early_seen": 0.8863636363636365, "end_seen": 0.915909090909091, "early_unseen": 0.4375, "end_unseen": 0.5855, "sec": 2.6527886390686035}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "lstm", "lr": 0.001, "reg": 0.001, "seed": 0, "early_seen": 0.8345705196182396, "end_seen": 0.8043478260869565, "early_unseen": 0.5573, "end_unseen": 0.61395, "sec": 2.6264898777008057}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "lstm", "lr": 0.001, "reg": 0.001, "seed": 1, "early_seen": 0.8865323435843054, "end_seen": 0.8658536585365854, "early_unseen": 0.4229, "end_unseen": 0.5731999999999999, "sec": 2.6316192150115967}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "lstm", "lr": 0.001, "reg": 0.001, "seed": 2, "early_seen": 0.8596590909090909, "end_seen": 0.8698863636363636, "early_unseen": 0.381, "end_unseen": 0.4866, "sec": 2.637462615966797}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "lstm", "lr": 0.001, "reg": 0.01, "seed": 0, "early_seen": 0.8642629904559915, "end_seen": 0.8886532343584306, "early_unseen": 0.49295, "end_unseen": 0.69245, "sec": 2.6482744216918945}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "lstm", "lr": 0.001, "reg": 0.01, "seed": 1, "early_seen": 0.9003181336161188, "end_seen": 0.9088016967126193, "early_unseen": 0.36805, "end_unseen": 0.6106, "sec": 2.624645471572876}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "lstm", "lr": 0.001, "reg": 0.01, "seed": 2, "early_seen": 0.8636363636363635, "end_seen": 0.8602272727272727, "early_unseen": 0.3307, "end_unseen": 0.52545, "sec": 2.621701955795288}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "lstm", "lr": 0.001, "reg": 0.1, "seed": 0, "early_seen": 0.8398727465535525, "end_seen": 0.8579003181336161, "early_unseen": 0.5199, "end_unseen": 0.7387, "sec": 2.648000955581665}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "lstm", "lr": 0.001, "reg": 0.1, "seed": 1, "early_seen": 0.8960763520678685, "end_seen": 0.9088016967126192, "early_unseen": 0.3812, "end_unseen": 0.6428, "sec": 2.6590664386749268}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Last", "model": "lstm", "lr": 0.001, "reg": 0.1, "seed": 2, "early_seen": 0.8420454545454545, "end_seen": 0.8556818181818181, "early_unseen": 0.38720000000000004, "end_unseen": 0.5175, "sec": 2.5922434329986572}
+  360 롤아웃, task 20, 특징 2048차원 (agg_hori=First&Last, agg_diff=Mean 고정)
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "indep", "lr": 1e-05, "reg": 0.001, "seed": 0, "early_seen": 0.9151643690349948, "end_seen": 1.0, "early_unseen": 0.30069999999999997, "end_unseen": 0.9717, "sec": 1.3085813522338867}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "indep", "lr": 1e-05, "reg": 0.001, "seed": 1, "early_seen": 0.9353128313891834, "end_seen": 0.9989395546129375, "early_unseen": 0.285, "end_unseen": 0.9762000000000001, "sec": 1.3002798557281494}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "indep", "lr": 1e-05, "reg": 0.001, "seed": 2, "early_seen": 0.9147727272727273, "end_seen": 0.9886363636363638, "early_unseen": 0.30510000000000004, "end_unseen": 0.9411, "sec": 1.3357799053192139}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "indep", "lr": 1e-05, "reg": 0.01, "seed": 0, "early_seen": 0.9151643690349948, "end_seen": 1.0, "early_unseen": 0.30169999999999997, "end_unseen": 0.9723, "sec": 1.4017419815063477}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "indep", "lr": 1e-05, "reg": 0.01, "seed": 1, "early_seen": 0.9342523860021208, "end_seen": 0.9978791092258749, "early_unseen": 0.28609999999999997, "end_unseen": 0.9766, "sec": 1.3673458099365234}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "indep", "lr": 1e-05, "reg": 0.01, "seed": 2, "early_seen": 0.9125, "end_seen": 0.9897727272727274, "early_unseen": 0.3056, "end_unseen": 0.9457, "sec": 1.3562963008880615}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "indep", "lr": 1e-05, "reg": 0.1, "seed": 0, "early_seen": 0.9151643690349947, "end_seen": 1.0, "early_unseen": 0.30770000000000003, "end_unseen": 0.9747, "sec": 1.324587106704712}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "indep", "lr": 1e-05, "reg": 0.1, "seed": 1, "early_seen": 0.9321314952279958, "end_seen": 0.9989395546129375, "early_unseen": 0.29619999999999996, "end_unseen": 0.9814, "sec": 1.265350580215454}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "indep", "lr": 1e-05, "reg": 0.1, "seed": 2, "early_seen": 0.9125, "end_seen": 0.9920454545454545, "early_unseen": 0.30639999999999995, "end_unseen": 0.9666, "sec": 1.3080353736877441}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "indep", "lr": 3e-05, "reg": 0.001, "seed": 0, "early_seen": 0.9236479321314952, "end_seen": 0.9946977730646871, "early_unseen": 0.2988, "end_unseen": 0.9496, "sec": 1.2640886306762695}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "indep", "lr": 3e-05, "reg": 0.001, "seed": 1, "early_seen": 0.9427359490986215, "end_seen": 0.9925768822905621, "early_unseen": 0.2881, "end_unseen": 0.9462999999999999, "sec": 1.266582727432251}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "indep", "lr": 3e-05, "reg": 0.001, "seed": 2, "early_seen": 0.9261363636363636, "end_seen": 0.975, "early_unseen": 0.255, "end_unseen": 0.8518, "sec": 1.2422022819519043}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "indep", "lr": 3e-05, "reg": 0.01, "seed": 0, "early_seen": 0.9225874867444326, "end_seen": 0.9957582184517497, "early_unseen": 0.29950000000000004, "end_unseen": 0.9559, "sec": 1.3321595191955566}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "indep", "lr": 3e-05, "reg": 0.01, "seed": 1, "early_seen": 0.9427359490986215, "end_seen": 0.9904559915164369, "early_unseen": 0.29040000000000005, "end_unseen": 0.9536, "sec": 1.3229501247406006}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "indep", "lr": 3e-05, "reg": 0.01, "seed": 2, "early_seen": 0.9261363636363636, "end_seen": 0.975, "early_unseen": 0.2621, "end_unseen": 0.8665, "sec": 1.3251738548278809}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "indep", "lr": 3e-05, "reg": 0.1, "seed": 0, "early_seen": 0.9162248144220573, "end_seen": 1.0, "early_unseen": 0.2963, "end_unseen": 0.9716, "sec": 1.3065056800842285}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "indep", "lr": 3e-05, "reg": 0.1, "seed": 1, "early_seen": 0.9406150583244963, "end_seen": 0.9936373276776246, "early_unseen": 0.2802, "end_unseen": 0.9702, "sec": 1.3437986373901367}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "indep", "lr": 3e-05, "reg": 0.1, "seed": 2, "early_seen": 0.9181818181818182, "end_seen": 0.9806818181818181, "early_unseen": 0.3012, "end_unseen": 0.9206, "sec": 1.3084852695465088}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "indep", "lr": 0.0001, "reg": 0.001, "seed": 0, "early_seen": 0.9342523860021209, "end_seen": 0.9915164369034996, "early_unseen": 0.29500000000000004, "end_unseen": 0.9284, "sec": 1.3403840065002441}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "indep", "lr": 0.0001, "reg": 0.001, "seed": 1, "early_seen": 0.9204665959703076, "end_seen": 0.9862142099681867, "early_unseen": 0.2636, "end_unseen": 0.9152, "sec": 1.329571008682251}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "indep", "lr": 0.0001, "reg": 0.001, "seed": 2, "early_seen": 0.9102272727272728, "end_seen": 0.9727272727272727, "early_unseen": 0.31199999999999994, "end_unseen": 0.8277, "sec": 1.3391127586364746}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "indep", "lr": 0.0001, "reg": 0.01, "seed": 0, "early_seen": 0.9300106044538706, "end_seen": 0.9915164369034996, "early_unseen": 0.3078, "end_unseen": 0.9488, "sec": 1.340400218963623}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "indep", "lr": 0.0001, "reg": 0.01, "seed": 1, "early_seen": 0.9204665959703076, "end_seen": 0.9872746553552492, "early_unseen": 0.2732, "end_unseen": 0.9424, "sec": 1.3329887390136719}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "indep", "lr": 0.0001, "reg": 0.01, "seed": 2, "early_seen": 0.9113636363636364, "end_seen": 0.9738636363636364, "early_unseen": 0.27509999999999996, "end_unseen": 0.8575, "sec": 1.2997162342071533}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "indep", "lr": 0.0001, "reg": 0.1, "seed": 0, "early_seen": 0.9204665959703076, "end_seen": 0.9957582184517498, "early_unseen": 0.3044, "end_unseen": 0.962, "sec": 1.3121068477630615}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "indep", "lr": 0.0001, "reg": 0.1, "seed": 1, "early_seen": 0.9300106044538707, "end_seen": 0.9893955461293744, "early_unseen": 0.2969, "end_unseen": 0.9574, "sec": 1.2916438579559326}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "indep", "lr": 0.0001, "reg": 0.1, "seed": 2, "early_seen": 0.9159090909090909, "end_seen": 0.9750000000000001, "early_unseen": 0.2635, "end_unseen": 0.8904, "sec": 1.2673914432525635}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "indep", "lr": 0.0003, "reg": 0.001, "seed": 0, "early_seen": 0.9268292682926829, "end_seen": 0.9904559915164369, "early_unseen": 0.3143, "end_unseen": 0.9501, "sec": 1.3654584884643555}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "indep", "lr": 0.0003, "reg": 0.001, "seed": 1, "early_seen": 0.9183457051961823, "end_seen": 0.9830328738069989, "early_unseen": 0.25830000000000003, "end_unseen": 0.9259999999999999, "sec": 1.3898735046386719}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "indep", "lr": 0.0003, "reg": 0.001, "seed": 2, "early_seen": 0.9113636363636364, "end_seen": 0.9738636363636364, "early_unseen": 0.28619999999999995, "end_unseen": 0.8428, "sec": 1.3647723197937012}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "indep", "lr": 0.0003, "reg": 0.01, "seed": 0, "early_seen": 0.9278897136797455, "end_seen": 0.9904559915164369, "early_unseen": 0.3262, "end_unseen": 0.9601999999999999, "sec": 1.347618579864502}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "indep", "lr": 0.0003, "reg": 0.01, "seed": 1, "early_seen": 0.9130434782608696, "end_seen": 0.9862142099681867, "early_unseen": 0.2652, "end_unseen": 0.9516, "sec": 1.3479771614074707}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "indep", "lr": 0.0003, "reg": 0.01, "seed": 2, "early_seen": 0.9090909090909092, "end_seen": 0.9727272727272728, "early_unseen": 0.26959999999999995, "end_unseen": 0.8617999999999999, "sec": 1.3441557884216309}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "indep", "lr": 0.0003, "reg": 0.1, "seed": 0, "early_seen": 0.9278897136797455, "end_seen": 0.9936373276776247, "early_unseen": 0.2989, "end_unseen": 0.9523999999999999, "sec": 1.342637300491333}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "indep", "lr": 0.0003, "reg": 0.1, "seed": 1, "early_seen": 0.9225874867444326, "end_seen": 0.9883351007423118, "early_unseen": 0.2808, "end_unseen": 0.9527999999999999, "sec": 1.352504014968872}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "indep", "lr": 0.0003, "reg": 0.1, "seed": 2, "early_seen": 0.9079545454545455, "end_seen": 0.9738636363636364, "early_unseen": 0.2638, "end_unseen": 0.8709, "sec": 1.3275086879730225}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "indep", "lr": 0.001, "reg": 0.001, "seed": 0, "early_seen": 0.9289501590668081, "end_seen": 0.9893955461293744, "early_unseen": 0.3397, "end_unseen": 0.9639, "sec": 1.3314766883850098}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "indep", "lr": 0.001, "reg": 0.001, "seed": 1, "early_seen": 0.9172852598091198, "end_seen": 0.9904559915164368, "early_unseen": 0.2683, "end_unseen": 0.9435, "sec": 1.333228349685669}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "indep", "lr": 0.001, "reg": 0.001, "seed": 2, "early_seen": 0.903409090909091, "end_seen": 0.9761363636363636, "early_unseen": 0.2697, "end_unseen": 0.8401000000000001, "sec": 1.2845375537872314}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "indep", "lr": 0.001, "reg": 0.01, "seed": 0, "early_seen": 0.9310710498409333, "end_seen": 0.9915164369034996, "early_unseen": 0.32, "end_unseen": 0.9596, "sec": 1.310692310333252}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "indep", "lr": 0.001, "reg": 0.01, "seed": 1, "early_seen": 0.9194061505832449, "end_seen": 0.9904559915164368, "early_unseen": 0.2701, "end_unseen": 0.9534, "sec": 1.3318893909454346}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "indep", "lr": 0.001, "reg": 0.01, "seed": 2, "early_seen": 0.9056818181818183, "end_seen": 0.9750000000000001, "early_unseen": 0.26689999999999997, "end_unseen": 0.8468, "sec": 1.313772201538086}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "indep", "lr": 0.001, "reg": 0.1, "seed": 0, "early_seen": 0.9278897136797455, "end_seen": 0.9936373276776247, "early_unseen": 0.3006, "end_unseen": 0.9516, "sec": 1.2935597896575928}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "indep", "lr": 0.001, "reg": 0.1, "seed": 1, "early_seen": 0.9194061505832449, "end_seen": 0.9915164369034994, "early_unseen": 0.2779, "end_unseen": 0.9569, "sec": 1.2803690433502197}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "indep", "lr": 0.001, "reg": 0.1, "seed": 2, "early_seen": 0.9011363636363637, "end_seen": 0.9715909090909092, "early_unseen": 0.2638, "end_unseen": 0.8700000000000001, "sec": 1.2679014205932617}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "lstm", "lr": 1e-05, "reg": 0.001, "seed": 0, "early_seen": 0.863202545068929, "end_seen": 0.9045599151643691, "early_unseen": 0.4551, "end_unseen": 0.8099000000000001, "sec": 2.9611785411834717}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "lstm", "lr": 1e-05, "reg": 0.001, "seed": 1, "early_seen": 0.8812301166489926, "end_seen": 0.9172852598091198, "early_unseen": 0.39940000000000003, "end_unseen": 0.8317000000000001, "sec": 2.9660415649414062}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "lstm", "lr": 1e-05, "reg": 0.001, "seed": 2, "early_seen": 0.853409090909091, "end_seen": 0.8613636363636363, "early_unseen": 0.3948, "end_unseen": 0.6811, "sec": 2.9368038177490234}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "lstm", "lr": 1e-05, "reg": 0.01, "seed": 0, "early_seen": 0.9034994697773064, "end_seen": 0.9734888653234358, "early_unseen": 0.413, "end_unseen": 0.7881, "sec": 2.8636393547058105}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "lstm", "lr": 1e-05, "reg": 0.01, "seed": 1, "early_seen": 0.9098621420996819, "end_seen": 0.9840933191940615, "early_unseen": 0.3853, "end_unseen": 0.8501000000000001, "sec": 2.8673274517059326}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "lstm", "lr": 1e-05, "reg": 0.01, "seed": 2, "early_seen": 0.8977272727272728, "end_seen": 0.9556818181818182, "early_unseen": 0.3415, "end_unseen": 0.7756, "sec": 2.875375509262085}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "lstm", "lr": 1e-05, "reg": 0.1, "seed": 0, "early_seen": 0.8738069989395547, "end_seen": 0.9225874867444326, "early_unseen": 0.4818, "end_unseen": 0.7475, "sec": 2.86910080909729}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "lstm", "lr": 1e-05, "reg": 0.1, "seed": 1, "early_seen": 0.865323435843054, "end_seen": 0.9268292682926829, "early_unseen": 0.4289, "end_unseen": 0.7455, "sec": 2.9527206420898438}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "lstm", "lr": 1e-05, "reg": 0.1, "seed": 2, "early_seen": 0.8818181818181817, "end_seen": 0.9125, "early_unseen": 0.38070000000000004, "end_unseen": 0.7405000000000002, "sec": 2.966404676437378}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "lstm", "lr": 3e-05, "reg": 0.001, "seed": 0, "early_seen": 0.8685047720042418, "end_seen": 0.887592788971368, "early_unseen": 0.5270999999999999, "end_unseen": 0.7959999999999999, "sec": 2.9148316383361816}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "lstm", "lr": 3e-05, "reg": 0.001, "seed": 1, "early_seen": 0.8674443266171792, "end_seen": 0.8695652173913043, "early_unseen": 0.4689, "end_unseen": 0.7892, "sec": 2.9492239952087402}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "lstm", "lr": 3e-05, "reg": 0.001, "seed": 2, "early_seen": 0.8227272727272728, "end_seen": 0.8147727272727273, "early_unseen": 0.431, "end_unseen": 0.6515000000000001, "sec": 2.893019676208496}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "lstm", "lr": 3e-05, "reg": 0.01, "seed": 0, "early_seen": 0.8579003181336161, "end_seen": 0.8738069989395546, "early_unseen": 0.503, "end_unseen": 0.7565, "sec": 2.9046287536621094}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "lstm", "lr": 3e-05, "reg": 0.01, "seed": 1, "early_seen": 0.8907741251325557, "end_seen": 0.9056203605514316, "early_unseen": 0.44270000000000004, "end_unseen": 0.7532, "sec": 2.8920156955718994}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "lstm", "lr": 3e-05, "reg": 0.01, "seed": 2, "early_seen": 0.8181818181818182, "end_seen": 0.8284090909090909, "early_unseen": 0.4218, "end_unseen": 0.5901, "sec": 2.9032275676727295}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "lstm", "lr": 3e-05, "reg": 0.1, "seed": 0, "early_seen": 0.9013785790031813, "end_seen": 0.9501590668080594, "early_unseen": 0.4436, "end_unseen": 0.8009, "sec": 2.9268083572387695}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "lstm", "lr": 3e-05, "reg": 0.1, "seed": 1, "early_seen": 0.8992576882290562, "end_seen": 0.9501590668080593, "early_unseen": 0.3881, "end_unseen": 0.7874000000000001, "sec": 2.9400885105133057}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "lstm", "lr": 3e-05, "reg": 0.1, "seed": 2, "early_seen": 0.9147727272727273, "end_seen": 0.9647727272727273, "early_unseen": 0.33759999999999996, "end_unseen": 0.7584, "sec": 2.893284320831299}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "lstm", "lr": 0.0001, "reg": 0.001, "seed": 0, "early_seen": 0.8494167550371156, "end_seen": 0.8791092258748674, "early_unseen": 0.5408999999999999, "end_unseen": 0.7040500000000001, "sec": 2.9023051261901855}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "lstm", "lr": 0.0001, "reg": 0.001, "seed": 1, "early_seen": 0.823966065747614, "end_seen": 0.8441145281018029, "early_unseen": 0.475, "end_unseen": 0.7072999999999999, "sec": 2.9146506786346436}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "lstm", "lr": 0.0001, "reg": 0.001, "seed": 2, "early_seen": 0.803409090909091, "end_seen": 0.8011363636363636, "early_unseen": 0.45849999999999996, "end_unseen": 0.6163000000000001, "sec": 2.9100139141082764}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "lstm", "lr": 0.0001, "reg": 0.01, "seed": 0, "early_seen": 0.8568398727465535, "end_seen": 0.870625662778367, "early_unseen": 0.551, "end_unseen": 0.7480000000000001, "sec": 2.94925856590271}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "lstm", "lr": 0.0001, "reg": 0.01, "seed": 1, "early_seen": 0.9056203605514316, "end_seen": 0.9109225874867444, "early_unseen": 0.47864999999999996, "end_unseen": 0.7195, "sec": 2.9292893409729004}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "lstm", "lr": 0.0001, "reg": 0.01, "seed": 2, "early_seen": 0.8284090909090909, "end_seen": 0.8488636363636363, "early_unseen": 0.4561, "end_unseen": 0.6326, "sec": 2.941880702972412}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "lstm", "lr": 0.0001, "reg": 0.1, "seed": 0, "early_seen": 0.8589607635206786, "end_seen": 0.8992576882290562, "early_unseen": 0.5303, "end_unseen": 0.8378, "sec": 2.9645137786865234}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "lstm", "lr": 0.0001, "reg": 0.1, "seed": 1, "early_seen": 0.8960763520678686, "end_seen": 0.9416755037115588, "early_unseen": 0.4481, "end_unseen": 0.8706, "sec": 2.946056365966797}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "lstm", "lr": 0.0001, "reg": 0.1, "seed": 2, "early_seen": 0.8681818181818183, "end_seen": 0.8886363636363637, "early_unseen": 0.4412, "end_unseen": 0.5949, "sec": 2.978459119796753}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "lstm", "lr": 0.0003, "reg": 0.001, "seed": 0, "early_seen": 0.8494167550371154, "end_seen": 0.8732767762460234, "early_unseen": 0.544, "end_unseen": 0.6537000000000001, "sec": 2.9218502044677734}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "lstm", "lr": 0.0003, "reg": 0.001, "seed": 1, "early_seen": 0.8250265111346766, "end_seen": 0.8419936373276776, "early_unseen": 0.47114999999999996, "end_unseen": 0.6962, "sec": 2.9034368991851807}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "lstm", "lr": 0.0003, "reg": 0.001, "seed": 2, "early_seen": 0.8272727272727273, "end_seen": 0.8312499999999999, "early_unseen": 0.4415, "end_unseen": 0.6063500000000001, "sec": 2.8857288360595703}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "lstm", "lr": 0.0003, "reg": 0.01, "seed": 0, "early_seen": 0.8769883351007424, "end_seen": 0.9013785790031812, "early_unseen": 0.5604, "end_unseen": 0.7324500000000002, "sec": 2.902146100997925}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "lstm", "lr": 0.0003, "reg": 0.01, "seed": 1, "early_seen": 0.8907741251325556, "end_seen": 0.9088016967126192, "early_unseen": 0.47635000000000005, "end_unseen": 0.76125, "sec": 2.9319868087768555}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "lstm", "lr": 0.0003, "reg": 0.01, "seed": 2, "early_seen": 0.8465909090909091, "end_seen": 0.8613636363636363, "early_unseen": 0.4385, "end_unseen": 0.6325, "sec": 2.964735269546509}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "lstm", "lr": 0.0003, "reg": 0.1, "seed": 0, "early_seen": 0.8769883351007424, "end_seen": 0.9003181336161188, "early_unseen": 0.528, "end_unseen": 0.8415999999999999, "sec": 2.884632110595703}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "lstm", "lr": 0.0003, "reg": 0.1, "seed": 1, "early_seen": 0.8918345705196182, "end_seen": 0.9278897136797456, "early_unseen": 0.43310000000000004, "end_unseen": 0.8482, "sec": 2.9091508388519287}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "lstm", "lr": 0.0003, "reg": 0.1, "seed": 2, "early_seen": 0.8568181818181818, "end_seen": 0.8670454545454546, "early_unseen": 0.43010000000000004, "end_unseen": 0.6819999999999999, "sec": 2.9750349521636963}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "lstm", "lr": 0.001, "reg": 0.001, "seed": 0, "early_seen": 0.8494167550371156, "end_seen": 0.8600212089077411, "early_unseen": 0.552, "end_unseen": 0.6031500000000001, "sec": 2.9758284091949463}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "lstm", "lr": 0.001, "reg": 0.001, "seed": 1, "early_seen": 0.8552492046659597, "end_seen": 0.8722163308589608, "early_unseen": 0.49445, "end_unseen": 0.6858, "sec": 2.995776653289795}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "lstm", "lr": 0.001, "reg": 0.001, "seed": 2, "early_seen": 0.8357954545454546, "end_seen": 0.8403409090909091, "early_unseen": 0.47200000000000003, "end_unseen": 0.5825, "sec": 2.9719595909118652}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "lstm", "lr": 0.001, "reg": 0.01, "seed": 0, "early_seen": 0.8865323435843054, "end_seen": 0.9066808059384942, "early_unseen": 0.5956, "end_unseen": 0.8180499999999999, "sec": 2.965848445892334}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "lstm", "lr": 0.001, "reg": 0.01, "seed": 1, "early_seen": 0.8738069989395546, "end_seen": 0.887592788971368, "early_unseen": 0.45999999999999996, "end_unseen": 0.7572500000000001, "sec": 2.927201509475708}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "lstm", "lr": 0.001, "reg": 0.01, "seed": 2, "early_seen": 0.8329545454545455, "end_seen": 0.8420454545454545, "early_unseen": 0.3918, "end_unseen": 0.65055, "sec": 2.8858797550201416}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "lstm", "lr": 0.001, "reg": 0.1, "seed": 0, "early_seen": 0.8833510074231178, "end_seen": 0.9130434782608695, "early_unseen": 0.5066999999999999, "end_unseen": 0.8536000000000001, "sec": 2.8869922161102295}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "lstm", "lr": 0.001, "reg": 0.1, "seed": 1, "early_seen": 0.9098621420996819, "end_seen": 0.9278897136797455, "early_unseen": 0.40159999999999996, "end_unseen": 0.8683000000000001, "sec": 2.927374839782715}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "First&Last", "model": "lstm", "lr": 0.001, "reg": 0.1, "seed": 2, "early_seen": 0.8238636363636364, "end_seen": 0.8306818181818182, "early_unseen": 0.3862, "end_unseen": 0.6135999999999999, "sec": 2.8773603439331055}
+  360 롤아웃, task 20, 특징 1024차원 (agg_hori=Mean, agg_diff=Mean 고정)
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "indep", "lr": 1e-05, "reg": 0.001, "seed": 0, "early_seen": 0.9109225874867446, "end_seen": 0.9957582184517497, "early_unseen": 0.2901, "end_unseen": 0.9548, "sec": 1.1966204643249512}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "indep", "lr": 1e-05, "reg": 0.001, "seed": 1, "early_seen": 0.9247083775185578, "end_seen": 0.9946977730646872, "early_unseen": 0.2939, "end_unseen": 0.9661000000000001, "sec": 1.2889187335968018}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "indep", "lr": 1e-05, "reg": 0.001, "seed": 2, "early_seen": 0.9102272727272727, "end_seen": 0.9874999999999999, "early_unseen": 0.2934, "end_unseen": 0.9437, "sec": 1.284393310546875}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "indep", "lr": 1e-05, "reg": 0.01, "seed": 0, "early_seen": 0.9109225874867446, "end_seen": 0.9957582184517497, "early_unseen": 0.29019999999999996, "end_unseen": 0.9561999999999999, "sec": 1.2546205520629883}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "indep", "lr": 1e-05, "reg": 0.01, "seed": 1, "early_seen": 0.9236479321314952, "end_seen": 0.9946977730646872, "early_unseen": 0.29319999999999996, "end_unseen": 0.9672, "sec": 1.2498507499694824}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "indep", "lr": 1e-05, "reg": 0.01, "seed": 2, "early_seen": 0.9113636363636364, "end_seen": 0.9886363636363636, "early_unseen": 0.29369999999999996, "end_unseen": 0.9468, "sec": 1.2449297904968262}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "indep", "lr": 1e-05, "reg": 0.1, "seed": 0, "early_seen": 0.909862142099682, "end_seen": 0.9968186638388122, "early_unseen": 0.2879, "end_unseen": 0.9679, "sec": 1.2212910652160645}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "indep", "lr": 1e-05, "reg": 0.1, "seed": 1, "early_seen": 0.9225874867444326, "end_seen": 0.9957582184517497, "early_unseen": 0.2908, "end_unseen": 0.9728, "sec": 1.2843239307403564}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "indep", "lr": 1e-05, "reg": 0.1, "seed": 2, "early_seen": 0.9124999999999999, "end_seen": 0.9943181818181819, "early_unseen": 0.2889, "end_unseen": 0.9594, "sec": 1.300391674041748}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "indep", "lr": 3e-05, "reg": 0.001, "seed": 0, "early_seen": 0.9236479321314953, "end_seen": 0.9872746553552492, "early_unseen": 0.28790000000000004, "end_unseen": 0.8791, "sec": 1.312730312347412}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "indep", "lr": 3e-05, "reg": 0.001, "seed": 1, "early_seen": 0.941675503711559, "end_seen": 0.9915164369034994, "early_unseen": 0.2669, "end_unseen": 0.8867, "sec": 1.3052101135253906}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "indep", "lr": 3e-05, "reg": 0.001, "seed": 2, "early_seen": 0.9011363636363636, "end_seen": 0.978409090909091, "early_unseen": 0.2541, "end_unseen": 0.7386, "sec": 1.291269063949585}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "indep", "lr": 3e-05, "reg": 0.01, "seed": 0, "early_seen": 0.9225874867444327, "end_seen": 0.9883351007423118, "early_unseen": 0.2916, "end_unseen": 0.8886, "sec": 1.302396297454834}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "indep", "lr": 3e-05, "reg": 0.01, "seed": 1, "early_seen": 0.9427359490986216, "end_seen": 0.9915164369034994, "early_unseen": 0.2743, "end_unseen": 0.8955000000000001, "sec": 1.3186910152435303}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "indep", "lr": 3e-05, "reg": 0.01, "seed": 2, "early_seen": 0.9011363636363636, "end_seen": 0.978409090909091, "early_unseen": 0.255, "end_unseen": 0.7508999999999999, "sec": 1.2572886943817139}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "indep", "lr": 3e-05, "reg": 0.1, "seed": 0, "early_seen": 0.9151643690349948, "end_seen": 0.992576882290562, "early_unseen": 0.2944, "end_unseen": 0.944, "sec": 1.2336418628692627}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "indep", "lr": 3e-05, "reg": 0.1, "seed": 1, "early_seen": 0.9300106044538706, "end_seen": 0.9957582184517497, "early_unseen": 0.29059999999999997, "end_unseen": 0.9556, "sec": 1.2395317554473877}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "indep", "lr": 3e-05, "reg": 0.1, "seed": 2, "early_seen": 0.9090909090909092, "end_seen": 0.9863636363636363, "early_unseen": 0.29900000000000004, "end_unseen": 0.8991, "sec": 1.2990081310272217}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "indep", "lr": 0.0001, "reg": 0.001, "seed": 0, "early_seen": 0.9141039236479322, "end_seen": 0.9862142099681867, "early_unseen": 0.37920000000000004, "end_unseen": 0.8763, "sec": 1.3045012950897217}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "indep", "lr": 0.0001, "reg": 0.001, "seed": 1, "early_seen": 0.9289501590668081, "end_seen": 0.9862142099681865, "early_unseen": 0.28920000000000007, "end_unseen": 0.8035, "sec": 1.2671306133270264}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "indep", "lr": 0.0001, "reg": 0.001, "seed": 2, "early_seen": 0.9170454545454545, "end_seen": 0.9818181818181818, "early_unseen": 0.4073, "end_unseen": 0.7193, "sec": 1.2797532081604004}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "indep", "lr": 0.0001, "reg": 0.01, "seed": 0, "early_seen": 0.9151643690349948, "end_seen": 0.9872746553552492, "early_unseen": 0.3352, "end_unseen": 0.8841, "sec": 1.2893905639648438}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "indep", "lr": 0.0001, "reg": 0.01, "seed": 1, "early_seen": 0.936373276776246, "end_seen": 0.9872746553552492, "early_unseen": 0.26990000000000003, "end_unseen": 0.7975, "sec": 1.290597915649414}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "indep", "lr": 0.0001, "reg": 0.01, "seed": 2, "early_seen": 0.9113636363636364, "end_seen": 0.9795454545454546, "early_unseen": 0.36819999999999997, "end_unseen": 0.7223, "sec": 1.2564857006072998}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "indep", "lr": 0.0001, "reg": 0.1, "seed": 0, "early_seen": 0.9215270413573702, "end_seen": 0.9872746553552492, "early_unseen": 0.2826, "end_unseen": 0.8885, "sec": 1.2226202487945557}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "indep", "lr": 0.0001, "reg": 0.1, "seed": 1, "early_seen": 0.943796394485684, "end_seen": 0.9904559915164369, "early_unseen": 0.2566, "end_unseen": 0.8636, "sec": 1.2565078735351562}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "indep", "lr": 0.0001, "reg": 0.1, "seed": 2, "early_seen": 0.8988636363636363, "end_seen": 0.9795454545454546, "early_unseen": 0.24630000000000002, "end_unseen": 0.7481, "sec": 1.2440555095672607}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "indep", "lr": 0.0003, "reg": 0.001, "seed": 0, "early_seen": 0.911983032873807, "end_seen": 0.9862142099681865, "early_unseen": 0.4174999999999999, "end_unseen": 0.8835, "sec": 1.2114038467407227}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "indep", "lr": 0.0003, "reg": 0.001, "seed": 1, "early_seen": 0.9162248144220573, "end_seen": 0.9766702014846236, "early_unseen": 0.29480000000000006, "end_unseen": 0.9079, "sec": 1.2938446998596191}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "indep", "lr": 0.0003, "reg": 0.001, "seed": 2, "early_seen": 0.925, "end_seen": 0.9795454545454546, "early_unseen": 0.4229, "end_unseen": 0.8163, "sec": 1.2803442478179932}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "indep", "lr": 0.0003, "reg": 0.01, "seed": 0, "early_seen": 0.9119830328738071, "end_seen": 0.9883351007423117, "early_unseen": 0.39719999999999994, "end_unseen": 0.8727, "sec": 1.3013713359832764}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "indep", "lr": 0.0003, "reg": 0.01, "seed": 1, "early_seen": 0.9247083775185578, "end_seen": 0.9819724284199365, "early_unseen": 0.29380000000000006, "end_unseen": 0.9159, "sec": 1.2402172088623047}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "indep", "lr": 0.0003, "reg": 0.01, "seed": 2, "early_seen": 0.9306818181818183, "end_seen": 0.978409090909091, "early_unseen": 0.4031, "end_unseen": 0.7667999999999999, "sec": 1.288975715637207}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "indep", "lr": 0.0003, "reg": 0.1, "seed": 0, "early_seen": 0.919406150583245, "end_seen": 0.9883351007423118, "early_unseen": 0.27149999999999996, "end_unseen": 0.879, "sec": 1.2167375087738037}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "indep", "lr": 0.0003, "reg": 0.1, "seed": 1, "early_seen": 0.9406150583244963, "end_seen": 0.9904559915164369, "early_unseen": 0.2537, "end_unseen": 0.7987, "sec": 1.2676823139190674}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "indep", "lr": 0.0003, "reg": 0.1, "seed": 2, "early_seen": 0.9193181818181819, "end_seen": 0.9806818181818182, "early_unseen": 0.2979, "end_unseen": 0.7569, "sec": 1.2351953983306885}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "indep", "lr": 0.001, "reg": 0.001, "seed": 0, "early_seen": 0.9374337221633086, "end_seen": 0.9893955461293743, "early_unseen": 0.37379999999999997, "end_unseen": 0.9134000000000001, "sec": 1.310664415359497}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "indep", "lr": 0.001, "reg": 0.001, "seed": 1, "early_seen": 0.9225874867444327, "end_seen": 0.9766702014846236, "early_unseen": 0.30190000000000006, "end_unseen": 0.9413, "sec": 1.291963815689087}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "indep", "lr": 0.001, "reg": 0.001, "seed": 2, "early_seen": 0.9340909090909091, "end_seen": 0.9818181818181819, "early_unseen": 0.3626, "end_unseen": 0.8444000000000002, "sec": 1.2927160263061523}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "indep", "lr": 0.001, "reg": 0.01, "seed": 0, "early_seen": 0.9109225874867445, "end_seen": 0.9840933191940615, "early_unseen": 0.39189999999999997, "end_unseen": 0.8852, "sec": 1.2951135635375977}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "indep", "lr": 0.001, "reg": 0.01, "seed": 1, "early_seen": 0.9236479321314952, "end_seen": 0.9777306468716862, "early_unseen": 0.2954, "end_unseen": 0.9423, "sec": 1.264136552810669}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "indep", "lr": 0.001, "reg": 0.01, "seed": 2, "early_seen": 0.9318181818181819, "end_seen": 0.9818181818181819, "early_unseen": 0.364, "end_unseen": 0.7989999999999999, "sec": 1.317183256149292}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "indep", "lr": 0.001, "reg": 0.1, "seed": 0, "early_seen": 0.9183457051961825, "end_seen": 0.9872746553552492, "early_unseen": 0.2788, "end_unseen": 0.8813, "sec": 1.2420053482055664}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "indep", "lr": 0.001, "reg": 0.1, "seed": 1, "early_seen": 0.9406150583244963, "end_seen": 0.9904559915164369, "early_unseen": 0.25279999999999997, "end_unseen": 0.7934000000000001, "sec": 1.2417593002319336}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "indep", "lr": 0.001, "reg": 0.1, "seed": 2, "early_seen": 0.9215909090909091, "end_seen": 0.9795454545454545, "early_unseen": 0.30160000000000003, "end_unseen": 0.7509, "sec": 1.3043508529663086}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "lstm", "lr": 1e-05, "reg": 0.001, "seed": 0, "early_seen": 0.8844114528101802, "end_seen": 0.9331919406150583, "early_unseen": 0.5117, "end_unseen": 0.5727, "sec": 2.5142323970794678}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "lstm", "lr": 1e-05, "reg": 0.001, "seed": 1, "early_seen": 0.9194061505832449, "end_seen": 0.9236479321314952, "early_unseen": 0.5727, "end_unseen": 0.6193000000000001, "sec": 2.5706589221954346}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "lstm", "lr": 1e-05, "reg": 0.001, "seed": 2, "early_seen": 0.9238636363636363, "end_seen": 0.9602272727272727, "early_unseen": 0.41919999999999996, "end_unseen": 0.5135000000000001, "sec": 2.58652400970459}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "lstm", "lr": 1e-05, "reg": 0.01, "seed": 0, "early_seen": 0.9247083775185578, "end_seen": 0.9724284199363733, "early_unseen": 0.4488, "end_unseen": 0.8178999999999998, "sec": 2.533968210220337}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "lstm", "lr": 1e-05, "reg": 0.01, "seed": 1, "early_seen": 0.9406150583244963, "end_seen": 0.9766702014846236, "early_unseen": 0.35810000000000003, "end_unseen": 0.8134, "sec": 2.4953274726867676}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "lstm", "lr": 1e-05, "reg": 0.01, "seed": 2, "early_seen": 0.9090909090909091, "end_seen": 0.9613636363636363, "early_unseen": 0.3602, "end_unseen": 0.673, "sec": 2.5027267932891846}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "lstm", "lr": 1e-05, "reg": 0.1, "seed": 0, "early_seen": 0.8759278897136796, "end_seen": 0.9034994697773064, "early_unseen": 0.5021, "end_unseen": 0.6575500000000001, "sec": 2.5294747352600098}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "lstm", "lr": 1e-05, "reg": 0.1, "seed": 1, "early_seen": 0.9109225874867445, "end_seen": 0.887592788971368, "early_unseen": 0.2921, "end_unseen": 0.5109999999999999, "sec": 2.52805495262146}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "lstm", "lr": 1e-05, "reg": 0.1, "seed": 2, "early_seen": 0.875, "end_seen": 0.9227272727272728, "early_unseen": 0.2813, "end_unseen": 0.6036, "sec": 2.5424208641052246}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "lstm", "lr": 3e-05, "reg": 0.001, "seed": 0, "early_seen": 0.9003181336161188, "end_seen": 0.9066808059384942, "early_unseen": 0.5323, "end_unseen": 0.5790000000000001, "sec": 2.5516138076782227}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "lstm", "lr": 3e-05, "reg": 0.001, "seed": 1, "early_seen": 0.8812301166489925, "end_seen": 0.8663838812301167, "early_unseen": 0.4934, "end_unseen": 0.5693, "sec": 2.5313310623168945}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "lstm", "lr": 3e-05, "reg": 0.001, "seed": 2, "early_seen": 0.8965909090909091, "end_seen": 0.9090909090909091, "early_unseen": 0.47190000000000004, "end_unseen": 0.5098, "sec": 2.54758620262146}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "lstm", "lr": 3e-05, "reg": 0.01, "seed": 0, "early_seen": 0.9088016967126193, "end_seen": 0.9225874867444326, "early_unseen": 0.6033999999999999, "end_unseen": 0.6682, "sec": 2.5394065380096436}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "lstm", "lr": 3e-05, "reg": 0.01, "seed": 1, "early_seen": 0.9109225874867444, "end_seen": 0.9013785790031813, "early_unseen": 0.5341999999999999, "end_unseen": 0.6081, "sec": 2.508974313735962}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "lstm", "lr": 3e-05, "reg": 0.01, "seed": 2, "early_seen": 0.9159090909090909, "end_seen": 0.9306818181818182, "early_unseen": 0.4903, "end_unseen": 0.5609999999999999, "sec": 2.5419509410858154}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "lstm", "lr": 3e-05, "reg": 0.1, "seed": 0, "early_seen": 0.8865323435843053, "end_seen": 0.9172852598091198, "early_unseen": 0.5027, "end_unseen": 0.6720999999999999, "sec": 2.49751353263855}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "lstm", "lr": 3e-05, "reg": 0.1, "seed": 1, "early_seen": 0.9066808059384942, "end_seen": 0.8886532343584306, "early_unseen": 0.3817, "end_unseen": 0.6196999999999999, "sec": 2.4791312217712402}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "lstm", "lr": 3e-05, "reg": 0.1, "seed": 2, "early_seen": 0.884090909090909, "end_seen": 0.9306818181818183, "early_unseen": 0.3939000000000001, "end_unseen": 0.6163, "sec": 2.560432195663452}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "lstm", "lr": 0.0001, "reg": 0.001, "seed": 0, "early_seen": 0.9066808059384941, "end_seen": 0.9109225874867444, "early_unseen": 0.5816499999999999, "end_unseen": 0.6337499999999999, "sec": 2.51891827583313}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "lstm", "lr": 0.0001, "reg": 0.001, "seed": 1, "early_seen": 0.8695652173913043, "end_seen": 0.8504772004241782, "early_unseen": 0.5572999999999999, "end_unseen": 0.6217, "sec": 2.597630023956299}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "lstm", "lr": 0.0001, "reg": 0.001, "seed": 2, "early_seen": 0.8954545454545455, "end_seen": 0.9056818181818181, "early_unseen": 0.546, "end_unseen": 0.5861, "sec": 2.5420498847961426}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "lstm", "lr": 0.0001, "reg": 0.01, "seed": 0, "early_seen": 0.9247083775185578, "end_seen": 0.9342523860021208, "early_unseen": 0.5902499999999999, "end_unseen": 0.6664000000000001, "sec": 2.5251376628875732}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "lstm", "lr": 0.0001, "reg": 0.01, "seed": 1, "early_seen": 0.8907741251325556, "end_seen": 0.8981972428419935, "early_unseen": 0.507, "end_unseen": 0.6063000000000001, "sec": 2.6002275943756104}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "lstm", "lr": 0.0001, "reg": 0.01, "seed": 2, "early_seen": 0.9, "end_seen": 0.9056818181818183, "early_unseen": 0.5216000000000001, "end_unseen": 0.5965, "sec": 2.569887638092041}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "lstm", "lr": 0.0001, "reg": 0.1, "seed": 0, "early_seen": 0.8801696712619301, "end_seen": 0.9766702014846236, "early_unseen": 0.5508, "end_unseen": 0.7337999999999999, "sec": 2.498422145843506}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "lstm", "lr": 0.0001, "reg": 0.1, "seed": 1, "early_seen": 0.9204665959703074, "end_seen": 0.9204665959703074, "early_unseen": 0.5433, "end_unseen": 0.6649, "sec": 2.5252304077148438}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "lstm", "lr": 0.0001, "reg": 0.1, "seed": 2, "early_seen": 0.9261363636363636, "end_seen": 0.971590909090909, "early_unseen": 0.48319999999999996, "end_unseen": 0.5617, "sec": 2.5241360664367676}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "lstm", "lr": 0.0003, "reg": 0.001, "seed": 0, "early_seen": 0.9162248144220573, "end_seen": 0.9194061505832449, "early_unseen": 0.62695, "end_unseen": 0.6714999999999999, "sec": 2.5313258171081543}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "lstm", "lr": 0.0003, "reg": 0.001, "seed": 1, "early_seen": 0.9034994697773066, "end_seen": 0.8822905620360552, "early_unseen": 0.5625, "end_unseen": 0.62965, "sec": 2.534461736679077}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "lstm", "lr": 0.0003, "reg": 0.001, "seed": 2, "early_seen": 0.9022727272727272, "end_seen": 0.9102272727272728, "early_unseen": 0.57885, "end_unseen": 0.6324, "sec": 2.515065908432007}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "lstm", "lr": 0.0003, "reg": 0.01, "seed": 0, "early_seen": 0.928950159066808, "end_seen": 0.9353128313891834, "early_unseen": 0.5615, "end_unseen": 0.6431000000000001, "sec": 2.5210630893707275}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "lstm", "lr": 0.0003, "reg": 0.01, "seed": 1, "early_seen": 0.8928950159066809, "end_seen": 0.9013785790031814, "early_unseen": 0.48779999999999996, "end_unseen": 0.5907, "sec": 2.558161735534668}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "lstm", "lr": 0.0003, "reg": 0.01, "seed": 2, "early_seen": 0.9034090909090909, "end_seen": 0.9090909090909092, "early_unseen": 0.5124, "end_unseen": 0.5838, "sec": 2.571453332901001}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "lstm", "lr": 0.0003, "reg": 0.1, "seed": 0, "early_seen": 0.9162248144220572, "end_seen": 0.9300106044538706, "early_unseen": 0.6044, "end_unseen": 0.7028, "sec": 2.5365922451019287}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "lstm", "lr": 0.0003, "reg": 0.1, "seed": 1, "early_seen": 0.9130434782608696, "end_seen": 0.9162248144220573, "early_unseen": 0.5062, "end_unseen": 0.6396, "sec": 2.5292224884033203}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "lstm", "lr": 0.0003, "reg": 0.1, "seed": 2, "early_seen": 0.9102272727272728, "end_seen": 0.9181818181818182, "early_unseen": 0.5163, "end_unseen": 0.6082000000000001, "sec": 2.4839189052581787}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "lstm", "lr": 0.001, "reg": 0.001, "seed": 0, "early_seen": 0.9162248144220573, "end_seen": 0.9215270413573701, "early_unseen": 0.65295, "end_unseen": 0.6647, "sec": 2.4974193572998047}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "lstm", "lr": 0.001, "reg": 0.001, "seed": 1, "early_seen": 0.9098621420996819, "end_seen": 0.8854718981972428, "early_unseen": 0.60075, "end_unseen": 0.626, "sec": 2.574193000793457}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "lstm", "lr": 0.001, "reg": 0.001, "seed": 2, "early_seen": 0.8960227272727272, "end_seen": 0.8926136363636363, "early_unseen": 0.6199, "end_unseen": 0.62375, "sec": 2.519496202468872}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "lstm", "lr": 0.001, "reg": 0.01, "seed": 0, "early_seen": 0.9278897136797455, "end_seen": 0.9374337221633086, "early_unseen": 0.5801499999999999, "end_unseen": 0.687, "sec": 2.5640292167663574}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "lstm", "lr": 0.001, "reg": 0.01, "seed": 1, "early_seen": 0.887592788971368, "end_seen": 0.8812301166489925, "early_unseen": 0.5298, "end_unseen": 0.62885, "sec": 2.665451765060425}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "lstm", "lr": 0.001, "reg": 0.01, "seed": 2, "early_seen": 0.9147727272727273, "end_seen": 0.9204545454545454, "early_unseen": 0.5580999999999999, "end_unseen": 0.6256, "sec": 2.638301134109497}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "lstm", "lr": 0.001, "reg": 0.1, "seed": 0, "early_seen": 0.9247083775185578, "end_seen": 0.9363732767762459, "early_unseen": 0.5969000000000001, "end_unseen": 0.6889, "sec": 2.5768771171569824}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 35 success, 61 fail
+val_seen: 64 rollouts, 23 success, 41 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "lstm", "lr": 0.001, "reg": 0.1, "seed": 1, "early_seen": 0.9151643690349948, "end_seen": 0.9162248144220574, "early_unseen": 0.5051, "end_unseen": 0.6265999999999999, "sec": 2.5467612743377686}
+Seen tasks: [0, 1, 2, 3, 6, 7, 9, 10, 12, 13, 14, 15, 16, 17, 18, 19], Unseen tasks: [4, 5, 8, 11]
+train: 96 rollouts, 38 success, 58 fail
+val_seen: 64 rollouts, 20 success, 44 fail
+val_unseen: 200 rollouts, 100 success, 100 fail
+{"agg_hori": "Mean", "model": "lstm", "lr": 0.001, "reg": 0.1, "seed": 2, "early_seen": 0.9136363636363637, "end_seen": 0.9193181818181818, "early_unseen": 0.5411, "end_unseen": 0.6355999999999999, "sec": 2.588341236114502}

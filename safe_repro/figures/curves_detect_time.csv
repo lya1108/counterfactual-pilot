@@ -1,0 +1,29 @@
+detector,task,n_fail,det_rate,med_det_step,med_lead
+SAFE-MLP,libero_goal/t2,36,1.0,290.0,10.0
+SAFE-MLP,libero_object/t0,12,0.0,,
+SAFE-MLP,libero_object/t6,9,0.0,,
+SAFE-MLP,libero_spatial/t9,40,0.0,,
+SAFE-LSTM,libero_goal/t2,36,0.7222222222222222,200.0,100.0
+SAFE-LSTM,libero_object/t0,12,0.4166666666666667,200.0,80.0
+SAFE-LSTM,libero_object/t6,9,0.3333333333333333,140.0,140.0
+SAFE-LSTM,libero_spatial/t9,40,0.55,200.0,80.0
+SAFE-MLP (Mean/Mean),libero_goal/t2,36,1.0,260.0,40.0
+SAFE-MLP (Mean/Mean),libero_object/t0,12,0.0,,
+SAFE-MLP (Mean/Mean),libero_object/t6,9,0.0,,
+SAFE-MLP (Mean/Mean),libero_spatial/t9,40,0.075,270.0,10.0
+SAFE-LSTM (Mean/Mean),libero_goal/t2,36,0.6666666666666666,195.0,105.0
+SAFE-LSTM (Mean/Mean),libero_object/t0,12,0.08333333333333333,230.0,50.0
+SAFE-LSTM (Mean/Mean),libero_object/t6,9,0.0,,
+SAFE-LSTM (Mean/Mean),libero_spatial/t9,40,0.15,255.0,25.0
+Head T (suf_mean),libero_goal/t2,36,0.9722222222222222,100.0,200.0
+Head T (suf_mean),libero_object/t0,12,0.08333333333333333,60.0,220.0
+Head T (suf_mean),libero_object/t6,9,0.1111111111111111,250.0,30.0
+Head T (suf_mean),libero_spatial/t9,40,0.5,230.0,50.0
+Head T (같은 칸),libero_goal/t2,36,0.6666666666666666,180.0,120.0
+Head T (같은 칸),libero_object/t0,12,0.0,,
+Head T (같은 칸),libero_object/t6,9,0.0,,
+Head T (같은 칸),libero_spatial/t9,40,0.075,240.0,40.0
+clock (시계),libero_goal/t2,36,0.0,,
+clock (시계),libero_object/t0,12,0.0,,
+clock (시계),libero_object/t6,9,0.0,,
+clock (시계),libero_spatial/t9,40,0.0,,
